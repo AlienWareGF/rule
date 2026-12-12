@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-11 22:32:39
+# 上次更新时间：2026-12-13 07:56:30
 # 条数：blackmatrix7 670 条 + MetaCubeX 760 条 (geosite 760 / geoip 0) → 去重合并 899 条，去冗 130 条，实存 769 条
-# Hash：ff0a348318536576f6cc69d70d7886520c845bb16e1ffb4dad54ae39b0686934
+# Hash：5a2f7ed5a462d196543a0bd70eec09ed3d4be82d66ccb73d4b6a3e2fbf2704fc
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,github-api.arkoselabs.com

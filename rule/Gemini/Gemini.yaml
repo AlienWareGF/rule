@@ -1,13 +1,18 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:32
-# 条数：blackmatrix7 13 条 + MetaCubeX 50 条 (geosite 50 / geoip 0) → 去重合并 55 条，去冗 1 条，实存 54 条
-# Hash：838b273956f89c4e42c01482f2af947812489ebf793c34ea3a688db7e58934b6
+# 上次更新时间：2026-12-13 07:56:24
+# 条数：blackmatrix7 13 条 + MetaCubeX 57 条 (geosite 57 / geoip 0) → 去重合并 62 条，去冗 1 条，实存 61 条
+# Hash：bd1f94b3f8bc09e7159b0665a8865fdba9811c00585b8118d8fc409a470fc0b6
 payload:
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,appsgenaiserver-pa.clients.google.com
   - DOMAIN,appsgenaiserver-pa.clients6.google.com
   - DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -18,6 +23,7 @@ payload:
   - DOMAIN,geminiweb-pa.clients6.google.com
   - DOMAIN,notebooklm-pa.googleapis.com
   - DOMAIN,notebooklm.googleapis.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
@@ -29,6 +35,7 @@ payload:
   - DOMAIN-SUFFIX,aistudio.google.com
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-SUFFIX,bard.google.com
   - DOMAIN-SUFFIX,deepmind.com

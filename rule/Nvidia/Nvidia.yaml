@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:38
+# 上次更新时间：2026-12-13 07:56:31
 # 条数：blackmatrix7 62 条 + MetaCubeX 66 条 (geosite 66 / geoip 0) → 去重合并 68 条，去冗 2 条，实存 66 条
-# Hash：c5d4e7b3ac04003de2259cf5ef475fa026f82a85e787be2f7f792a57c7ae7f90
+# Hash：d557b9929c969858f951cf605397ee5738944ffab054823eb0c2c7de8022584b
 payload:
   - DOMAIN,nvidia.custhelp.com
   - DOMAIN-SUFFIX,geforce.cn

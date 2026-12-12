@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:44
+# 上次更新时间：2026-12-13 07:56:37
 # 条数：blackmatrix7 22 条 + MetaCubeX 35 条 (geosite 35 / geoip 0) → 去重合并 50 条
-# Hash：9edc1a5a128809ffc0bae1af0daf8f5ebaa1e63ba716c55af7cbb46398e7e7fd
+# Hash：89f511265f4d1ffbb432ba64ba830a9e327f22e020f3f9506b37db8f734536a3
 payload:
   - DOMAIN,d1g1f25tn8m2e6.cloudfront.net
   - DOMAIN,d1m7jfoe9zdc1j.cloudfront.net

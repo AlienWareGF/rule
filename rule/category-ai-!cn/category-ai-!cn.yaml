@@ -1,13 +1,18 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-11 22:32:50
-# 条数：blackmatrix7 0 条 + MetaCubeX 229 条 (geosite 229 / geoip 0) → 去重合并 229 条
-# Hash：3ff055a5df4af888cc3d51a82797a3b657a19ea49b9edffa0aae3c1a9c5bed01
+# 上次更新时间：2026-12-13 07:56:39
+# 条数：blackmatrix7 0 条 + MetaCubeX 237 条 (geosite 237 / geoip 0) → 去重合并 237 条
+# Hash：af6827a688f74357278a62ff7b32cd4c66e298c9399a7a8194dfc94978ca8f7a
 payload:
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,appsgenaiserver-pa.clients.google.com
   - DOMAIN,appsgenaiserver-pa.clients6.google.com
   - DOMAIN,appsgenaiserver-pa.googleapis.com
@@ -41,6 +46,7 @@ payload:
   - DOMAIN,production-copilot-host-westus.webpubsub.azure.com
   - DOMAIN,production-openaicom-storage.azureedge.net
   - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN-SUFFIX,agentclientprotocol.com
   - DOMAIN-SUFFIX,ai.meta.com
@@ -55,6 +61,7 @@ payload:
   - DOMAIN-SUFFIX,anthropic.team
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,anythingllm.com
   - DOMAIN-SUFFIX,arena.ai
@@ -210,6 +217,7 @@ payload:
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,qoder.com
   - DOMAIN-SUFFIX,qwen.ai
+  - DOMAIN-SUFFIX,qwen.com
   - DOMAIN-SUFFIX,qwenlm.ai
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
   - DOMAIN-SUFFIX,searchgpt.com

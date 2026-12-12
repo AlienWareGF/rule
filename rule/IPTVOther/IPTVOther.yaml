@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-11-27 20:45:36
+# 上次更新时间：2026-12-13 07:56:29
 # 条数：blackmatrix7 2814 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 2814 条
-# Hash：b268282e0902378761ef02983ffcf38727056325497588dcf31689ee8899bf19
+# Hash：b8fe4317f7924cda1508fb2172676eef9e81d57bb27916eaaea33c2c01775100
 payload:
   - DOMAIN,0813a4e76b5d404a97a4070b8e087bc4.mediatailor.us-east-1.amazonaws.com
   - DOMAIN,0b1ea79d9170498c91073ff8c460de18.mediatailor.us-west-2.amazonaws.com

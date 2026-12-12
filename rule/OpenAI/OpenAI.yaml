@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-05 15:01:47
+# 上次更新时间：2026-12-13 07:56:32
 # 条数：blackmatrix7 35 条 + MetaCubeX 28 条 (geosite 28 / geoip 0) → 去重合并 52 条，去冗 7 条，实存 45 条
-# Hash：da9b62a86a5f7514f2741bbd178815d9b7225d2a393b4cde6078481c61700ff5
+# Hash：31c3edc78bab95fbde622f1f42b71df7f2c34d6c813b63c16a93656f972a410b
 payload:
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,openai-api.arkoselabs.com

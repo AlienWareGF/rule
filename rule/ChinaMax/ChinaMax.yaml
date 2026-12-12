@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-11 07:57:05
-# 条数：blackmatrix7 123062 条 + MetaCubeX 115601 条 (geosite 110177 / geoip 5424) → 去重合并 126705 条
-# Hash：a8ca93a152db7614141707c60d929976df2c5806e9a0e59e3f28ab6586507481
+# 上次更新时间：2026-12-13 07:56:05
+# 条数：blackmatrix7 123062 条 + MetaCubeX 115608 条 (geosite 110177 / geoip 5431) → 去重合并 126713 条
+# Hash：d2bd92c13b9d687149afeb2c86f17a0afee56b6a3860fc8b831db7dc0ef2c993
 payload:
   - DOMAIN,1-fss24-s0.streamhoster.com
   - DOMAIN,14033.live.streamtheworld.com
@@ -111796,6 +111796,7 @@ payload:
   - IP-CIDR,103.220.128.0/20
   - IP-CIDR,103.220.144.0/21
   - IP-CIDR,103.220.152.0/22
+  - IP-CIDR,103.220.156.0/23
   - IP-CIDR,103.220.160.0/21
   - IP-CIDR,103.220.192.0/21
   - IP-CIDR,103.220.200.0/22
@@ -112876,6 +112877,7 @@ payload:
   - IP-CIDR,103.79.200.0/22
   - IP-CIDR,103.79.208.0/21
   - IP-CIDR,103.79.228.0/23
+  - IP-CIDR,103.79.229.0/24
   - IP-CIDR,103.79.24.0/21
   - IP-CIDR,103.79.24.0/22
   - IP-CIDR,103.79.240.0/22
@@ -113730,6 +113732,7 @@ payload:
   - IP-CIDR,112.224.0.0/11
   - IP-CIDR,112.64.0.0/14
   - IP-CIDR,112.73.0.0/16
+  - IP-CIDR,112.73.118.0/24
   - IP-CIDR,112.74.0.0/15
   - IP-CIDR,112.74.0.0/16
   - IP-CIDR,112.80.0.0/12
@@ -117042,7 +117045,7 @@ payload:
   - IP-CIDR,203.107.28.0/22
   - IP-CIDR,203.107.32.0/19
   - IP-CIDR,203.107.6.0/24
-  - IP-CIDR,203.107.70.0/24
+  - IP-CIDR,203.107.70.0/23
   - IP-CIDR,203.107.72.0/21
   - IP-CIDR,203.107.80.0/21
   - IP-CIDR,203.107.96.0/23
@@ -125015,7 +125018,12 @@ payload:
   - IP-CIDR6,240a:a00e::/48
   - IP-CIDR6,240a:a00f::/32
   - IP-CIDR6,240a:a010::/28
-  - IP-CIDR6,240a:a020::/29
+  - IP-CIDR6,240a:a020::/30
+  - IP-CIDR6,240a:a024::/31
+  - IP-CIDR6,240a:a026::/32
+  - IP-CIDR6,240a:a027:190::/48
+  - IP-CIDR6,240a:a027:1::/48
+  - IP-CIDR6,240a:a027:2::/47
   - IP-CIDR6,240a:a031::/32
   - IP-CIDR6,240a:a032::/31
   - IP-CIDR6,240a:a034::/30

@@ -1,8 +1,13 @@
 HOST,ai.google.dev,category-ai-!cn
+HOST,aicode.clients.google.com,category-ai-!cn
+HOST,aicode.clients6.google.com,category-ai-!cn
+HOST,alkalicore-pa.clients.google.com,category-ai-!cn
 HOST,alkalicore-pa.clients6.google.com,category-ai-!cn
+HOST,alkalimakersuite-pa.clients.google.com,category-ai-!cn
 HOST,alkalimakersuite-pa.clients6.google.com,category-ai-!cn
 HOST,antigravity-pa.googleapis.com,category-ai-!cn
 HOST,antigravity.googleapis.com,category-ai-!cn
+HOST,antigravity.static.usercontent.goog,category-ai-!cn
 HOST,appsgenaiserver-pa.clients.google.com,category-ai-!cn
 HOST,appsgenaiserver-pa.clients6.google.com,category-ai-!cn
 HOST,appsgenaiserver-pa.googleapis.com,category-ai-!cn
@@ -36,6 +41,7 @@ HOST,pplx-res.cloudinary.com,category-ai-!cn
 HOST,production-copilot-host-westus.webpubsub.azure.com,category-ai-!cn
 HOST,production-openaicom-storage.azureedge.net,category-ai-!cn
 HOST,servd-anthropic-website.b-cdn.net,category-ai-!cn
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,category-ai-!cn
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,category-ai-!cn
 HOST-SUFFIX,agentclientprotocol.com,category-ai-!cn
 HOST-SUFFIX,ai.meta.com,category-ai-!cn
@@ -50,6 +56,7 @@ HOST-SUFFIX,anthropic.com,category-ai-!cn
 HOST-SUFFIX,anthropic.team,category-ai-!cn
 HOST-SUFFIX,antigravity-unleash.goog,category-ai-!cn
 HOST-SUFFIX,antigravity.google,category-ai-!cn
+HOST-SUFFIX,antigravity.google.com,category-ai-!cn
 HOST-SUFFIX,antspace.dev,category-ai-!cn
 HOST-SUFFIX,anythingllm.com,category-ai-!cn
 HOST-SUFFIX,arena.ai,category-ai-!cn
@@ -205,6 +212,7 @@ HOST-SUFFIX,pplx.ai,category-ai-!cn
 HOST-SUFFIX,proactivebackend-pa.googleapis.com,category-ai-!cn
 HOST-SUFFIX,qoder.com,category-ai-!cn
 HOST-SUFFIX,qwen.ai,category-ai-!cn
+HOST-SUFFIX,qwen.com,category-ai-!cn
 HOST-SUFFIX,qwenlm.ai,category-ai-!cn
 HOST-SUFFIX,robinfrontend-pa.googleapis.com,category-ai-!cn
 HOST-SUFFIX,searchgpt.com,category-ai-!cn

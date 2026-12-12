@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-11 07:57:23
+# 上次更新时间：2026-12-13 07:56:23
 # 条数：blackmatrix7 570 条 + MetaCubeX 520 条 (geosite 397 / geoip 123) → 去重合并 696 条，去冗 3 条，实存 693 条
-# Hash：31e2dee7bc81d056efa012eab4a189a5fe0c08e4612cdf18ace6313ce8e7b7b2
+# Hash：f1dcb7ad367d2b7c69f852e9a771e2d522b20d6a4d130116072eae4c3f32d28f
 payload:
   - DOMAIN-KEYWORD,facebook
   - DOMAIN-KEYWORD,fbcdn

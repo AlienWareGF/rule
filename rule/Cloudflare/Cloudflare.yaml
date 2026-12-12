@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-11 07:57:20
+# 上次更新时间：2026-12-13 07:56:21
 # 条数：blackmatrix7 65 条 + MetaCubeX 975 条 (geosite 76 / geoip 899) → 去重合并 975 条
-# Hash：02c8206ba696aeeeb2f54c11c7968f79c2bd4591b5fcec34d8fd8a255331fd4e
+# Hash：d6c68899bedc9c042d17be045cc97b1160d4d3f8197714eb98ca7adfc46e567c
 payload:
   - DOMAIN-SUFFIX,argotunnel.com
   - DOMAIN-SUFFIX,browser.run

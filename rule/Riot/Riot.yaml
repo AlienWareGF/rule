@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:41
+# 上次更新时间：2026-12-13 07:56:33
 # 条数：blackmatrix7 55 条 + MetaCubeX 54 条 (geosite 54 / geoip 0) → 去重合并 56 条，去冗 1 条，实存 55 条
-# Hash：708bd5898e2f722a8c6a0625da81e5ca392c3c772afe835ef8c46b6d7f4b0918
+# Hash：a57e4af8cbefea8cd176f7e326d14f7ba65bee078eb971ba52586d13a3c045e6
 payload:
   - DOMAIN-SUFFIX,championshipseriesleague.com
   - DOMAIN-SUFFIX,convrgencegame.com

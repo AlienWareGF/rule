@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:42
+# 上次更新时间：2026-12-13 07:56:35
 # 条数：blackmatrix7 30 条 + MetaCubeX 28 条 (geosite 28 / geoip 0) → 去重合并 39 条，去冗 6 条，实存 33 条
-# Hash：66f5ac94880aa2fc65c6c60bd40ac28a0d83b3d247d553a67b46da449efc33fa
+# Hash：8e94d7da77328e2f78604159d9c32c904c6a5516f48dcc1731a5b2042c18db58
 payload:
   - DOMAIN,audio4-ak-spotify-com.akamaized.net
   - DOMAIN,cdn-spotify-experiments.conductrics.com

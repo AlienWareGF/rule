@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:45:28
+# 上次更新时间：2026-12-13 07:56:20
 # 条数：blackmatrix7 3 条 + MetaCubeX 21 条 (geosite 21 / geoip 0) → 去重合并 22 条
-# Hash：5d21c6d70d7ca5297d71f083e3b00f1702634d80676c472429a7151e82e6b2d8
+# Hash：4bab49447331ae7ab30da904cb5cad5189962f3a39ae8f8b1438474595ce4f33
 payload:
   - DOMAIN,cdn.usefathom.com
   - DOMAIN,http-intake.logs.us5.datadoghq.com

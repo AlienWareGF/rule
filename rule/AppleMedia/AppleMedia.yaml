@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-11-27 20:44:57
+# 上次更新时间：2026-12-13 07:55:50
 # 条数：blackmatrix7 52 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 52 条
-# Hash：03a6a3aede7bedb0cd1881cb9708c24536ef7cd5368df0ea262f7f97ba80d914
+# Hash：5f8fb4815f506847590001e9d001d6c40a99a0ddf7963c2bb8a7384f56b6adcc
 payload:
   - DOMAIN-SUFFIX,aod.itunes.apple.com
   - DOMAIN-SUFFIX,apple.comscoreresearch.com

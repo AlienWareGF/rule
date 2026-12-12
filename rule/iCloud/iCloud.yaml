@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-02 16:39:50
+# 上次更新时间：2026-12-13 07:56:39
 # 条数：blackmatrix7 61 条 + MetaCubeX 53 条 (geosite 53 / geoip 0) → 去重合并 63 条，去冗 1 条，实存 62 条
-# Hash：c75aa43767ca84817b91213a3807fbe2b0d0bf974ef5076aacf6117e4fda2373
+# Hash：20dd9f5b7f264b1068859a9133e2e0dd1f4c3ae8b99a637357d9b41cbdeec236
 payload:
   - DOMAIN-KEYWORD,icloud.com.akadns.net
   - DOMAIN-SUFFIX,apple-cloudkit.com

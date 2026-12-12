@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-11-27 20:44:58
+# 上次更新时间：2026-12-13 07:55:51
 # 条数：blackmatrix7 12 条 + MetaCubeX 45 条 (geosite 45 / geoip 0) → 去重合并 49 条
-# Hash：a065a1a749e3f27cf8aad42a258eb719b0d34a1af2bde57a334be2b483ec7aec
+# Hash：80a505cbf61b2f9ba26c666f835de7d30c59d8833f8bd9ce45ce23a1c864ecbb
 payload:
   - DOMAIN,zftksc.cdn-settings.appsflyersdk.com
   - DOMAIN,zftksc.launches.appsflyersdk.com
