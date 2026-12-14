@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 20:48:06
+# 上次更新时间：2026-12-15 06:13:35
 # 条数：blackmatrix7 174 条 + MetaCubeX 224 条 (geosite 224 / geoip 0) → 去重合并 242 条，去冗 6 条，实存 236 条
-# Hash：a59a13e1a0232ea211959773b756dfd9f75bf0e8b081a8f5c14e91c78a42798c
+# Hash：bd020900424c238a9cfe6826e50bd89ad17707e1731c2237086c100f575c1c30
 payload:
   - DOMAIN-SUFFIX,112263.com
   - DOMAIN-SUFFIX,20thcenturystudios.com

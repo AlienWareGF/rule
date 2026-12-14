@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 20:47:47
+# 上次更新时间：2026-12-15 06:13:16
 # 条数：blackmatrix7 1592 条 + MetaCubeX 1673 条 (geosite 1673 / geoip 0) → 去重合并 1858 条，去冗 267 条，实存 1591 条
-# Hash：0d5a94952a97accdcc128ea1bd4fc677c6dda8f8d62981fda39fa5150fb3c86f
+# Hash：6baa60f4c11a29fc09df6ac2612866f13bf8f5c5521ce3b55f671803aedf1688
 payload:
   - DOMAIN,apple-events.akamaized.net
   - DOMAIN,appleworldwidedeveloper.hb-api.omtrdc.net

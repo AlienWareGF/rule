@@ -1,7 +1,7 @@
 # Adult 规则
 # 数据来源：Porn-Domains
-# 上次更新时间：2026-12-13 20:45:54
-# Hash：f5a35c71e7eace0a32c9fa1bc1652abf336a699e6bc5e09ea4037683af023ef0
+# 上次更新时间：2026-12-15 06:11:23
+# Hash：a469830f5afa4acac40164a225af96d410b5121b66b8795bcb5037fa33005773
 payload:
   - DOMAIN,0-0.asia
   - DOMAIN,0-3353djb.garden
@@ -1596,7 +1596,6 @@ payload:
   - DOMAIN,101wanks.com
   - DOMAIN,101xinxi.com
   - DOMAIN,101xturkpornocu.site
-  - DOMAIN,101xxx.xyz
   - DOMAIN,102090.xyz
   - DOMAIN,1020sex.lol
   - DOMAIN,1020sp.cc
@@ -2192,7 +2191,6 @@ payload:
   - DOMAIN,123chat.com
   - DOMAIN,123chill.online
   - DOMAIN,123cougars.com
-  - DOMAIN,123crush.com
   - DOMAIN,123cumshotporn.com
   - DOMAIN,123dh.cc
   - DOMAIN,123doujin.com
@@ -8274,7 +8272,6 @@ payload:
   - DOMAIN,369pporn.cc
   - DOMAIN,36abc.com
   - DOMAIN,36cha.cn
-  - DOMAIN,36cmm.com
   - DOMAIN,36ddd.com
   - DOMAIN,36dj.com
   - DOMAIN,36dmsf.buzz
@@ -10439,10 +10436,8 @@ payload:
   - DOMAIN,4acat.com
   - DOMAIN,4adultfriendfinder.com
   - DOMAIN,4adultfriendfinderscom.com
-  - DOMAIN,4adultin.com
   - DOMAIN,4adults.live
   - DOMAIN,4adults.online
-  - DOMAIN,4adults.pro
   - DOMAIN,4adultstv.com
   - DOMAIN,4af.xyz
   - DOMAIN,4aj.cn
@@ -10926,7 +10921,6 @@ payload:
   - DOMAIN,4kavav.vip
   - DOMAIN,4kbdsm.com
   - DOMAIN,4kbeeg.com
-  - DOMAIN,4kblowjobs.com
   - DOMAIN,4kcfnm.com
   - DOMAIN,4kcnporn.click
   - DOMAIN,4kdesisex.com
@@ -10943,7 +10937,6 @@ payload:
   - DOMAIN,4kgayporn.com
   - DOMAIN,4kgaypvid.click
   - DOMAIN,4kgaysex.cc
-  - DOMAIN,4khdsex.com
   - DOMAIN,4khentai.com
   - DOMAIN,4khentaiporn.com
   - DOMAIN,4khorny.com
@@ -12005,6 +11998,7 @@ payload:
   - DOMAIN,51dasai2.com
   - DOMAIN,51ddu.cc
   - DOMAIN,51ddua.cc
+  - DOMAIN,51dh.site
   - DOMAIN,51dianpuwang.com
   - DOMAIN,51did.com
   - DOMAIN,51dizhi.cc
@@ -12380,7 +12374,6 @@ payload:
   - DOMAIN,51web30.com
   - DOMAIN,51web9.com
   - DOMAIN,51weiao.com
-  - DOMAIN,51wenxiong.com
   - DOMAIN,51windowfilms.com
   - DOMAIN,51wojia.cn
   - DOMAIN,51wuman.com
@@ -12760,7 +12753,6 @@ payload:
   - DOMAIN,535jj.com
   - DOMAIN,535q.cn
   - DOMAIN,535wm.com
-  - DOMAIN,5360xxx.com
   - DOMAIN,536ff.com
   - DOMAIN,536ww.com
   - DOMAIN,536yu.com
@@ -12947,7 +12939,6 @@ payload:
   - DOMAIN,55dbef8cb047d.top
   - DOMAIN,55dir.com
   - DOMAIN,55eu.com
-  - DOMAIN,55ezez.com
   - DOMAIN,55f6f.com
   - DOMAIN,55fq.xyz
   - DOMAIN,55ftf.pro
@@ -13355,7 +13346,6 @@ payload:
   - DOMAIN,5917game.cn
   - DOMAIN,591aa.com
   - DOMAIN,591av.club
-  - DOMAIN,591daohang.com
   - DOMAIN,591duanxin.com
   - DOMAIN,591fcw.com
   - DOMAIN,591fhz.com
@@ -15042,7 +15032,6 @@ payload:
   - DOMAIN,69run.fun
   - DOMAIN,69s.ru
   - DOMAIN,69scatporn.com
-  - DOMAIN,69se.net
   - DOMAIN,69search.com
   - DOMAIN,69series.com
   - DOMAIN,69sex.ch
@@ -18262,7 +18251,6 @@ payload:
   - DOMAIN,88cum.com
   - DOMAIN,88dkw.com
   - DOMAIN,88es.cn
-  - DOMAIN,88ezez.com
   - DOMAIN,88fenglinshi.cn
   - DOMAIN,88ff.pw
   - DOMAIN,88ff.top
@@ -18894,7 +18882,6 @@ payload:
   - DOMAIN,9-m04wix2.garden
   - DOMAIN,9-mobile.com
   - DOMAIN,9-t7rbumg.garden
-  - DOMAIN,900072.com
   - DOMAIN,900327.com
   - DOMAIN,900633.com
   - DOMAIN,900804.com
@@ -19252,7 +19239,6 @@ payload:
   - DOMAIN,91bt.cloud
   - DOMAIN,91btc.net.cn
   - DOMAIN,91btsy.com
-  - DOMAIN,91c.rest
   - DOMAIN,91c91c.xyz
   - DOMAIN,91cangku5462308.buzz
   - DOMAIN,91cangku9861809.buzz
@@ -19617,6 +19603,7 @@ payload:
   - DOMAIN,91kpz.com
   - DOMAIN,91kutui.com
   - DOMAIN,91la.xyz
+  - DOMAIN,91lanqiu.com
   - DOMAIN,91legoule.com
   - DOMAIN,91lfg.xyz
   - DOMAIN,91lol.im
@@ -20341,6 +20328,7 @@ payload:
   - DOMAIN,91se.fun
   - DOMAIN,91selfie.com
   - DOMAIN,91seseporna.com
+  - DOMAIN,91sesex.xyz
   - DOMAIN,91sew.xyz
   - DOMAIN,91sex.tube
   - DOMAIN,91sextube.art
@@ -21139,6 +21127,7 @@ payload:
   - DOMAIN,97cinema.net
   - DOMAIN,97cl.org
   - DOMAIN,97coco.com
+  - DOMAIN,97dounai.top
   - DOMAIN,97e7.com
   - DOMAIN,97hub.net
   - DOMAIN,97ii.cc
@@ -24847,6 +24836,7 @@ payload:
   - DOMAIN,acompanhantesriopreto.com.br
   - DOMAIN,acompanhantesrj.com
   - DOMAIN,acompanhantessantoandre.com.br
+  - DOMAIN,acompanhantestravestis.com.br
   - DOMAIN,acompanhantesuniversitaria.com
   - DOMAIN,acompanhantesvipbrasilia.com.br
   - DOMAIN,acompanhantesxxx.com
@@ -25408,7 +25398,6 @@ payload:
   - DOMAIN,ads.cinemaden.com
   - DOMAIN,ads.i-am-bored.com
   - DOMAIN,ads.privatefeeds.com
-  - DOMAIN,ads.sexhihi.vip
   - DOMAIN,ads.usualgirls.com
   - DOMAIN,ads01.revenue.net
   - DOMAIN,adsai.info
@@ -26134,6 +26123,7 @@ payload:
   - DOMAIN,adult.cloudfree.jp
   - DOMAIN,adult.co.jp
   - DOMAIN,adult.com
+  - DOMAIN,adult.com.au
   - DOMAIN,adult.cz
   - DOMAIN,adult.fi
   - DOMAIN,adult.hk
@@ -26584,6 +26574,7 @@ payload:
   - DOMAIN,adultchatzimbabwe.com
   - DOMAIN,adultchatzone.com
   - DOMAIN,adultcheat.pages.dev
+  - DOMAIN,adultchina.net
   - DOMAIN,adultcinema.com
   - DOMAIN,adultcity.to
   - DOMAIN,adultclassicxxx.com
@@ -28147,6 +28138,7 @@ payload:
   - DOMAIN,adultphonesexchat.com
   - DOMAIN,adultphonesexnumbers.com
   - DOMAIN,adultphotoads.com
+  - DOMAIN,adultphotosets.best
   - DOMAIN,adultphotovideo.com
   - DOMAIN,adultpic.com
   - DOMAIN,adultpicklist.com
@@ -28353,6 +28345,7 @@ payload:
   - DOMAIN,adults-only18.pages.dev
   - DOMAIN,adults-society.com
   - DOMAIN,adults-tube.com
+  - DOMAIN,adults.com.au
   - DOMAIN,adults.dev
   - DOMAIN,adults.hu
   - DOMAIN,adults.live
@@ -28734,6 +28727,7 @@ payload:
   - DOMAIN,adulttime.cv
   - DOMAIN,adulttime.fr
   - DOMAIN,adulttime.gay
+  - DOMAIN,adulttime.lol
   - DOMAIN,adulttime.net
   - DOMAIN,adulttime.network
   - DOMAIN,adulttime.studio
@@ -30211,6 +30205,7 @@ payload:
   - DOMAIN,ahjywz.com
   - DOMAIN,ahjyyl.cn
   - DOMAIN,ahk29.com
+  - DOMAIN,ahkl168.com
   - DOMAIN,ahkryl.com
   - DOMAIN,ahkusun.com
   - DOMAIN,ahl0r8vnb.garden
@@ -30265,7 +30260,6 @@ payload:
   - DOMAIN,ahotporn.com
   - DOMAIN,ahotspotcasino.com
   - DOMAIN,ahottie.net
-  - DOMAIN,ahottie.top
   - DOMAIN,ahp15i.garden
   - DOMAIN,ahpfsm.com
   - DOMAIN,ahplwl.cn
@@ -31928,6 +31922,7 @@ payload:
   - DOMAIN,aktlzej.cn
   - DOMAIN,aktpcmu.com.cn
   - DOMAIN,aktphone.de
+  - DOMAIN,aktrisi-porno.ru
   - DOMAIN,aku1.site
   - DOMAIN,akuhni.by
   - DOMAIN,akuli.org
@@ -33375,6 +33370,7 @@ payload:
   - DOMAIN,allthatporn.net
   - DOMAIN,allthebabes.com
   - DOMAIN,allthebitches.de
+  - DOMAIN,allthefallen.moe
   - DOMAIN,allthegals.com
   - DOMAIN,allthekink.com
   - DOMAIN,alltheporn.com
@@ -34761,7 +34757,6 @@ payload:
   - DOMAIN,amarktflow.com
   - DOMAIN,amarotic.at
   - DOMAIN,amarotic.com
-  - DOMAIN,amarotic.de
   - DOMAIN,amarotic.live
   - DOMAIN,amarotic.net
   - DOMAIN,amarotic.us
@@ -34921,7 +34916,6 @@ payload:
   - DOMAIN,amateur-milf1.com
   - DOMAIN,amateur-milfs.com
   - DOMAIN,amateur-movie.com
-  - DOMAIN,amateur-muschi.de
   - DOMAIN,amateur-nude-teens.com
   - DOMAIN,amateur-nudepics.com
   - DOMAIN,amateur-phone-sex.co.uk
@@ -35250,7 +35244,6 @@ payload:
   - DOMAIN,amateurdoporn.com
   - DOMAIN,amateurdoporn.top
   - DOMAIN,amateurdorado.com
-  - DOMAIN,amateurdorado.de
   - DOMAIN,amateurdorm.com
   - DOMAIN,amateurdrunksex.com
   - DOMAIN,amateurdumbfucks.com
@@ -35771,6 +35764,8 @@ payload:
   - DOMAIN,amateurs-amateur.com
   - DOMAIN,amateurs-fuck.com
   - DOMAIN,amateurs-fun.com
+  - DOMAIN,amateurs-gone-wild-me.grannyporner.com
+  - DOMAIN,amateurs-gone-wild-me.teenporner.com
   - DOMAIN,amateurs-gone-wild.com
   - DOMAIN,amateurs-gone-wild.me
   - DOMAIN,amateurs-next-door.com
@@ -36840,6 +36835,7 @@ payload:
   - DOMAIN,amung.us
   - DOMAIN,amurinvest.ru
   - DOMAIN,amurz.com
+  - DOMAIN,amurz.pornerteen.com
   - DOMAIN,amuter.com
   - DOMAIN,amuters.com
   - DOMAIN,amv732.top
@@ -37004,6 +37000,7 @@ payload:
   - DOMAIN,anakbinal.net
   - DOMAIN,anakeddude.com
   - DOMAIN,anakedgirls.net
+  - DOMAIN,anakedteengirls.com
   - DOMAIN,anal-acrobats.com
   - DOMAIN,anal-amateurseite.com
   - DOMAIN,anal-angel.com
@@ -37670,6 +37667,7 @@ payload:
   - DOMAIN,analtag.com
   - DOMAIN,analtap.com
   - DOMAIN,analtarget.com
+  - DOMAIN,analtarget.teenporner.com
   - DOMAIN,analteen.pro
   - DOMAIN,analteenangels.com
   - DOMAIN,analteenfistingsex.com
@@ -38371,7 +38369,6 @@ payload:
   - DOMAIN,animalpornrocks.com
   - DOMAIN,animalpornsextube.com
   - DOMAIN,animalpornsites.com
-  - DOMAIN,animalporntube.com
   - DOMAIN,animalpornxxx.me
   - DOMAIN,animalpornxxxsexmovies.com
   - DOMAIN,animalpornxxxsexvideos.club
@@ -39113,6 +39110,7 @@ payload:
   - DOMAIN,ankaralidernakliyat.com
   - DOMAIN,ankaralidinle.com
   - DOMAIN,ankaralielektrik.com
+  - DOMAIN,ankaraliescort.org
   - DOMAIN,ankaraliescortilan.com
   - DOMAIN,ankaraliescortkizlar.com
   - DOMAIN,ankaraliescorttr.com
@@ -40046,6 +40044,7 @@ payload:
   - DOMAIN,anybunny.cfd
   - DOMAIN,anybunny.com
   - DOMAIN,anybunny.me
+  - DOMAIN,anybunny.milfporner.com
   - DOMAIN,anybunny.mobi
   - DOMAIN,anybunny.org
   - DOMAIN,anybunny.pro
@@ -40148,6 +40147,7 @@ payload:
   - DOMAIN,anysexvideos.com
   - DOMAIN,anysexvids.com
   - DOMAIN,anyshemale.com
+  - DOMAIN,anyshemale.vintageporner.com
   - DOMAIN,anyshemales.com
   - DOMAIN,anyteenporn.net
   - DOMAIN,anythinggoesnotaboosphonesex.com
@@ -40853,6 +40853,7 @@ payload:
   - DOMAIN,aqfxsp.com
   - DOMAIN,aqhbbj.com
   - DOMAIN,aqhmy.cn
+  - DOMAIN,aqhwyy.com
   - DOMAIN,aqian034.com
   - DOMAIN,aqjcjx.com
   - DOMAIN,aqjdzbf.cn
@@ -41127,7 +41128,6 @@ payload:
   - DOMAIN,arabporn.eu
   - DOMAIN,arabporn.fun
   - DOMAIN,arabporn.homes
-  - DOMAIN,arabporn.me
   - DOMAIN,arabporn.pics
   - DOMAIN,arabporn.xxx
   - DOMAIN,arabporna.net
@@ -41177,9 +41177,7 @@ payload:
   - DOMAIN,arabsex.skin
   - DOMAIN,arabsex.top
   - DOMAIN,arabsex.video
-  - DOMAIN,arabsex.watch
   - DOMAIN,arabsex.wiki
-  - DOMAIN,arabsex.world
   - DOMAIN,arabsex.wtf
   - DOMAIN,arabsex.xxx
   - DOMAIN,arabsex1.blog
@@ -41539,7 +41537,6 @@ payload:
   - DOMAIN,argentinki.club
   - DOMAIN,argentum107.ru
   - DOMAIN,argjwue.cn
-  - DOMAIN,argo-cndc.org
   - DOMAIN,argonmedical.lol
   - DOMAIN,argxp.com
   - DOMAIN,argxxx.com
@@ -42653,7 +42650,6 @@ payload:
   - DOMAIN,asian-girl-sex.com
   - DOMAIN,asian-girl.net
   - DOMAIN,asian-girls-pictures.com
-  - DOMAIN,asian-girls-video.com
   - DOMAIN,asian-girls.net
   - DOMAIN,asian-hardcore-porn.com
   - DOMAIN,asian-hd-sex.com
@@ -43109,6 +43105,7 @@ payload:
   - DOMAIN,asianfuckbook.co.uk
   - DOMAIN,asianfuckbuddy.com
   - DOMAIN,asianfuckbuddy.com.au
+  - DOMAIN,asianfuckdates.com
   - DOMAIN,asianfuckdating.com
   - DOMAIN,asianfucked.com
   - DOMAIN,asianfucker.pro
@@ -44028,6 +44025,7 @@ payload:
   - DOMAIN,asiansexvid.quest
   - DOMAIN,asiansexvid.xyz
   - DOMAIN,asiansexvideo.buzz
+  - DOMAIN,asiansexvideo.club
   - DOMAIN,asiansexvideo.com
   - DOMAIN,asiansexvideo.help
   - DOMAIN,asiansexvideo.life
@@ -44038,7 +44036,6 @@ payload:
   - DOMAIN,asiansexvideo.xyz
   - DOMAIN,asiansexvideocom.click
   - DOMAIN,asiansexvideos.click
-  - DOMAIN,asiansexvideos.pro
   - DOMAIN,asiansexvideos.shop
   - DOMAIN,asiansexvideosfield.click
   - DOMAIN,asiansexvideoslodge.click
@@ -44171,6 +44168,7 @@ payload:
   - DOMAIN,asianteenpics.info
   - DOMAIN,asianteenpics.net
   - DOMAIN,asianteenpix.com
+  - DOMAIN,asianteenporn.biz
   - DOMAIN,asianteenporn.buzz
   - DOMAIN,asianteenporn.club
   - DOMAIN,asianteenporn.co
@@ -44299,7 +44297,6 @@ payload:
   - DOMAIN,asianviral.website
   - DOMAIN,asianviralhub.com
   - DOMAIN,asianvixen.com
-  - DOMAIN,asianvoyeurcams.com
   - DOMAIN,asianvrporn.com
   - DOMAIN,asianvue.com
   - DOMAIN,asianwank.com
@@ -44536,6 +44533,7 @@ payload:
   - DOMAIN,asiasaz.com
   - DOMAIN,asiascatporn.com
   - DOMAIN,asiasex.click
+  - DOMAIN,asiasex.homes
   - DOMAIN,asiasex4u.com
   - DOMAIN,asiasexcams.com
   - DOMAIN,asiasexclips.online
@@ -45192,6 +45190,7 @@ payload:
   - DOMAIN,asstube101.com
   - DOMAIN,asstynmartyn.com
   - DOMAIN,assume.garden
+  - DOMAIN,assumebfdjz.bond
   - DOMAIN,assumethepositionstudios.com
   - DOMAIN,assumption.garden
   - DOMAIN,assunporno.com
@@ -45213,6 +45212,7 @@ payload:
   - DOMAIN,assworshipmovies.com
   - DOMAIN,assx.org
   - DOMAIN,assxi.pro
+  - DOMAIN,assxpic.com
   - DOMAIN,assxxx.cc
   - DOMAIN,assxxx.com
   - DOMAIN,assxxxlovers.com
@@ -45765,6 +45765,7 @@ payload:
   - DOMAIN,atubetube.com
   - DOMAIN,atubex.com
   - DOMAIN,atubexxxcn2.com
+  - DOMAIN,atubexxxindia.pro
   - DOMAIN,aturchina.com
   - DOMAIN,atv8.top
   - DOMAIN,atvids.com
@@ -48043,6 +48044,7 @@ payload:
   - DOMAIN,awarialaptopa.pl
   - DOMAIN,awaw98.cc
   - DOMAIN,away.garden
+  - DOMAIN,awayipuogv.bond
   - DOMAIN,awb263.sbs
   - DOMAIN,awb341.sbs
   - DOMAIN,awb78s.garden
@@ -48551,6 +48553,9 @@ payload:
   - DOMAIN,azg0h61.garden
   - DOMAIN,azg151.sbs
   - DOMAIN,azgals.com
+  - DOMAIN,azgals.pornerlesbian.com
+  - DOMAIN,azgals.sexbigass.com
+  - DOMAIN,azgals.vintageporner.com
   - DOMAIN,azgaming365.net
   - DOMAIN,azginkizlar.com
   - DOMAIN,azginpornoizle.click
@@ -48599,6 +48604,7 @@ payload:
   - DOMAIN,azmen.com
   - DOMAIN,azmirzed.com
   - DOMAIN,azmusiclaw.com
+  - DOMAIN,aznail-0701.com
   - DOMAIN,aznmovies.com
   - DOMAIN,aznude-porn.icu
   - DOMAIN,aznude-porn.yachts
@@ -48999,7 +49005,6 @@ payload:
   - DOMAIN,baba89.lol
   - DOMAIN,babab.shop
   - DOMAIN,babab6.shop
-  - DOMAIN,bababpay.com
   - DOMAIN,babadepengyou2.org.cn
   - DOMAIN,babaeb.xyz
   - DOMAIN,babansheng.shop
@@ -49286,6 +49291,7 @@ payload:
   - DOMAIN,babesourcefree.com
   - DOMAIN,babespank.com
   - DOMAIN,babespirate.com
+  - DOMAIN,babesporn.buzz
   - DOMAIN,babesporn.help
   - DOMAIN,babesporn.net
   - DOMAIN,babesporn.online
@@ -50687,6 +50693,7 @@ payload:
   - DOMAIN,bangkok-vip-escorts.agency
   - DOMAIN,bangkok18.com
   - DOMAIN,bangkokbabes.com
+  - DOMAIN,bangkokbangers.com
   - DOMAIN,bangkokcityescortgirl.com
   - DOMAIN,bangkokcuties.com
   - DOMAIN,bangkokescort.mobi
@@ -52322,6 +52329,7 @@ payload:
   - DOMAIN,bbwbadgirls.com
   - DOMAIN,bbwbae76porn.pages.dev
   - DOMAIN,bbwbaker.com
+  - DOMAIN,bbwbaker.videosamateurporn.com
   - DOMAIN,bbwbdsm.com
   - DOMAIN,bbwbdsmdating.com
   - DOMAIN,bbwbet.com
@@ -52469,6 +52477,8 @@ payload:
   - DOMAIN,bbwgfporn.com
   - DOMAIN,bbwgirl.com
   - DOMAIN,bbwgirlcams.com
+  - DOMAIN,bbwgirls-club.swingporn.net
+  - DOMAIN,bbwgirls-club.transpornerx.com
   - DOMAIN,bbwgirls.club
   - DOMAIN,bbwgirls.com
   - DOMAIN,bbwgirls.pro
@@ -52886,7 +52896,6 @@ payload:
   - DOMAIN,bcm434.sbs
   - DOMAIN,bcmq8u.garden
   - DOMAIN,bcnmature.com
-  - DOMAIN,bcnpfsurface.bond
   - DOMAIN,bcnweb.cn
   - DOMAIN,bcnyoga.org.cn
   - DOMAIN,bcock.net
@@ -54127,6 +54136,7 @@ payload:
   - DOMAIN,bdsmtubegalor.quest
   - DOMAIN,bdsmtubegalor.xyz
   - DOMAIN,bdsmtubegalore.beauty
+  - DOMAIN,bdsmtubegalore.buzz
   - DOMAIN,bdsmtubegalore.club
   - DOMAIN,bdsmtubegalore.com
   - DOMAIN,bdsmtubegalore.help
@@ -54229,7 +54239,6 @@ payload:
   - DOMAIN,bdsmzone.com
   - DOMAIN,bdsmzoo.com
   - DOMAIN,bdsy1.com
-  - DOMAIN,bdt.org.br
   - DOMAIN,bdt770.sbs
   - DOMAIN,bdtv.com
   - DOMAIN,bdty.vip
@@ -54455,6 +54464,7 @@ payload:
   - DOMAIN,beate-use-augsburg-bremerhaven-sex.pages.dev
   - DOMAIN,beate.ch
   - DOMAIN,beatenasses.com
+  - DOMAIN,beatenbygirls.com
   - DOMAIN,beateuhseclub.com
   - DOMAIN,beateuhselive.com
   - DOMAIN,beateuhsetelesex.com
@@ -54669,6 +54679,7 @@ payload:
   - DOMAIN,beboo.ru
   - DOMAIN,bebotechulogayporn.pages.dev
   - DOMAIN,because.garden
+  - DOMAIN,becauseawsi.bond
   - DOMAIN,becauseimgreat.com
   - DOMAIN,becbrtf.com.cn
   - DOMAIN,becca66.com
@@ -54793,6 +54804,7 @@ payload:
   - DOMAIN,beeg-com.videox.info
   - DOMAIN,beeg-com.zproxy.org
   - DOMAIN,beeg-free.com
+  - DOMAIN,beeg-free.sexbigass.com
   - DOMAIN,beeg-gay.pro
   - DOMAIN,beeg-movies.net
   - DOMAIN,beeg-new.com
@@ -54804,6 +54816,7 @@ payload:
   - DOMAIN,beeg-teens.com
   - DOMAIN,beeg-tube.online
   - DOMAIN,beeg-videos.net
+  - DOMAIN,beeg-works.fatvideosporn.com
   - DOMAIN,beeg-x.cfd
   - DOMAIN,beeg-xxx.com
   - DOMAIN,beeg.asia
@@ -54930,6 +54943,7 @@ payload:
   - DOMAIN,beegav.com
   - DOMAIN,beegbitch.com
   - DOMAIN,beegboy.com
+  - DOMAIN,beegcom-pro.sexbigass.com
   - DOMAIN,beegcom.asia
   - DOMAIN,beegcom.bet
   - DOMAIN,beegcom.bond
@@ -54968,6 +54982,7 @@ payload:
   - DOMAIN,beegnow.com
   - DOMAIN,beegnow.net
   - DOMAIN,beegonce.com
+  - DOMAIN,beegporn.buzz
   - DOMAIN,beegporn.cam
   - DOMAIN,beegporn.casa
   - DOMAIN,beegporn.club
@@ -54997,6 +55012,7 @@ payload:
   - DOMAIN,beegs.me
   - DOMAIN,beegscom.com
   - DOMAIN,beegsex.app
+  - DOMAIN,beegsex.buzz
   - DOMAIN,beegsex.it.com
   - DOMAIN,beegsex.mobi
   - DOMAIN,beegsex.mom
@@ -55104,7 +55120,10 @@ payload:
   - DOMAIN,befuck.onl
   - DOMAIN,befuck.online
   - DOMAIN,befuck.pro
+  - DOMAIN,befuck.sexbigass.com
+  - DOMAIN,befuck.teenporner.com
   - DOMAIN,befuck.video
+  - DOMAIN,befuck.vintageporner.com
   - DOMAIN,befucks.homes
   - DOMAIN,begay.de
   - DOMAIN,begdat.com
@@ -55461,6 +55480,7 @@ payload:
   - DOMAIN,belovedboys.com
   - DOMAIN,belovemusic.com
   - DOMAIN,below.garden
+  - DOMAIN,belowporn.com
   - DOMAIN,belrose.eu
   - DOMAIN,belsexcams.nl
   - DOMAIN,belsletjes.nl
@@ -55477,6 +55497,7 @@ payload:
   - DOMAIN,bempir.net
   - DOMAIN,bemyhole.cam
   - DOMAIN,bemyhole.com
+  - DOMAIN,bemyhole.sexbigass.com
   - DOMAIN,bemyking.com
   - DOMAIN,bemysissy.com
   - DOMAIN,bemythrone.com
@@ -56971,6 +56992,7 @@ payload:
   - DOMAIN,bestporntub.quest
   - DOMAIN,bestporntub.xyz
   - DOMAIN,bestporntube.buzz
+  - DOMAIN,bestporntube.club
   - DOMAIN,bestporntube.co
   - DOMAIN,bestporntube.com
   - DOMAIN,bestporntube.me
@@ -57339,6 +57361,7 @@ payload:
   - DOMAIN,besuch-im-pornokino-lesbensex-kostenlos.pages.dev
   - DOMAIN,besuch-im-pornokino-sex-in-bottrop.pages.dev
   - DOMAIN,besuconas.com
+  - DOMAIN,besuty99.com
   - DOMAIN,besyolescort7.xyz
   - DOMAIN,beszamolok.com
   - DOMAIN,beszamolok.hu
@@ -58194,7 +58217,6 @@ payload:
   - DOMAIN,bifzj7.garden
   - DOMAIN,big-afro-mature-tits.com
   - DOMAIN,big-ass-porn.ru
-  - DOMAIN,big-ass.ru
   - DOMAIN,big-asses.com
   - DOMAIN,big-asses1.com
   - DOMAIN,big-big-big-gay.pages.dev
@@ -58895,6 +58917,8 @@ payload:
   - DOMAIN,bigfootbbw.com
   - DOMAIN,bigfootproof.com
   - DOMAIN,bigfreexxx.com
+  - DOMAIN,bigfuck-tv.milfsexyporn.com
+  - DOMAIN,bigfuck-tv.sexbigass.com
   - DOMAIN,bigfuck.com
   - DOMAIN,bigfuck.tv
   - DOMAIN,bigfuckingboobs.com
@@ -59319,6 +59343,7 @@ payload:
   - DOMAIN,bigtitscam.nl
   - DOMAIN,bigtitscams.net
   - DOMAIN,bigtitscamsters.com
+  - DOMAIN,bigtitscelebrities.com
   - DOMAIN,bigtitschat.net
   - DOMAIN,bigtitsclips.com
   - DOMAIN,bigtitscollege.com
@@ -59839,6 +59864,7 @@ payload:
   - DOMAIN,bingolxsitesi.xyz
   - DOMAIN,bingomeesters.nl
   - DOMAIN,bingoporno.com
+  - DOMAIN,bingoporno.pornerlesbian.com
   - DOMAIN,bingoputa.mxporno.com
   - DOMAIN,bingoqueenpaddy.uk
   - DOMAIN,bingosexe.com
@@ -63336,7 +63362,6 @@ payload:
   - DOMAIN,bodyheatxxx.com
   - DOMAIN,bodyinmind.com
   - DOMAIN,bodymod.cn
-  - DOMAIN,bodyoufqig.bond
   - DOMAIN,bodypainting-sex-extreme-selbstbefriedigung.pages.dev
   - DOMAIN,bodyporn.net
   - DOMAIN,bodyrockinliveinteractive.com
@@ -64005,7 +64030,6 @@ payload:
   - DOMAIN,bokepinfo.fit
   - DOMAIN,bokepinfo.fitness
   - DOMAIN,bokepinfo.icu
-  - DOMAIN,bokepinfo.info
   - DOMAIN,bokepinfo.rent
   - DOMAIN,bokepinfo.social
   - DOMAIN,bokepinfo.surf
@@ -64852,6 +64876,7 @@ payload:
   - DOMAIN,bondageschweiz.com
   - DOMAIN,bondagescreams.com
   - DOMAIN,bondagesex-xxx.com
+  - DOMAIN,bondagesex-xxx.pornerteen.com
   - DOMAIN,bondagesex.at
   - DOMAIN,bondagesex.net
   - DOMAIN,bondagesexblog.com
@@ -68121,7 +68146,6 @@ payload:
   - DOMAIN,browsergames2018.com
   - DOMAIN,browsermine.12finance.com
   - DOMAIN,browsermine.com
-  - DOMAIN,browsersurf.12finance.com
   - DOMAIN,browzo.com
   - DOMAIN,broxxx.com
   - DOMAIN,broxxx.pro
@@ -69339,6 +69363,7 @@ payload:
   - DOMAIN,buska26.com
   - DOMAIN,buskybar.com
   - DOMAIN,bussdownbettyblackonblackcrime.com
+  - DOMAIN,bussex.nl
   - DOMAIN,bussex.uk
   - DOMAIN,bussex.us
   - DOMAIN,bussiness.fr
@@ -70954,7 +70979,6 @@ payload:
   - DOMAIN,caibaedu.com
   - DOMAIN,caibaoyuan.com
   - DOMAIN,caicaijia.cn
-  - DOMAIN,caidadelpelo.org
   - DOMAIN,caidaocaijing.com
   - DOMAIN,caiez.com
   - DOMAIN,caifushangji.com.cn
@@ -71288,6 +71312,7 @@ payload:
   - DOMAIN,cam-chat-community.de
   - DOMAIN,cam-chat-community.net
   - DOMAIN,cam-chat-erotik-sexkontakte-seiten.pages.dev
+  - DOMAIN,cam-chat.online
   - DOMAIN,cam-chat.org
   - DOMAIN,cam-chatrooms.com
   - DOMAIN,cam-contacts.com
@@ -71902,6 +71927,7 @@ payload:
   - DOMAIN,camcommunity.org
   - DOMAIN,camconnect.xxx
   - DOMAIN,camconnections.live
+  - DOMAIN,camcontact.com
   - DOMAIN,camcontact.de
   - DOMAIN,camcontact.sexy
   - DOMAIN,camcontactos.es
@@ -72073,6 +72099,7 @@ payload:
   - DOMAIN,cameralux.sk
   - DOMAIN,cameralux.us
   - DOMAIN,cameralux.web.tr
+  - DOMAIN,cameramzxywz.bond
   - DOMAIN,cameraneeds.com
   - DOMAIN,cameranude.com
   - DOMAIN,camerapirve.com
@@ -72241,7 +72268,6 @@ payload:
   - DOMAIN,camgaychat.com
   - DOMAIN,camgays.com
   - DOMAIN,camgaysex.com
-  - DOMAIN,camgayslive.com
   - DOMAIN,camgazette.site
   - DOMAIN,camgem.com
   - DOMAIN,camghosts.com
@@ -73562,7 +73588,6 @@ payload:
   - DOMAIN,camslut.org
   - DOMAIN,camslut.tv
   - DOMAIN,camslut.us
-  - DOMAIN,camslutchat.com
   - DOMAIN,camslutplay.com
   - DOMAIN,camsluts.ca
   - DOMAIN,camsluts.com
@@ -73836,7 +73861,6 @@ payload:
   - DOMAIN,camtocamsex.org
   - DOMAIN,camtocamsexchat.com
   - DOMAIN,camtocamsexe.live
-  - DOMAIN,camtocamsexhere.com
   - DOMAIN,camtocamsexlive.com
   - DOMAIN,camtocamsexnow.com
   - DOMAIN,camtochat.fr
@@ -73854,6 +73878,7 @@ payload:
   - DOMAIN,camtoo.org
   - DOMAIN,camtopics.com
   - DOMAIN,camtorride.com
+  - DOMAIN,camtorride.pornerlesbian.com
   - DOMAIN,camtosex.com
   - DOMAIN,camtosexe.fr
   - DOMAIN,camtown.de
@@ -75869,6 +75894,7 @@ payload:
   - DOMAIN,cbdy38.com
   - DOMAIN,cbdy7.com
   - DOMAIN,cbdy9.com
+  - DOMAIN,cbesaesimply.bond
   - DOMAIN,cbescort.com
   - DOMAIN,cbeurocams.com
   - DOMAIN,cbexplorer.com
@@ -76991,7 +77017,6 @@ payload:
   - DOMAIN,celebskin.net
   - DOMAIN,celebsking.com
   - DOMAIN,celebslut.com
-  - DOMAIN,celebsnudefree.net
   - DOMAIN,celebsnudes.com
   - DOMAIN,celebsnudeworld.com
   - DOMAIN,celebspasswords.com
@@ -77103,7 +77128,6 @@ payload:
   - DOMAIN,centerfoldsblog.com
   - DOMAIN,centerfoldstrip.com
   - DOMAIN,centerfoldstrips.com
-  - DOMAIN,centerjrgd.bond
   - DOMAIN,centerlink.lol
   - DOMAIN,centerporns.com
   - DOMAIN,centersee.org
@@ -78322,6 +78346,7 @@ payload:
   - DOMAIN,chathostess.com
   - DOMAIN,chathostess.net
   - DOMAIN,chathostess.org
+  - DOMAIN,chathot.nl
   - DOMAIN,chathot.org
   - DOMAIN,chathotfree.com
   - DOMAIN,chathott.com
@@ -78489,6 +78514,7 @@ payload:
   - DOMAIN,chatsexeia.com
   - DOMAIN,chatsexfree.com
   - DOMAIN,chatsexgay.com
+  - DOMAIN,chatsexgirls.nl
   - DOMAIN,chatsexhub.com
   - DOMAIN,chatsexne.net
   - DOMAIN,chatsexo-com-es.pages.dev
@@ -79926,7 +79952,6 @@ payload:
   - DOMAIN,chimi205.cc
   - DOMAIN,chimi87.cc
   - DOMAIN,chimi88.cc
-  - DOMAIN,chimi93.cc
   - DOMAIN,chimi97.cc
   - DOMAIN,chimingbai.com
   - DOMAIN,chimiver.info
@@ -81259,7 +81284,6 @@ payload:
   - DOMAIN,chucks.mom
   - DOMAIN,chucuan.com
   - DOMAIN,chucungui.com
-  - DOMAIN,chudachudigolpo.xyz
   - DOMAIN,chudai.com
   - DOMAIN,chudai.live
   - DOMAIN,chudai.name
@@ -81883,7 +81907,6 @@ payload:
   - DOMAIN,citypornhd.com
   - DOMAIN,cityporno.org
   - DOMAIN,cityporno.top
-  - DOMAIN,citysecurity.nu
   - DOMAIN,citysex.com
   - DOMAIN,citysex.name
   - DOMAIN,citysexescort.online
@@ -82179,6 +82202,7 @@ payload:
   - DOMAIN,clairedamesxxx.com
   - DOMAIN,claireknightxxx.com
   - DOMAIN,clairemarsh.com
+  - DOMAIN,clairesslaves.com
   - DOMAIN,clairprod.com
   - DOMAIN,claitors.com
   - DOMAIN,clalie.cn
@@ -83680,6 +83704,7 @@ payload:
   - DOMAIN,cn-av.com
   - DOMAIN,cn-dadao.com
   - DOMAIN,cn-doway.com
+  - DOMAIN,cn-googie.com.cn
   - DOMAIN,cn-grease.com
   - DOMAIN,cn-haizhiyun.com
   - DOMAIN,cn-jean.com
@@ -83698,6 +83723,7 @@ payload:
   - DOMAIN,cn-yinli.com
   - DOMAIN,cn-zhongjie.com
   - DOMAIN,cn-zyc.com
+  - DOMAIN,cn.assxpic.com
   - DOMAIN,cn.av4.club
   - DOMAIN,cn.bellexpic.com
   - DOMAIN,cn.bootyxgirl.com
@@ -84208,6 +84234,7 @@ payload:
   - DOMAIN,coaching-et-formation-coaching.eu
   - DOMAIN,coachingstickyglue.com
   - DOMAIN,coachjes.com
+  - DOMAIN,coachkdeee.bond
   - DOMAIN,coachs401k.com
   - DOMAIN,coalition.garden
   - DOMAIN,coalitionagainstdomesticviolence.org
@@ -84986,6 +85013,8 @@ payload:
   - DOMAIN,comeatfish.com
   - DOMAIN,comeav.com
   - DOMAIN,comechochos.com
+  - DOMAIN,comechochos.teenporner.com
+  - DOMAIN,comechochos.vintageporner.com
   - DOMAIN,comedy.garden
   - DOMAIN,comedycentralporn.com
   - DOMAIN,comedypornhouse.com
@@ -85633,6 +85662,7 @@ payload:
   - DOMAIN,contadorapanama.com
   - DOMAIN,container.porn
   - DOMAIN,containersalesandrentals.com
+  - DOMAIN,containlapuyy.bond
   - DOMAIN,contatosexual.com
   - DOMAIN,contattishemale.com
   - DOMAIN,contattotelefonico.com
@@ -85738,7 +85768,6 @@ payload:
   - DOMAIN,cooby.io
   - DOMAIN,cooch.club
   - DOMAIN,cooch.tv
-  - DOMAIN,cooch7.com
   - DOMAIN,coochie.club
   - DOMAIN,coochies.com
   - DOMAIN,cookandbakecenter.com
@@ -85767,10 +85796,12 @@ payload:
   - DOMAIN,coolasiansex.click
   - DOMAIN,coolasiansex.shop
   - DOMAIN,coolasianxxx.click
+  - DOMAIN,coolbbwporn.analvideoporn.com
   - DOMAIN,coolbbwporn.com
   - DOMAIN,coolbearsdaily54.com
   - DOMAIN,coolbuddy.com
   - DOMAIN,coolcams.cc
+  - DOMAIN,coolchatfriends.com
   - DOMAIN,coolchinagayporn.cc
   - DOMAIN,coole-app.com
   - DOMAIN,cooleden.com
@@ -86140,7 +86171,6 @@ payload:
   - DOMAIN,cosplayporn.cc
   - DOMAIN,cosplayporn.co.uk
   - DOMAIN,cosplayporn.com
-  - DOMAIN,cosplayporn.me
   - DOMAIN,cosplayporn.online
   - DOMAIN,cosplayporn.org
   - DOMAIN,cosplayporn.vip
@@ -86181,6 +86211,7 @@ payload:
   - DOMAIN,cosporn.xyz
   - DOMAIN,cospuri.com
   - DOMAIN,cospuri.top
+  - DOMAIN,cossex.ru
   - DOMAIN,cossp1.cc
   - DOMAIN,cost2costescorts.in
   - DOMAIN,costablancaswingers.com
@@ -86329,7 +86360,6 @@ payload:
   - DOMAIN,countrypornvideo.com
   - DOMAIN,countrypussy.com
   - DOMAIN,countryxxxsex.com
-  - DOMAIN,countryzhvyj.bond
   - DOMAIN,couple-cam.com
   - DOMAIN,couple-cams.com
   - DOMAIN,couple-chat.com
@@ -86794,6 +86824,7 @@ payload:
   - DOMAIN,cqnxy.com
   - DOMAIN,cqo704.com
   - DOMAIN,cqo902.sbs
+  - DOMAIN,cqoaavailable.bond
   - DOMAIN,cqodgtp.cn
   - DOMAIN,cqodzgt.cn
   - DOMAIN,cqooo3.garden
@@ -88504,7 +88535,6 @@ payload:
   - DOMAIN,cuckoldingpersonals.com
   - DOMAIN,cuckoldingphonesex.com
   - DOMAIN,cuckoldingphonesexgirl.com
-  - DOMAIN,cuckoldingporn.com
   - DOMAIN,cuckoldingporn.pro
   - DOMAIN,cuckoldingsluts.com
   - DOMAIN,cuckoldingtube.com
@@ -89070,6 +89100,7 @@ payload:
   - DOMAIN,cumlouder.com
   - DOMAIN,cumlouder.me
   - DOMAIN,cumlouder.pro
+  - DOMAIN,cumlouder.sexbigass.com
   - DOMAIN,cumlovers.com
   - DOMAIN,cumlovers.net
   - DOMAIN,cumm.co.uk
@@ -89812,6 +89843,7 @@ payload:
   - DOMAIN,cuteshemalebigdick.com
   - DOMAIN,cuteshemalemodels.com
   - DOMAIN,cuteshemaleporn.com
+  - DOMAIN,cuteshemaleporn.sexbigass.com
   - DOMAIN,cutesluts.click
   - DOMAIN,cuteslutsfuck.com
   - DOMAIN,cuteslutsporn.com
@@ -90032,6 +90064,7 @@ payload:
   - DOMAIN,cx9.cn
   - DOMAIN,cxacjl.cyou
   - DOMAIN,cxafez.com
+  - DOMAIN,cxasbqfactor.bond
   - DOMAIN,cxbdml.com
   - DOMAIN,cxc607.sbs
   - DOMAIN,cxcdcy.com
@@ -90125,7 +90158,6 @@ payload:
   - DOMAIN,cyanempty.cn
   - DOMAIN,cyaoyjl.com
   - DOMAIN,cyb1990.com
-  - DOMAIN,cybachat.com
   - DOMAIN,cybdzw.com
   - DOMAIN,cyber-ecchi.com
   - DOMAIN,cyber-girl.de
@@ -90152,6 +90184,7 @@ payload:
   - DOMAIN,cyberdream.com
   - DOMAIN,cyberduck.fr
   - DOMAIN,cybererotica.be
+  - DOMAIN,cybererotica.com
   - DOMAIN,cybereroticadult.com
   - DOMAIN,cyberfappers.com
   - DOMAIN,cyberfh.life
@@ -91388,6 +91421,7 @@ payload:
   - DOMAIN,d8ee.idv.tw
   - DOMAIN,d8iu.com
   - DOMAIN,d8lf7fu3i.garden
+  - DOMAIN,d8mqbc.uh6jgub.com
   - DOMAIN,d8ou6l.garden
   - DOMAIN,d8st.cn
   - DOMAIN,d8w8b.com
@@ -91922,7 +91956,6 @@ payload:
   - DOMAIN,dahuangba.com
   - DOMAIN,dahyun.cn
   - DOMAIN,dai.ge
-  - DOMAIN,dai1top.cc
   - DOMAIN,daiana.it
   - DOMAIN,daicel.com.cn
   - DOMAIN,daichung.com
@@ -93502,6 +93535,7 @@ payload:
   - DOMAIN,dcfetishworld.com
   - DOMAIN,dcfygslc.com
   - DOMAIN,dcgfe.com
+  - DOMAIN,dcgnychistory.bond
   - DOMAIN,dcguanye.com
   - DOMAIN,dcgventures.com
   - DOMAIN,dch1688.com
@@ -93943,6 +93977,7 @@ payload:
   - DOMAIN,de-porno.com
   - DOMAIN,de-xvideos.com
   - DOMAIN,de.18insta.com
+  - DOMAIN,de.assxpic.com
   - DOMAIN,de.av4.club
   - DOMAIN,de.bellexpic.com
   - DOMAIN,de.boocam.tv
@@ -94122,6 +94157,7 @@ payload:
   - DOMAIN,decohubb.com
   - DOMAIN,decoinspiracion.com
   - DOMAIN,decolonize.org
+  - DOMAIN,decorativegirls.com
   - DOMAIN,decorativemodels.com
   - DOMAIN,decorshopgarden.fr
   - DOMAIN,decrease.garden
@@ -95780,6 +95816,7 @@ payload:
   - DOMAIN,destinymira-slut-training-w-rob-piper.pages.dev
   - DOMAIN,destinymoody.com
   - DOMAIN,destinyporn.com
+  - DOMAIN,destinyporn.pornerteen.com
   - DOMAIN,destock-teck.com
   - DOMAIN,destoons.com
   - DOMAIN,destore.com
@@ -96146,6 +96183,7 @@ payload:
   - DOMAIN,devshed.us.intellitxt.com
   - DOMAIN,devstvennici-porno.ru
   - DOMAIN,devushka-drochit.com
+  - DOMAIN,devushki-24.ru
   - DOMAIN,devwebporn.site
   - DOMAIN,devxxx.com
   - DOMAIN,devynreign.com
@@ -96196,7 +96234,6 @@ payload:
   - DOMAIN,dezinfo.net
   - DOMAIN,dezyred.com
   - DOMAIN,df-bet.com
-  - DOMAIN,df-fans.com
   - DOMAIN,df-ic.com
   - DOMAIN,df008.shop
   - DOMAIN,df0nfj.garden
@@ -97520,6 +97557,7 @@ payload:
   - DOMAIN,directddl.com
   - DOMAIN,directedownloads.nl
   - DOMAIN,direction-x.com
+  - DOMAIN,directioncvwy.bond
   - DOMAIN,directlinkpornworld.com
   - DOMAIN,directlive.be
   - DOMAIN,directmodelslive.com
@@ -97949,7 +97987,6 @@ payload:
   - DOMAIN,dirtygirls.com
   - DOMAIN,dirtygirls.nl
   - DOMAIN,dirtygirls.uk
-  - DOMAIN,dirtygirlstube.com
   - DOMAIN,dirtygirlz.space
   - DOMAIN,dirtygooddreams.com
   - DOMAIN,dirtygpt.ai
@@ -98091,7 +98128,6 @@ payload:
   - DOMAIN,dirtynicole.com
   - DOMAIN,dirtynicolex.com
   - DOMAIN,dirtynighttales.com
-  - DOMAIN,dirtynude.top
   - DOMAIN,dirtynudegirls.com
   - DOMAIN,dirtynudes.com
   - DOMAIN,dirtynudes.online
@@ -98133,6 +98169,8 @@ payload:
   - DOMAIN,dirtyporno.com
   - DOMAIN,dirtypornobitches.com
   - DOMAIN,dirtypornphotos.com
+  - DOMAIN,dirtypornphotos.swingporn.net
+  - DOMAIN,dirtypornphotos.vintageporner.com
   - DOMAIN,dirtypornpics.com
   - DOMAIN,dirtypornstars.com
   - DOMAIN,dirtypornvideo.com
@@ -98443,7 +98481,6 @@ payload:
   - DOMAIN,discoveraiporn.com
   - DOMAIN,discoverbalivilla.com
   - DOMAIN,discovercams.com
-  - DOMAIN,discoverfitt.bond
   - DOMAIN,discoverhagiang.com
   - DOMAIN,discoverlovegame.com
   - DOMAIN,discoversex.com
@@ -98733,6 +98770,7 @@ payload:
   - DOMAIN,divinerumor.com
   - DOMAIN,divineselfshots.com
   - DOMAIN,divinesexvideos.com
+  - DOMAIN,divinesiera.com
   - DOMAIN,divinestorm.net
   - DOMAIN,divineteengirls.com
   - DOMAIN,divineteenselfshots.com
@@ -101535,7 +101573,6 @@ payload:
   - DOMAIN,dpflixxx.com
   - DOMAIN,dpfreaks.com
   - DOMAIN,dpfucking.com
-  - DOMAIN,dpfveconomy.bond
   - DOMAIN,dpgangbang.com
   - DOMAIN,dpgfbrl.com.cn
   - DOMAIN,dpgttq.com
@@ -102730,7 +102767,6 @@ payload:
   - DOMAIN,duderanchpayperview.com
   - DOMAIN,dudes.com
   - DOMAIN,dudes.org
-  - DOMAIN,dudescam.com
   - DOMAIN,dudesfromviews.com
   - DOMAIN,dudesingayporn.com
   - DOMAIN,dudesnaked.com
@@ -105601,6 +105637,7 @@ payload:
   - DOMAIN,eeo24.top
   - DOMAIN,eep687.sbs
   - DOMAIN,eepassion.com
+  - DOMAIN,eepfvarious.bond
   - DOMAIN,eepizda.com
   - DOMAIN,eeporn.com
   - DOMAIN,eequal.org
@@ -106081,7 +106118,6 @@ payload:
   - DOMAIN,ejdkj.cn
   - DOMAIN,ejgjnrt.com
   - DOMAIN,ejia1688.com
-  - DOMAIN,ejial.cn
   - DOMAIN,ejiamall.com
   - DOMAIN,ejieyou.com
   - DOMAIN,ejingya.com
@@ -106327,6 +106363,7 @@ payload:
   - DOMAIN,elegantartbabes.com
   - DOMAIN,eleganterotica.top
   - DOMAIN,elegantescort.it
+  - DOMAIN,elegantfemdom.com
   - DOMAIN,elegantgranny.com
   - DOMAIN,elegantmatures.net
   - DOMAIN,elegantmomentslingerie.sexy
@@ -106660,6 +106697,7 @@ payload:
   - DOMAIN,elmjapan.com
   - DOMAIN,elmogaz.news
   - DOMAIN,elmundoporno.com
+  - DOMAIN,elmundoporno.pornerteen.com
   - DOMAIN,eln387.sbs
   - DOMAIN,elnora1.pro
   - DOMAIN,elnundoporno.com
@@ -106731,7 +106769,6 @@ payload:
   - DOMAIN,eluosiporn.net
   - DOMAIN,eluporn.com
   - DOMAIN,elurucorporation.org
-  - DOMAIN,elusive.ru
   - DOMAIN,eluxeerotic.com
   - DOMAIN,eluxer.net
   - DOMAIN,eluzhu.com
@@ -106982,6 +107019,7 @@ payload:
   - DOMAIN,empirewarzone.com
   - DOMAIN,empleoschatadultos.es
   - DOMAIN,empleosporno.com
+  - DOMAIN,employeefceu.bond
   - DOMAIN,employeewfkpf.bond
   - DOMAIN,employment.adult
   - DOMAIN,employment.porn
@@ -107064,6 +107102,7 @@ payload:
   - DOMAIN,en-youporn.com
   - DOMAIN,en.academic.ru
   - DOMAIN,en.anal365.club
+  - DOMAIN,en.assxpic.com
   - DOMAIN,en.av4.club
   - DOMAIN,en.bellexpic.com
   - DOMAIN,en.bootyxgirl.com
@@ -107362,6 +107401,7 @@ payload:
   - DOMAIN,enjoytosex.com
   - DOMAIN,enjoytricks.com
   - DOMAIN,enjoyvids.com
+  - DOMAIN,enjoywjkjn.bond
   - DOMAIN,enjoyx.com
   - DOMAIN,enjoyx.me
   - DOMAIN,enjoyxxx.club
@@ -107679,6 +107719,7 @@ payload:
   - DOMAIN,epicpornpics.com
   - DOMAIN,epicporntube.com
   - DOMAIN,epicpornvideos.com
+  - DOMAIN,epicpornvideos.pornerteen.com
   - DOMAIN,epicsaholic.com
   - DOMAIN,epicsex.com
   - DOMAIN,epicsex.nl
@@ -107756,6 +107797,7 @@ payload:
   - DOMAIN,eporner.digital
   - DOMAIN,eporner.download
   - DOMAIN,eporner.family
+  - DOMAIN,eporner.fatvideosporn.com
   - DOMAIN,eporner.fun
   - DOMAIN,eporner.garden
   - DOMAIN,eporner.gold
@@ -109085,7 +109127,6 @@ payload:
   - DOMAIN,erostreaming.com
   - DOMAIN,erostreams.com
   - DOMAIN,erostudios.com
-  - DOMAIN,erosugi-av.com
   - DOMAIN,erosuite.com
   - DOMAIN,erosuite.nl
   - DOMAIN,erosupport.com
@@ -110009,7 +110050,6 @@ payload:
   - DOMAIN,eroticstories24.com
   - DOMAIN,eroticstoriesai.com
   - DOMAIN,eroticstoriesforwomen.com
-  - DOMAIN,eroticstorieslive.com
   - DOMAIN,eroticstoriesvault.com
   - DOMAIN,eroticstoryhub.pages.dev
   - DOMAIN,eroticstudios.net
@@ -110915,7 +110955,6 @@ payload:
   - DOMAIN,erotologist.com
   - DOMAIN,erotomanblog.com
   - DOMAIN,erotop.lv
-  - DOMAIN,erotop.su
   - DOMAIN,erotopi.com
   - DOMAIN,erotorrent.ru
   - DOMAIN,erototaal.nl
@@ -111100,6 +111139,12 @@ payload:
   - DOMAIN,erzwungener-orgasmus-erotik-meppen.pages.dev
   - DOMAIN,es-academic.com
   - DOMAIN,es-hentai.com
+  - DOMAIN,es-pornhub.pornerlesbian.com
+  - DOMAIN,es-pornhub.pornoldnyoung.net
+  - DOMAIN,es-pornhub.swingporn.net
+  - DOMAIN,es-pornhub.vintageporner.com
+  - DOMAIN,es-youporn.bdsmvideosporn.com
+  - DOMAIN,es.assxpic.com
   - DOMAIN,es.av4.club
   - DOMAIN,es.bellexpic.com
   - DOMAIN,es.bootyxgirl.com
@@ -111278,6 +111323,7 @@ payload:
   - DOMAIN,escort-girls.tv
   - DOMAIN,escort-girlss.info
   - DOMAIN,escort-gorizia.com
+  - DOMAIN,escort-greece-angels.com
   - DOMAIN,escort-grosseto.com
   - DOMAIN,escort-guide.tv
   - DOMAIN,escort-guide.xxx
@@ -113620,7 +113666,6 @@ payload:
   - DOMAIN,everyfetishlive.com
   - DOMAIN,everymansdream.com
   - DOMAIN,everymature.com
-  - DOMAIN,everynlkpej.bond
   - DOMAIN,everypornpics.com
   - DOMAIN,everysextube.com
   - DOMAIN,everythingaboutsex.com
@@ -113632,6 +113677,7 @@ payload:
   - DOMAIN,evetgesexyfairy.com
   - DOMAIN,evexxx.com
   - DOMAIN,evexxx.me
+  - DOMAIN,evexxx.swingporn.net
   - DOMAIN,eveylavolatinaabuse.com
   - DOMAIN,evgenidis.com
   - DOMAIN,evgeniyakuteinikova.ru
@@ -113715,7 +113761,6 @@ payload:
   - DOMAIN,evlicift.com
   - DOMAIN,evlisohbet.org
   - DOMAIN,evlisohbet.site
-  - DOMAIN,evlisohbeti.net
   - DOMAIN,evmilpg.cn
   - DOMAIN,evmjce.asia
   - DOMAIN,evmland.com
@@ -113867,7 +113912,6 @@ payload:
   - DOMAIN,exam028.com
   - DOMAIN,examfx.co
   - DOMAIN,example01.info
-  - DOMAIN,exampleikem.bond
   - DOMAIN,examsexultsfaluns.sbs
   - DOMAIN,examsuccessng.com
   - DOMAIN,examways.com
@@ -114214,12 +114258,12 @@ payload:
   - DOMAIN,experiencehelenaprice.com
   - DOMAIN,experiencekris.com
   - DOMAIN,experiences-gay.com
-  - DOMAIN,experiencesgor.bond
   - DOMAIN,expertblack.com
   - DOMAIN,expertbookkeeping.services
   - DOMAIN,expertvintage.com
   - DOMAIN,expics.com
   - DOMAIN,explainos.com
+  - DOMAIN,explainugaj.bond
   - DOMAIN,explicit-material.net
   - DOMAIN,explicitcams.com
   - DOMAIN,explicite-art.com
@@ -114512,7 +114556,6 @@ payload:
   - DOMAIN,extremedildo.com
   - DOMAIN,extremedildos.xxx
   - DOMAIN,extremeebonysex.com
-  - DOMAIN,extremeeuropeans.com
   - DOMAIN,extremefansporn.com
   - DOMAIN,extremefantasycalls.com
   - DOMAIN,extremefantasyphoneplay.com
@@ -115962,6 +116005,7 @@ payload:
   - DOMAIN,famez.com
   - DOMAIN,famgay.com
   - DOMAIN,familia-vw.cl
+  - DOMAIN,familiaporn.com
   - DOMAIN,familiaporno.com
   - DOMAIN,familiarfathersparklingjudiciousexpect.sbs
   - DOMAIN,familienzahnaerzte.com
@@ -116124,7 +116168,6 @@ payload:
   - DOMAIN,familyxxx.cc
   - DOMAIN,familyxxx.co
   - DOMAIN,familyxxx.com
-  - DOMAIN,familyxxx.fun
   - DOMAIN,familyxxx.org
   - DOMAIN,familyxxx.vip
   - DOMAIN,familyxxxhd.com
@@ -116180,7 +116223,6 @@ payload:
   - DOMAIN,famousinternetgirls.info
   - DOMAIN,famousinternetgirls.vip
   - DOMAIN,famousinternetgirlsgalleries.com
-  - DOMAIN,famousinternetnudes.net
   - DOMAIN,famousmilf.com
   - DOMAIN,famousnipple.com
   - DOMAIN,famousnudegirls.com
@@ -117018,7 +117060,9 @@ payload:
   - DOMAIN,fapoleaks.com
   - DOMAIN,fapomania.com
   - DOMAIN,fapongayporn.com
+  - DOMAIN,faponhd.bigtitsporner.com
   - DOMAIN,faponhd.com
+  - DOMAIN,faponhd.milfsexyporn.com
   - DOMAIN,faponic.com
   - DOMAIN,faponix.com
   - DOMAIN,fapopedia-net.zproxy.org
@@ -117951,6 +117995,7 @@ payload:
   - DOMAIN,fcl.ink
   - DOMAIN,fclurong.com
   - DOMAIN,fcmnv.cc
+  - DOMAIN,fcmwercommunity.bond
   - DOMAIN,fcnadult.com
   - DOMAIN,fcnp.lat
   - DOMAIN,fcnudes.com
@@ -118908,6 +118953,10 @@ payload:
   - DOMAIN,femdomzzz.com
   - DOMAIN,femdorado.com
   - DOMAIN,femefun.com
+  - DOMAIN,femefun.sexbigass.com
+  - DOMAIN,femefun.sexymomporn.com
+  - DOMAIN,femefun.vintageporner.com
+  - DOMAIN,femefun.youngporner.com
   - DOMAIN,femeigoale.com
   - DOMAIN,femeigoale.top
   - DOMAIN,femeisexi.ro
@@ -119161,7 +119210,6 @@ payload:
   - DOMAIN,feralamateursx.com
   - DOMAIN,feralcams.com
   - DOMAIN,feralsex.com
-  - DOMAIN,feralslut.blog
   - DOMAIN,ferame.com
   - DOMAIN,ferdi1732.online
   - DOMAIN,feredo.cc
@@ -119917,6 +119965,7 @@ payload:
   - DOMAIN,fetishphonesexblog.com
   - DOMAIN,fetishphonesexmommy.com
   - DOMAIN,fetishphonesexnumbers.com
+  - DOMAIN,fetishphoria.com
   - DOMAIN,fetishpied.com
   - DOMAIN,fetishpiedi.it
   - DOMAIN,fetishplaatjes.nl
@@ -120799,6 +120848,7 @@ payload:
   - DOMAIN,figura.shop
   - DOMAIN,figurefetish.com
   - DOMAIN,figurefetish.pages.dev
+  - DOMAIN,figuretciov.bond
   - DOMAIN,figurewhoreleglock.com
   - DOMAIN,figurinemodel.com
   - DOMAIN,figuringmoneyout.com
@@ -121156,7 +121206,6 @@ payload:
   - DOMAIN,filmepornogostoso.com
   - DOMAIN,filmepornography.pages.dev
   - DOMAIN,filmepornogratis.live
-  - DOMAIN,filmepornogratis.org
   - DOMAIN,filmepornogratuite.net
   - DOMAIN,filmepornohd.net
   - DOMAIN,filmepornohd.xxx
@@ -123849,6 +123898,7 @@ payload:
   - DOMAIN,footcuties.com
   - DOMAIN,footdomcash.com
   - DOMAIN,footdomination-clips.com
+  - DOMAIN,footdomination.org
   - DOMAIN,footdomination.xxx
   - DOMAIN,footdominationvideos.com
   - DOMAIN,footdominatrix.com
@@ -123898,6 +123948,7 @@ payload:
   - DOMAIN,footfetishchatroom.com
   - DOMAIN,footfetishchatrooms.co.uk
   - DOMAIN,footfetishchatrooms.com
+  - DOMAIN,footfetishcity.com
   - DOMAIN,footfetishclips.com
   - DOMAIN,footfetishclips4sale.com
   - DOMAIN,footfetishclub.co.uk
@@ -124374,6 +124425,7 @@ payload:
   - DOMAIN,forum-wichsen-erotik-massagen-karlsruhe.pages.dev
   - DOMAIN,forum-x.com
   - DOMAIN,forum.bearchive.co
+  - DOMAIN,forum.masterchild.ru
   - DOMAIN,forum.nekoplus.com
   - DOMAIN,forum.onlygags.com
   - DOMAIN,forum.ragnarokdeep.com
@@ -124607,6 +124659,7 @@ payload:
   - DOMAIN,foxhometubeporn.pages.dev
   - DOMAIN,foxhq.com
   - DOMAIN,foxhq.org
+  - DOMAIN,foxhq.sexbigass.com
   - DOMAIN,foxhqcams.com
   - DOMAIN,foxhqlive.com
   - DOMAIN,foxiielts.com
@@ -124749,6 +124802,8 @@ payload:
   - DOMAIN,fpmap.com
   - DOMAIN,fpn756.sbs
   - DOMAIN,fpnweb.com
+  - DOMAIN,fpo-xxx.sexbigass.com
+  - DOMAIN,fpo-xxx.youngporner.com
   - DOMAIN,fpo.pornovista.org
   - DOMAIN,fpo.wtf
   - DOMAIN,fpo.xxx
@@ -124842,9 +124897,11 @@ payload:
   - DOMAIN,fqzxy.com
   - DOMAIN,fqzy.me
   - DOMAIN,fr-porn.com
+  - DOMAIN,fr-xhamster.teenporner.com
   - DOMAIN,fr-xvideos.com
   - DOMAIN,fr.amp.gtp.fyi
   - DOMAIN,fr.appszoom.com
+  - DOMAIN,fr.assxpic.com
   - DOMAIN,fr.bellexpic.com
   - DOMAIN,fr.bootyxgirl.com
   - DOMAIN,fr.bunnyxgirl.com
@@ -125017,7 +125074,6 @@ payload:
   - DOMAIN,frankiebabe.com
   - DOMAIN,franklin77.cn
   - DOMAIN,franklintowninn.com
-  - DOMAIN,frankrock.com
   - DOMAIN,franks-tgirl-world.com
   - DOMAIN,franks-tgirls-world.com
   - DOMAIN,franks-tgirls.com
@@ -125435,6 +125491,7 @@ payload:
   - DOMAIN,free-porn-sex-erotic-stories.com
   - DOMAIN,free-porn-sex-xxx-hardcore-stories.com
   - DOMAIN,free-porn-sex.eu
+  - DOMAIN,free-porn-site.pornerteen.com
   - DOMAIN,free-porn-stars.com
   - DOMAIN,free-porn-videos.club
   - DOMAIN,free-porn-vids.com
@@ -125896,6 +125953,7 @@ payload:
   - DOMAIN,freebbwcams.org
   - DOMAIN,freebbwlivecam.com
   - DOMAIN,freebbwmovs.com
+  - DOMAIN,freebbwmovs.teenporner.com
   - DOMAIN,freebbwphotos.com
   - DOMAIN,freebbwporn.biz
   - DOMAIN,freebbwporn.cc
@@ -126395,6 +126453,7 @@ payload:
   - DOMAIN,freegaypics.de
   - DOMAIN,freegaypix.com
   - DOMAIN,freegaypix.net
+  - DOMAIN,freegayporn-fun.pornerteen.com
   - DOMAIN,freegayporn.cfd
   - DOMAIN,freegayporn.click
   - DOMAIN,freegayporn.club
@@ -126616,7 +126675,6 @@ payload:
   - DOMAIN,freehotsexchat.com
   - DOMAIN,freehotsexycamgirls.com
   - DOMAIN,freehottestvideo.com
-  - DOMAIN,freehottube.net
   - DOMAIN,freehotwebcams.net
   - DOMAIN,freehotwhores.com
   - DOMAIN,freehousewivessexcams.com
@@ -127285,6 +127343,7 @@ payload:
   - DOMAIN,freeporn.games
   - DOMAIN,freeporn.gg
   - DOMAIN,freeporn.guru
+  - DOMAIN,freeporn.homes
   - DOMAIN,freeporn.info
   - DOMAIN,freeporn.kim
   - DOMAIN,freeporn.lat
@@ -127333,7 +127392,6 @@ payload:
   - DOMAIN,freeporn8.net
   - DOMAIN,freeporn88.com
   - DOMAIN,freeporn9.com
-  - DOMAIN,freeporn99.net
   - DOMAIN,freeporna.cz
   - DOMAIN,freepornactress.pages.dev
   - DOMAIN,freepornadvance.com
@@ -127395,7 +127453,10 @@ payload:
   - DOMAIN,freeporncams.pw
   - DOMAIN,freeporncams.xxx
   - DOMAIN,freeporncamslive.com
+  - DOMAIN,freeporncategories.grannyporner.com
   - DOMAIN,freeporncave.com
+  - DOMAIN,freeporncave.pornerlesbian.com
+  - DOMAIN,freeporncave.transpornerx.com
   - DOMAIN,freeporncelebrity.pages.dev
   - DOMAIN,freeporncenter.com
   - DOMAIN,freeporncharts.com
@@ -127591,6 +127652,7 @@ payload:
   - DOMAIN,freepornnote.com
   - DOMAIN,freepornnxnx.pages.dev
   - DOMAIN,freeporno-1b7.pages.dev
+  - DOMAIN,freeporno-work.pornerteen.com
   - DOMAIN,freeporno.asia
   - DOMAIN,freeporno.be
   - DOMAIN,freeporno.click
@@ -127857,6 +127919,8 @@ payload:
   - DOMAIN,freepornvideoamateur.pages.dev
   - DOMAIN,freepornvideohd.com
   - DOMAIN,freepornvideos-eaq.pages.dev
+  - DOMAIN,freepornvideos-life.pornhotguysfuck.com
+  - DOMAIN,freepornvideos-life.sexblowbang.com
   - DOMAIN,freepornvideos.app
   - DOMAIN,freepornvideos.click
   - DOMAIN,freepornvideos.club
@@ -129235,7 +129299,6 @@ payload:
   - DOMAIN,frgporn.com
   - DOMAIN,frgporncom.website
   - DOMAIN,frhdporn.cc
-  - DOMAIN,frhdporn.com
   - DOMAIN,fri284.sbs
   - DOMAIN,fricams.com
   - DOMAIN,frickyporn.com
@@ -130192,7 +130255,6 @@ payload:
   - DOMAIN,fuckedintransit.com
   - DOMAIN,fuckedlinks.com
   - DOMAIN,fuckedlivevideo.com
-  - DOMAIN,fuckedmilf.com
   - DOMAIN,fuckedmomstube.com
   - DOMAIN,fuckedmomtube.com
   - DOMAIN,fuckedmovie.com
@@ -130448,7 +130510,6 @@ payload:
   - DOMAIN,fuckingcurves.com
   - DOMAIN,fuckingdark.com
   - DOMAIN,fuckingdeep.com
-  - DOMAIN,fuckingdesi.com
   - DOMAIN,fuckingdirtysluts.com
   - DOMAIN,fuckingdoctor.com
   - DOMAIN,fuckingdumb.com
@@ -130601,6 +130662,7 @@ payload:
   - DOMAIN,fuckinyourcity.com
   - DOMAIN,fuckiowa.com
   - DOMAIN,fuckiporn.com
+  - DOMAIN,fuckiporn.mompovsex.com
   - DOMAIN,fuckisex.com
   - DOMAIN,fuckish.com
   - DOMAIN,fuckiss.org
@@ -130873,6 +130935,7 @@ payload:
   - DOMAIN,fucksociety.club
   - DOMAIN,fucksok.com
   - DOMAIN,fucksporn.com
+  - DOMAIN,fucksporn.swingporn.net
   - DOMAIN,fucksporno.com
   - DOMAIN,fuckssisterporn.pages.dev
   - DOMAIN,fuckssistersex.pages.dev
@@ -131748,6 +131811,7 @@ payload:
   - DOMAIN,funnyundies.com
   - DOMAIN,funnyxxxtube.com
   - DOMAIN,funnyxxxvideos.com
+  - DOMAIN,funpageexchange.com
   - DOMAIN,funparty.com.cn
   - DOMAIN,funphotoguys.com
   - DOMAIN,funpic.hu
@@ -132206,6 +132270,7 @@ payload:
   - DOMAIN,fvlminata.com
   - DOMAIN,fvm031.sbs
   - DOMAIN,fvm550.sbs
+  - DOMAIN,fvnvvymessage.bond
   - DOMAIN,fvp890.sbs
   - DOMAIN,fvporno.shop
   - DOMAIN,fvr023.sbs
@@ -132907,6 +132972,7 @@ payload:
   - DOMAIN,gaigoihanoi.pro
   - DOMAIN,gaigoihue.xyz
   - DOMAIN,gaigoikiemdinh.net
+  - DOMAIN,gaigoikynu.xyz
   - DOMAIN,gaigoilauxanh.us
   - DOMAIN,gaigoilauxanh.xyz
   - DOMAIN,gaigoinhanh1.com
@@ -133189,6 +133255,7 @@ payload:
   - DOMAIN,gamemaxxx.ru
   - DOMAIN,gamemine.com
   - DOMAIN,gameof11.com
+  - DOMAIN,gameofbones.net
   - DOMAIN,gameofcums.com
   - DOMAIN,gameoflust2.com
   - DOMAIN,gameofporn.com
@@ -133859,7 +133926,6 @@ payload:
   - DOMAIN,gay-ecorts-nara-mig-sverige.xyz
   - DOMAIN,gay-ecstasy.com
   - DOMAIN,gay-encounters.com
-  - DOMAIN,gay-ero-video.com
   - DOMAIN,gay-erotic.de
   - DOMAIN,gay-escort-kln-hamster-porno-sex.pages.dev
   - DOMAIN,gay-escorts.london
@@ -136477,6 +136543,7 @@ payload:
   - DOMAIN,gaymaletub.online
   - DOMAIN,gaymaletub3.com
   - DOMAIN,gaymaletubd.com
+  - DOMAIN,gaymaletube-asia.mompovsex.com
   - DOMAIN,gaymaletube.asia
   - DOMAIN,gaymaletube.cam
   - DOMAIN,gaymaletube.cc
@@ -136988,7 +137055,6 @@ payload:
   - DOMAIN,gaypirnvip.mobi
   - DOMAIN,gaypiss.com
   - DOMAIN,gaypissex.com
-  - DOMAIN,gaypissing.net
   - DOMAIN,gaypissing.vip
   - DOMAIN,gaypissingwaterspots.com
   - DOMAIN,gaypix.nl
@@ -138070,10 +138136,10 @@ payload:
   - DOMAIN,gays-cruising.de
   - DOMAIN,gays-cruising.top
   - DOMAIN,gays-in-love.com
-  - DOMAIN,gays-live.com
   - DOMAIN,gays-monaco-com.pages.dev
   - DOMAIN,gays-monaco.com
   - DOMAIN,gays-porno.com
+  - DOMAIN,gays-rest.youngporner.com
   - DOMAIN,gays-union.com
   - DOMAIN,gays-xxx-tube.com
   - DOMAIN,gays-xxx.com
@@ -141574,7 +141640,6 @@ payload:
   - DOMAIN,gentsex.com
   - DOMAIN,gentxxx.com
   - DOMAIN,genuine-london-swingers.com
-  - DOMAIN,genuineamateurs.com
   - DOMAIN,genuinebritishamateur.com
   - DOMAIN,genuinecams.com
   - DOMAIN,genuinefeatures.com
@@ -141739,7 +141804,6 @@ payload:
   - DOMAIN,germansexporn.com
   - DOMAIN,germansexporno.com
   - DOMAIN,germansextube.biz
-  - DOMAIN,germansextube.goldenshower.info
   - DOMAIN,germansextube.javpornadult.com
   - DOMAIN,germansextube.net
   - DOMAIN,germansgonewild.com
@@ -143202,7 +143266,7 @@ payload:
   - DOMAIN,gigantits.xxx
   - DOMAIN,gigapersonals.com
   - DOMAIN,gigapic.com
-  - DOMAIN,gigaporno.ru
+  - DOMAIN,gigaporn.org
   - DOMAIN,gigapornos.com
   - DOMAIN,gigapornstars.com
   - DOMAIN,gigaporntube.com
@@ -144168,7 +144232,6 @@ payload:
   - DOMAIN,girlsunderarrest.com
   - DOMAIN,girlsundressing.com
   - DOMAIN,girlsvideoonline.info
-  - DOMAIN,girlswagroup.link
   - DOMAIN,girlswallowed.com
   - DOMAIN,girlswantcock.com
   - DOMAIN,girlswatchporn.live
@@ -145204,6 +145267,8 @@ payload:
   - DOMAIN,godsd.xyz
   - DOMAIN,godsgirls.com
   - DOMAIN,godsofadult.com
+  - DOMAIN,godsofadult.swingporn.net
+  - DOMAIN,godsofadult.transpornerx.com
   - DOMAIN,godsofmen.com
   - DOMAIN,godude.link
   - DOMAIN,godzillaporno.click
@@ -145233,7 +145298,9 @@ payload:
   - DOMAIN,gofreeporn.com
   - DOMAIN,gofreesex.com
   - DOMAIN,gofuck.com
+  - DOMAIN,gofucker.bigtitsvideosporn.com
   - DOMAIN,gofucker.com
+  - DOMAIN,gofucker.hotdaddyporn.com
   - DOMAIN,gofucker.net
   - DOMAIN,gofuckmenow.com
   - DOMAIN,gofucknow.com
@@ -145763,7 +145830,6 @@ payload:
   - DOMAIN,good-tips.info
   - DOMAIN,good-tube.net
   - DOMAIN,good1218.com
-  - DOMAIN,good2g.com
   - DOMAIN,good5320.com
   - DOMAIN,goodacg.com
   - DOMAIN,goodasianporn.cc
@@ -147302,7 +147368,6 @@ payload:
   - DOMAIN,gratisporno.nl
   - DOMAIN,gratispornocams.com
   - DOMAIN,gratispornofilm.biz
-  - DOMAIN,gratispornofilm.net
   - DOMAIN,gratispornofilm.nl
   - DOMAIN,gratispornofilm.top
   - DOMAIN,gratispornofilme.org
@@ -148107,6 +148172,7 @@ payload:
   - DOMAIN,gt30.sbs
   - DOMAIN,gt37421.com
   - DOMAIN,gt37421.shop
+  - DOMAIN,gt536.top
   - DOMAIN,gt781.sbs
   - DOMAIN,gt821.top
   - DOMAIN,gt829.top
@@ -150395,6 +150461,7 @@ payload:
   - DOMAIN,hairymaturepics.me
   - DOMAIN,hairymatureporn.one
   - DOMAIN,hairymaturepussy.net
+  - DOMAIN,hairymaturetube.com
   - DOMAIN,hairymaturewomen.com
   - DOMAIN,hairymeetups.com
   - DOMAIN,hairymen.com
@@ -150651,6 +150718,7 @@ payload:
   - DOMAIN,halawiyati.com
   - DOMAIN,halct.cn
   - DOMAIN,haldern-blog.de
+  - DOMAIN,halem.eu
   - DOMAIN,halemov.cc
   - DOMAIN,haley-lane-porn.pages.dev
   - DOMAIN,haleyrosescatporn.com
@@ -151284,7 +151352,6 @@ payload:
   - DOMAIN,hanyuanjiaoyu.cn
   - DOMAIN,hanyuwh.com
   - DOMAIN,hanzfon.com
-  - DOMAIN,hanzhangzhendao.com
   - DOMAIN,hanzhuzi.com
   - DOMAIN,hanzixxx.pages.dev
   - DOMAIN,hanzuowang.com
@@ -152469,7 +152536,6 @@ payload:
   - DOMAIN,haveasec.com
   - DOMAIN,havefun-livehot-grilsex.pages.dev
   - DOMAIN,havefunporn.com
-  - DOMAIN,havekvdbss.bond
   - DOMAIN,havematureporn.com
   - DOMAIN,haven-place.com
   - DOMAIN,havengine.lol
@@ -153708,7 +153774,6 @@ payload:
   - DOMAIN,hdhub.surf
   - DOMAIN,hdhub4u.co
   - DOMAIN,hdhubs.blog
-  - DOMAIN,hdhubs.lat
   - DOMAIN,hdhubs.lol
   - DOMAIN,hdhubs.my
   - DOMAIN,hdhubs.online
@@ -154126,7 +154191,6 @@ payload:
   - DOMAIN,hdpornlist.com
   - DOMAIN,hdpornlive.pages.dev
   - DOMAIN,hdpornlove.com
-  - DOMAIN,hdpornlove.net
   - DOMAIN,hdpornly.com
   - DOMAIN,hdpornmasturbation.pages.dev
   - DOMAIN,hdpornmax.com
@@ -154392,7 +154456,6 @@ payload:
   - DOMAIN,hdpornolar.com
   - DOMAIN,hdpornolarxxx.online
   - DOMAIN,hdpornomics.com
-  - DOMAIN,hdpornondemand.com
   - DOMAIN,hdpornone.cc
   - DOMAIN,hdpornonline.com
   - DOMAIN,hdpornoo.com
@@ -154676,7 +154739,6 @@ payload:
   - DOMAIN,hdsexvedio.com
   - DOMAIN,hdsexvideo.net
   - DOMAIN,hdsexvideo.xxx
-  - DOMAIN,hdsexvideocn1.com
   - DOMAIN,hdsexvideos.cc
   - DOMAIN,hdsexvideos.fun
   - DOMAIN,hdsexvideos.su
@@ -154738,7 +154800,6 @@ payload:
   - DOMAIN,hdsubxcj.shop
   - DOMAIN,hdsubxf.shop
   - DOMAIN,hdsubxk.shop
-  - DOMAIN,hdsubxq2.sbs
   - DOMAIN,hdsubxsu.shop
   - DOMAIN,hdsubxx.top
   - DOMAIN,hdsubxy1.shop
@@ -154852,7 +154913,6 @@ payload:
   - DOMAIN,hdvipizle.sbs
   - DOMAIN,hdvipizle.top
   - DOMAIN,hdvipizle.xyz
-  - DOMAIN,hdvlrgrowth.bond
   - DOMAIN,hdvnbtdt.org
   - DOMAIN,hdvoyeur.com
   - DOMAIN,hdvpass.com
@@ -156343,7 +156403,6 @@ payload:
   - DOMAIN,hentaicrew.com
   - DOMAIN,hentaicrot.com
   - DOMAIN,hentaicrunch.com
-  - DOMAIN,hentaicrunch.tv
   - DOMAIN,hentaicube.net
   - DOMAIN,hentaicupid.com
   - DOMAIN,hentaid.tv
@@ -156923,7 +156982,6 @@ payload:
   - DOMAIN,hentaivn.taxi
   - DOMAIN,hentaivn.team
   - DOMAIN,hentaivn.tv
-  - DOMAIN,hentaivngo.xyz
   - DOMAIN,hentaivnn.me
   - DOMAIN,hentaivnn.net
   - DOMAIN,hentaivnpro.net
@@ -157125,7 +157183,6 @@ payload:
   - DOMAIN,heovl.cc
   - DOMAIN,heovl.com
   - DOMAIN,heovl.day
-  - DOMAIN,heovl.dev
   - DOMAIN,heovl.diy
   - DOMAIN,heovl.fit
   - DOMAIN,heovl.fun
@@ -157668,7 +157725,6 @@ payload:
   - DOMAIN,hfz99.com
   - DOMAIN,hfzbbkj.com
   - DOMAIN,hfzfw.com
-  - DOMAIN,hfzgmemory.bond
   - DOMAIN,hfzhishui.com
   - DOMAIN,hfzhphsh.com
   - DOMAIN,hfzijin.com
@@ -158548,6 +158604,7 @@ payload:
   - DOMAIN,himmelriket.se
   - DOMAIN,himoke.com
   - DOMAIN,himselfnude.com
+  - DOMAIN,himselfqyhpak.bond
   - DOMAIN,himum.cn
   - DOMAIN,himymeta.com
   - DOMAIN,hinacoral.org
@@ -159111,6 +159168,7 @@ payload:
   - DOMAIN,hitbdsm.com
   - DOMAIN,hitbdsm.pages.dev
   - DOMAIN,hitboom.net
+  - DOMAIN,hitboom.vintageporner.com
   - DOMAIN,hitchbitch.com
   - DOMAIN,hitchhikerporn.com
   - DOMAIN,hitchhikersex.com
@@ -160740,7 +160798,6 @@ payload:
   - DOMAIN,holyshemale.com
   - DOMAIN,holyshemales.com
   - DOMAIN,holyspiritconferencechicago.com
-  - DOMAIN,holytaco.com
   - DOMAIN,hom839.sbs
   - DOMAIN,homaha.ru
   - DOMAIN,hombrebuscahombreenusa.com
@@ -160771,7 +160828,6 @@ payload:
   - DOMAIN,home611.com
   - DOMAIN,homeadultvideos.com
   - DOMAIN,homealonemilfs.com
-  - DOMAIN,homealonesluts.com
   - DOMAIN,homealonewives.co.uk
   - DOMAIN,homeamateurfucking.com
   - DOMAIN,homeamateursex.com
@@ -161001,7 +161057,6 @@ payload:
   - DOMAIN,homemadesexxx.com
   - DOMAIN,homemadeslut.com
   - DOMAIN,homemadespankingvideos.com
-  - DOMAIN,homemadestuds.com
   - DOMAIN,homemadetapes.com
   - DOMAIN,homemadetube.com
   - DOMAIN,homemadetube.net
@@ -161594,7 +161649,6 @@ payload:
   - DOMAIN,hongshuangxing.com
   - DOMAIN,hongt8.cc
   - DOMAIN,hongtaihuagong.com
-  - DOMAIN,hongtaiweixiu.com
   - DOMAIN,hongtao-shipinb.cn
   - DOMAIN,hongtao-shiping.cn
   - DOMAIN,hongtao-shipintv.cn
@@ -161793,7 +161847,6 @@ payload:
   - DOMAIN,hopecnc.com
   - DOMAIN,hopeharper.com
   - DOMAIN,hopehowellxxx.com
-  - DOMAIN,hopejnue.bond
   - DOMAIN,hopelessly.gay
   - DOMAIN,hopiaks.com
   - DOMAIN,hopingforsex.com
@@ -163460,7 +163513,6 @@ payload:
   - DOMAIN,hotcrazypov.com
   - DOMAIN,hotcreampie.com
   - DOMAIN,hotcreampieporn.com
-  - DOMAIN,hotcuckoldwife.com
   - DOMAIN,hotcumloads.vip
   - DOMAIN,hotcumporn.com
   - DOMAIN,hotcumshot.pages.dev
@@ -163577,6 +163629,7 @@ payload:
   - DOMAIN,hotescorts.si
   - DOMAIN,hotescorts.sk
   - DOMAIN,hotescortsdelhi.com
+  - DOMAIN,hotesextubes.com
   - DOMAIN,hotestporn.com
   - DOMAIN,hoteuropussies.com
   - DOMAIN,hoteurostuds.com
@@ -163593,7 +163646,6 @@ payload:
   - DOMAIN,hotfatgirls.org
   - DOMAIN,hotfatporn.com
   - DOMAIN,hotfattube.com
-  - DOMAIN,hotfattygirl.com
   - DOMAIN,hotfatxxx.com
   - DOMAIN,hotfemales.webcam
   - DOMAIN,hotfetish.com
@@ -163806,7 +163858,6 @@ payload:
   - DOMAIN,hotgirlspornpics.com
   - DOMAIN,hotgirlspornvideos.com
   - DOMAIN,hotgirlspussy.com
-  - DOMAIN,hotgirlsspanked.com
   - DOMAIN,hotgirlstripping.com
   - DOMAIN,hotgirlsusa.com
   - DOMAIN,hotgirlsvips.com.br
@@ -164536,6 +164587,7 @@ payload:
   - DOMAIN,hotpornmovies.click
   - DOMAIN,hotpornnav.com
   - DOMAIN,hotpornnow.xyz
+  - DOMAIN,hotporno-pro.maturexporner.com
   - DOMAIN,hotporno.cc
   - DOMAIN,hotporno.cz
   - DOMAIN,hotporno.info
@@ -164859,7 +164911,6 @@ payload:
   - DOMAIN,hotsexymilfs.com
   - DOMAIN,hotsexymodels.com
   - DOMAIN,hotsexynakedgirls.com
-  - DOMAIN,hotsexynudes.com
   - DOMAIN,hotsexyplumpers.com
   - DOMAIN,hotsexyporn.com
   - DOMAIN,hotsexypornpics.com
@@ -166140,6 +166191,7 @@ payload:
   - DOMAIN,hqz6.com
   - DOMAIN,hqzgps.com
   - DOMAIN,hqzkedu.com
+  - DOMAIN,hqzmlerecognize.bond
   - DOMAIN,hqzszp.com
   - DOMAIN,hqzw-yz.com
   - DOMAIN,hr.royalcams.com
@@ -166332,7 +166384,6 @@ payload:
   - DOMAIN,hsexyihg.cc
   - DOMAIN,hsfk.cc
   - DOMAIN,hsfnf.com
-  - DOMAIN,hsfnnwhich.bond
   - DOMAIN,hsftjl.com
   - DOMAIN,hsfwwl.com
   - DOMAIN,hsgirl.com
@@ -166441,9 +166492,9 @@ payload:
   - DOMAIN,hstyf.com
   - DOMAIN,hstzjc.cn
   - DOMAIN,hsu-chi.com
-  - DOMAIN,hsujofficial.bond
   - DOMAIN,hsum536.com
   - DOMAIN,hsvdating.net
+  - DOMAIN,hsvjvroc.top
   - DOMAIN,hsw365.com
   - DOMAIN,hswlkeji.com
   - DOMAIN,hswx3.top
@@ -169069,6 +169120,7 @@ payload:
   - DOMAIN,hzm168.com
   - DOMAIN,hzm928.sbs
   - DOMAIN,hzmd01.xyz
+  - DOMAIN,hzmigparticular.bond
   - DOMAIN,hzmingtai.com
   - DOMAIN,hzminrui.com
   - DOMAIN,hzmxdz.cn
@@ -169985,6 +170037,7 @@ payload:
   - DOMAIN,iceporn.club
   - DOMAIN,iceporn.com
   - DOMAIN,iceporn.net
+  - DOMAIN,iceporn.oldyoungprn.com
   - DOMAIN,iceporn.tube
   - DOMAIN,iceporn.tv
   - DOMAIN,iceporn.xxx
@@ -170129,6 +170182,7 @@ payload:
   - DOMAIN,iczw.cn
   - DOMAIN,id-porn.com
   - DOMAIN,id-regal.com
+  - DOMAIN,id.assxpic.com
   - DOMAIN,id.bellexpic.com
   - DOMAIN,id.bootyxgirl.com
   - DOMAIN,id.bunnyxgirl.com
@@ -171162,6 +171216,7 @@ payload:
   - DOMAIN,ilgim.net
   - DOMAIN,ilh157.sbs
   - DOMAIN,ilhadoporn.com
+  - DOMAIN,ilhadoporn.grannyporner.com
   - DOMAIN,ilhadoprazer.com.br
   - DOMAIN,ilhandogan.de
   - DOMAIN,ili623.sbs
@@ -171496,6 +171551,7 @@ payload:
   - DOMAIN,imagevenue.com
   - DOMAIN,imageweb.ws
   - DOMAIN,imagezilla.net
+  - DOMAIN,imageznawuy.bond
   - DOMAIN,imagezog.com
   - DOMAIN,imaginariovirtual.com
   - DOMAIN,imagination-theater.org
@@ -171536,6 +171592,7 @@ payload:
   - DOMAIN,imap.seznnam.cz
   - DOMAIN,imap2.bestporntube.me
   - DOMAIN,imarker.com
+  - DOMAIN,imarker.ru
   - DOMAIN,imashemale.com
   - DOMAIN,imaturenude.com
   - DOMAIN,imaturewomen.com
@@ -171632,6 +171689,7 @@ payload:
   - DOMAIN,img-llnw-995.xnxx-cdn.com
   - DOMAIN,img-xxx.com
   - DOMAIN,img.addfreeporn.com
+  - DOMAIN,img.assxpic.com
   - DOMAIN,img.bellexpic.com
   - DOMAIN,img.bootyxgirl.com
   - DOMAIN,img.bunnyxgirl.com
@@ -171663,6 +171721,7 @@ payload:
   - DOMAIN,img.tubedna.com
   - DOMAIN,img.xxxfiles.tv
   - DOMAIN,img0.thatpervert.com
+  - DOMAIN,img1.assxpic.com
   - DOMAIN,img1.bellexpic.com
   - DOMAIN,img1.bestartnudes.com
   - DOMAIN,img1.bootyxgirl.com
@@ -171689,6 +171748,7 @@ payload:
   - DOMAIN,img1.tokyoxhot.com
   - DOMAIN,img10.joyreactor.cc
   - DOMAIN,img10.reactor.cc
+  - DOMAIN,img2.assxpic.com
   - DOMAIN,img2.badoink.com
   - DOMAIN,img2.bellexpic.com
   - DOMAIN,img2.bestartnudes.com
@@ -171715,6 +171775,7 @@ payload:
   - DOMAIN,img2.tokyoxgirl.com
   - DOMAIN,img2.tokyoxhot.com
   - DOMAIN,img24.org
+  - DOMAIN,img3.assxpic.com
   - DOMAIN,img3.bellexpic.com
   - DOMAIN,img3.bestartnudes.com
   - DOMAIN,img3.bootyxgirl.com
@@ -171739,6 +171800,7 @@ payload:
   - DOMAIN,img3.tokyoxgirl.com
   - DOMAIN,img3.tokyoxhot.com
   - DOMAIN,img32.pixhost.to
+  - DOMAIN,img4.assxpic.com
   - DOMAIN,img4.bellexpic.com
   - DOMAIN,img4.bootyxgirl.com
   - DOMAIN,img4.bunnyxgirl.com
@@ -171763,6 +171825,7 @@ payload:
   - DOMAIN,img4.tokyoxhot.com
   - DOMAIN,img4.uk
   - DOMAIN,img481.sbs
+  - DOMAIN,img5.assxpic.com
   - DOMAIN,img5.bellexpic.com
   - DOMAIN,img5.bootyxgirl.com
   - DOMAIN,img5.bunnyxgirl.com
@@ -171785,6 +171848,7 @@ payload:
   - DOMAIN,img5.thongxgirl.com
   - DOMAIN,img5.tokyoxgirl.com
   - DOMAIN,img5.tokyoxhot.com
+  - DOMAIN,img6.assxpic.com
   - DOMAIN,img6.bellexpic.com
   - DOMAIN,img6.bootyxgirl.com
   - DOMAIN,img6.bunnyxgirl.com
@@ -171840,6 +171904,7 @@ payload:
   - DOMAIN,imgporn.to
   - DOMAIN,imgporno.com
   - DOMAIN,imgpyt.asia
+  - DOMAIN,imgr0.assxpic.com
   - DOMAIN,imgr0.bellexpic.com
   - DOMAIN,imgr0.bootyxgirl.com
   - DOMAIN,imgr0.bunnyxgirl.com
@@ -171862,6 +171927,7 @@ payload:
   - DOMAIN,imgr0.thongxgirl.com
   - DOMAIN,imgr0.tokyoxgirl.com
   - DOMAIN,imgr0.tokyoxhot.com
+  - DOMAIN,imgr1.assxpic.com
   - DOMAIN,imgr1.bellexpic.com
   - DOMAIN,imgr1.bootyxgirl.com
   - DOMAIN,imgr1.bunnyxgirl.com
@@ -171884,6 +171950,7 @@ payload:
   - DOMAIN,imgr1.thongxgirl.com
   - DOMAIN,imgr1.tokyoxgirl.com
   - DOMAIN,imgr1.tokyoxhot.com
+  - DOMAIN,imgr2.assxpic.com
   - DOMAIN,imgr2.bellexpic.com
   - DOMAIN,imgr2.bootyxgirl.com
   - DOMAIN,imgr2.bunnyxgirl.com
@@ -171906,6 +171973,7 @@ payload:
   - DOMAIN,imgr2.thongxgirl.com
   - DOMAIN,imgr2.tokyoxgirl.com
   - DOMAIN,imgr2.tokyoxhot.com
+  - DOMAIN,imgr3.assxpic.com
   - DOMAIN,imgr3.bellexpic.com
   - DOMAIN,imgr3.bootyxgirl.com
   - DOMAIN,imgr3.bunnyxgirl.com
@@ -171928,6 +171996,7 @@ payload:
   - DOMAIN,imgr3.thongxgirl.com
   - DOMAIN,imgr3.tokyoxgirl.com
   - DOMAIN,imgr3.tokyoxhot.com
+  - DOMAIN,imgr4.assxpic.com
   - DOMAIN,imgr4.bellexpic.com
   - DOMAIN,imgr4.bootyxgirl.com
   - DOMAIN,imgr4.bunnyxgirl.com
@@ -171950,6 +172019,7 @@ payload:
   - DOMAIN,imgr4.thongxgirl.com
   - DOMAIN,imgr4.tokyoxgirl.com
   - DOMAIN,imgr4.tokyoxhot.com
+  - DOMAIN,imgr5.assxpic.com
   - DOMAIN,imgr5.bellexpic.com
   - DOMAIN,imgr5.bootyxgirl.com
   - DOMAIN,imgr5.bunnyxgirl.com
@@ -171972,6 +172042,7 @@ payload:
   - DOMAIN,imgr5.thongxgirl.com
   - DOMAIN,imgr5.tokyoxgirl.com
   - DOMAIN,imgr5.tokyoxhot.com
+  - DOMAIN,imgr6.assxpic.com
   - DOMAIN,imgr6.bellexpic.com
   - DOMAIN,imgr6.bootyxgirl.com
   - DOMAIN,imgr6.bunnyxgirl.com
@@ -171994,6 +172065,7 @@ payload:
   - DOMAIN,imgr6.thongxgirl.com
   - DOMAIN,imgr6.tokyoxgirl.com
   - DOMAIN,imgr6.tokyoxhot.com
+  - DOMAIN,imgr7.assxpic.com
   - DOMAIN,imgr7.bellexpic.com
   - DOMAIN,imgr7.bootyxgirl.com
   - DOMAIN,imgr7.bunnyxgirl.com
@@ -172016,6 +172088,7 @@ payload:
   - DOMAIN,imgr7.thongxgirl.com
   - DOMAIN,imgr7.tokyoxgirl.com
   - DOMAIN,imgr7.tokyoxhot.com
+  - DOMAIN,imgr8.assxpic.com
   - DOMAIN,imgr8.bellexpic.com
   - DOMAIN,imgr8.bootyxgirl.com
   - DOMAIN,imgr8.bunnyxgirl.com
@@ -172038,6 +172111,7 @@ payload:
   - DOMAIN,imgr8.thongxgirl.com
   - DOMAIN,imgr8.tokyoxgirl.com
   - DOMAIN,imgr8.tokyoxhot.com
+  - DOMAIN,imgr9.assxpic.com
   - DOMAIN,imgr9.bellexpic.com
   - DOMAIN,imgr9.bootyxgirl.com
   - DOMAIN,imgr9.bunnyxgirl.com
@@ -172058,9 +172132,9 @@ payload:
   - DOMAIN,imgr9.sexyxart.com
   - DOMAIN,imgr9.sexyxpic.com
   - DOMAIN,imgr9.thongxgirl.com
-  - DOMAIN,imgr9.tokyohotgirl.com
   - DOMAIN,imgr9.tokyoxgirl.com
   - DOMAIN,imgr9.tokyoxhot.com
+  - DOMAIN,imgra.assxpic.com
   - DOMAIN,imgra.bellexpic.com
   - DOMAIN,imgra.bootyxgirl.com
   - DOMAIN,imgra.bunnyxgirl.com
@@ -172083,6 +172157,7 @@ payload:
   - DOMAIN,imgra.thongxgirl.com
   - DOMAIN,imgra.tokyoxgirl.com
   - DOMAIN,imgra.tokyoxhot.com
+  - DOMAIN,imgrb.assxpic.com
   - DOMAIN,imgrb.bellexpic.com
   - DOMAIN,imgrb.bootyxgirl.com
   - DOMAIN,imgrb.bunnyxgirl.com
@@ -172105,6 +172180,7 @@ payload:
   - DOMAIN,imgrb.thongxgirl.com
   - DOMAIN,imgrb.tokyoxgirl.com
   - DOMAIN,imgrb.tokyoxhot.com
+  - DOMAIN,imgrc.assxpic.com
   - DOMAIN,imgrc.bellexpic.com
   - DOMAIN,imgrc.bootyxgirl.com
   - DOMAIN,imgrc.bunnyxgirl.com
@@ -172127,6 +172203,7 @@ payload:
   - DOMAIN,imgrc.thongxgirl.com
   - DOMAIN,imgrc.tokyoxgirl.com
   - DOMAIN,imgrc.tokyoxhot.com
+  - DOMAIN,imgrd.assxpic.com
   - DOMAIN,imgrd.bellexpic.com
   - DOMAIN,imgrd.bootyxgirl.com
   - DOMAIN,imgrd.bunnyxgirl.com
@@ -172149,6 +172226,7 @@ payload:
   - DOMAIN,imgrd.thongxgirl.com
   - DOMAIN,imgrd.tokyoxgirl.com
   - DOMAIN,imgrd.tokyoxhot.com
+  - DOMAIN,imgre.assxpic.com
   - DOMAIN,imgre.bellexpic.com
   - DOMAIN,imgre.bootyxgirl.com
   - DOMAIN,imgre.bunnyxgirl.com
@@ -172171,6 +172249,7 @@ payload:
   - DOMAIN,imgre.thongxgirl.com
   - DOMAIN,imgre.tokyoxgirl.com
   - DOMAIN,imgre.tokyoxhot.com
+  - DOMAIN,imgrf.assxpic.com
   - DOMAIN,imgrf.bellexpic.com
   - DOMAIN,imgrf.bootyxgirl.com
   - DOMAIN,imgrf.bunnyxgirl.com
@@ -172587,6 +172666,7 @@ payload:
   - DOMAIN,incestolove.site
   - DOMAIN,incestonacional.com
   - DOMAIN,incestoporno.com
+  - DOMAIN,incestos-online.youngporner.com
   - DOMAIN,incestos.online
   - DOMAIN,incestosporno.com
   - DOMAIN,incestosx.me
@@ -175528,7 +175608,6 @@ payload:
   - DOMAIN,iqsnn.com
   - DOMAIN,iqswzyb.cn
   - DOMAIN,iqsy6.pro
-  - DOMAIN,iquality.ru
   - DOMAIN,iqv267.sbs
   - DOMAIN,iqvkj.cn
   - DOMAIN,iqwtbelg.top
@@ -175720,6 +175799,7 @@ payload:
   - DOMAIN,isabelsex1.life
   - DOMAIN,isabelsex2.life
   - DOMAIN,isabelsex3.life
+  - DOMAIN,isacg.xyz
   - DOMAIN,isacg2.cc
   - DOMAIN,isacg3.cc
   - DOMAIN,isadism.com
@@ -176835,6 +176915,7 @@ payload:
   - DOMAIN,it-care.ru
   - DOMAIN,it-max.com.ua
   - DOMAIN,it-medija.com
+  - DOMAIN,it.assxpic.com
   - DOMAIN,it.bannerout.com
   - DOMAIN,it.bellexpic.com
   - DOMAIN,it.bootyxgirl.com
@@ -178728,6 +178809,7 @@ payload:
   - DOMAIN,j9z70.ejmwgovs.cc
   - DOMAIN,j9zc6.asia
   - DOMAIN,ja-porn.com
+  - DOMAIN,ja.assxpic.com
   - DOMAIN,ja.bellexpic.com
   - DOMAIN,ja.bootyxgirl.com
   - DOMAIN,ja.bunnyxgirl.com
@@ -180078,6 +180160,7 @@ payload:
   - DOMAIN,japanwowsex.com
   - DOMAIN,japanxclips.com
   - DOMAIN,japanxhd.com
+  - DOMAIN,japanxmarketer.com
   - DOMAIN,japanxmovie.com
   - DOMAIN,japanxporn.com
   - DOMAIN,japanxstyle.com
@@ -180253,6 +180336,7 @@ payload:
   - DOMAIN,jaslindiazlatinaabuse.com
   - DOMAIN,jasmeenlefleur.com
   - DOMAIN,jasmeetkaur.co.in
+  - DOMAIN,jasmin-live.nl
   - DOMAIN,jasmin-live.xxx
   - DOMAIN,jasmin-livejasmin.com
   - DOMAIN,jasmin-telefonsex.de
@@ -181231,6 +181315,7 @@ payload:
   - DOMAIN,javhd.beauty
   - DOMAIN,javhd.bid
   - DOMAIN,javhd.bio
+  - DOMAIN,javhd.blog
   - DOMAIN,javhd.build
   - DOMAIN,javhd.cc
   - DOMAIN,javhd.charity
@@ -181327,7 +181412,6 @@ payload:
   - DOMAIN,javhdguru.com
   - DOMAIN,javhdguru.me
   - DOMAIN,javhdhay.fit
-  - DOMAIN,javhdhay.me
   - DOMAIN,javhdhay.net
   - DOMAIN,javhdhay.org
   - DOMAIN,javhdhay.pro
@@ -181424,7 +181508,6 @@ payload:
   - DOMAIN,javhoo.com
   - DOMAIN,javhoo.org
   - DOMAIN,javhoot.com
-  - DOMAIN,javhot.pro
   - DOMAIN,javhot.today
   - DOMAIN,javhotonline.com
   - DOMAIN,javhotporn.com
@@ -181645,7 +181728,6 @@ payload:
   - DOMAIN,javmilf.name
   - DOMAIN,javmilfporn.com
   - DOMAIN,javmilfs.com
-  - DOMAIN,javmimi.com
   - DOMAIN,javmirror.vip
   - DOMAIN,javmiso.com
   - DOMAIN,javmit.com
@@ -181819,6 +181901,7 @@ payload:
   - DOMAIN,javp1.com
   - DOMAIN,javpack.com
   - DOMAIN,javpage.cc
+  - DOMAIN,javpage.com
   - DOMAIN,javpain.com
   - DOMAIN,javpaly.com
   - DOMAIN,javpans.com
@@ -182362,6 +182445,7 @@ payload:
   - DOMAIN,javtop.fun
   - DOMAIN,javtop.pro
   - DOMAIN,javtop1.com
+  - DOMAIN,javtop1.xyz
   - DOMAIN,javtopi.com
   - DOMAIN,javtopone.net
   - DOMAIN,javtopone2.com
@@ -182405,6 +182489,7 @@ payload:
   - DOMAIN,javtube.net
   - DOMAIN,javtube.pro
   - DOMAIN,javtube.xyz
+  - DOMAIN,javtube1.com
   - DOMAIN,javtube4k.com
   - DOMAIN,javtubebdsm.com
   - DOMAIN,javtubefemdom.com
@@ -182476,7 +182561,6 @@ payload:
   - DOMAIN,javv8.top
   - DOMAIN,javveil.net
   - DOMAIN,javvest.com
-  - DOMAIN,javvet.com
   - DOMAIN,javvey.com
   - DOMAIN,javvhd.com
   - DOMAIN,javvial.com
@@ -182949,6 +183033,7 @@ payload:
   - DOMAIN,jdav1.me
   - DOMAIN,jdav88.com
   - DOMAIN,jdavsp.com
+  - DOMAIN,jdavsp.live
   - DOMAIN,jdavsp.top
   - DOMAIN,jdavsp.xyz
   - DOMAIN,jdb275.sbs
@@ -185552,7 +185637,6 @@ payload:
   - DOMAIN,jmcomic.ltd
   - DOMAIN,jmcomic.me
   - DOMAIN,jmcomic.mobi
-  - DOMAIN,jmcomic.moe
   - DOMAIN,jmcomic.rocks
   - DOMAIN,jmcomic1.me
   - DOMAIN,jmcomic1.mobi
@@ -187567,6 +187651,7 @@ payload:
   - DOMAIN,jukujo-nanpa.info
   - DOMAIN,jukujo-world.com
   - DOMAIN,jukujoav.com
+  - DOMAIN,jukujobabapop.com
   - DOMAIN,jukujomedia.com
   - DOMAIN,jukujoxvideo.com
   - DOMAIN,jukujyo-collection.com
@@ -187610,6 +187695,7 @@ payload:
   - DOMAIN,julialive.ch
   - DOMAIN,juliamiles.co.uk
   - DOMAIN,juliamiles.com
+  - DOMAIN,juliamovies.bigtitsporner.com
   - DOMAIN,juliamovies.com
   - DOMAIN,juliamovies.mobi
   - DOMAIN,julianasanchezxxx.com
@@ -189256,6 +189342,7 @@ payload:
   - DOMAIN,kalcalipornoaci.cfd
   - DOMAIN,kalculate.com
   - DOMAIN,kaldagan.cam
+  - DOMAIN,kaldagan.cc
   - DOMAIN,kaldagan.com
   - DOMAIN,kaldagan.skin
   - DOMAIN,kaldagan.tv
@@ -190517,7 +190604,6 @@ payload:
   - DOMAIN,kba.ch
   - DOMAIN,kbai.me
   - DOMAIN,kbbet.bio
-  - DOMAIN,kbc91.com
   - DOMAIN,kbcastings.com
   - DOMAIN,kbd395.top
   - DOMAIN,kbdcydb.com.cn
@@ -190937,7 +191023,6 @@ payload:
   - DOMAIN,kellymadison.us
   - DOMAIN,kellymadisonmedia.com
   - DOMAIN,kellymadisontubes.com
-  - DOMAIN,kellymilf.com
   - DOMAIN,kellyq.com
   - DOMAIN,kellyquellxxx.com
   - DOMAIN,kellysdreamhouse.com
@@ -191225,6 +191310,7 @@ payload:
   - DOMAIN,kezetv.cc
   - DOMAIN,kezhaiyun.com
   - DOMAIN,kezhan.net
+  - DOMAIN,kezhsame.bond
   - DOMAIN,kezhua.cn
   - DOMAIN,kezido.hu
   - DOMAIN,kezvideos.com
@@ -194112,6 +194198,7 @@ payload:
   - DOMAIN,knx775.sbs
   - DOMAIN,knyucc.cn
   - DOMAIN,knz.me
+  - DOMAIN,ko.assxpic.com
   - DOMAIN,ko.bellexpic.com
   - DOMAIN,ko.bootyxgirl.com
   - DOMAIN,ko.bunnyxgirl.com
@@ -196390,6 +196477,7 @@ payload:
   - DOMAIN,kvdominas.eu
   - DOMAIN,kvf62.top
   - DOMAIN,kvh716.sbs
+  - DOMAIN,kvintamed.ru
   - DOMAIN,kviqvxy.cn
   - DOMAIN,kvision-production.com
   - DOMAIN,kvloo.cn
@@ -196516,6 +196604,7 @@ payload:
   - DOMAIN,kxlktey.com.cn
   - DOMAIN,kxmanhua.com
   - DOMAIN,kxmanhua1.com
+  - DOMAIN,kxmfvwestern.bond
   - DOMAIN,kxncts.cn
   - DOMAIN,kxnzvln.com.cn
   - DOMAIN,kxpmjsn.com
@@ -196847,6 +196936,7 @@ payload:
   - DOMAIN,la-mama.ru
   - DOMAIN,la-notte.at
   - DOMAIN,la-sexcam.fr
+  - DOMAIN,la-va.ru
   - DOMAIN,la-vieille-cochonne.com
   - DOMAIN,la-wanders-lover-porn.pages.dev
   - DOMAIN,la-xxx.com
@@ -197001,7 +197091,6 @@ payload:
   - DOMAIN,ladiesofplayboy.com
   - DOMAIN,ladiesoncams.com
   - DOMAIN,ladiesonfilm.com
-  - DOMAIN,ladiesonline.net
   - DOMAIN,ladiesporn.com
   - DOMAIN,ladiesporn.net
   - DOMAIN,ladiestricks.com
@@ -197650,6 +197739,7 @@ payload:
   - DOMAIN,lancer-ex.cn
   - DOMAIN,lancijun.com
   - DOMAIN,land-der-traeume.de
+  - DOMAIN,landcmsk.bond
   - DOMAIN,landdertraeume.de
   - DOMAIN,landersex.pages.dev
   - DOMAIN,landh.club
@@ -198182,7 +198272,6 @@ payload:
   - DOMAIN,lasvegassugarbabes.com
   - DOMAIN,lasvegasvideo.net
   - DOMAIN,laswingers.com
-  - DOMAIN,lasztlthrow.bond
   - DOMAIN,lat69.me
   - DOMAIN,lat8.com
   - DOMAIN,lat8.net
@@ -198328,6 +198417,7 @@ payload:
   - DOMAIN,latina-tit-pics.com
   - DOMAIN,latina-webcams.com
   - DOMAIN,latina-xxx-girls.com
+  - DOMAIN,latina.gigaporn.org
   - DOMAIN,latina18.net
   - DOMAIN,latina21.com
   - DOMAIN,latina3x.com
@@ -199321,6 +199411,7 @@ payload:
   - DOMAIN,lead-dynamic.com
   - DOMAIN,lead.network
   - DOMAIN,leadercable.com.cn
+  - DOMAIN,leaderzhmyvc.bond
   - DOMAIN,leadgeneratorelite.com
   - DOMAIN,leadingdate.com
   - DOMAIN,leadingedgepower.uk
@@ -200416,7 +200507,6 @@ payload:
   - DOMAIN,lesbian-sex-video.com
   - DOMAIN,lesbian-sex-wwe.pages.dev
   - DOMAIN,lesbian-sex.vip
-  - DOMAIN,lesbian-sextoys-emporium.com
   - DOMAIN,lesbian-show.com
   - DOMAIN,lesbian-squirt.vip
   - DOMAIN,lesbian-strapon.vip
@@ -200760,6 +200850,7 @@ payload:
   - DOMAIN,lesbianscam.com
   - DOMAIN,lesbianscams.com
   - DOMAIN,lesbianscat.top
+  - DOMAIN,lesbianscatgirls.net
   - DOMAIN,lesbianscenes.com
   - DOMAIN,lesbianschoolgirl.com
   - DOMAIN,lesbianschoolgirls.com
@@ -201965,7 +202056,6 @@ payload:
   - DOMAIN,libertin-libertine.fr
   - DOMAIN,libertin.ca
   - DOMAIN,libertinade.com
-  - DOMAIN,libertinax.com
   - DOMAIN,libertinbigay.com
   - DOMAIN,libertine.center
   - DOMAIN,libertineball.com
@@ -207451,6 +207541,7 @@ payload:
   - DOMAIN,loveline-chat-real.com
   - DOMAIN,lovelist.gr
   - DOMAIN,lovelot.com
+  - DOMAIN,lovelot.net
   - DOMAIN,loveloveskill.com
   - DOMAIN,lovelustandpain.com
   - DOMAIN,lovelustcity.com
@@ -209576,6 +209667,7 @@ payload:
   - DOMAIN,lxgyp.com
   - DOMAIN,lxh100.com
   - DOMAIN,lxhamsterlive.com
+  - DOMAIN,lxhblose.bond
   - DOMAIN,lxi601.sbs
   - DOMAIN,lxj959.sbs
   - DOMAIN,lxjcsm.com
@@ -212285,6 +212377,7 @@ payload:
   - DOMAIN,manmanmanhuax.cn
   - DOMAIN,manmilk.com
   - DOMAIN,manmingjituan.com
+  - DOMAIN,manmpkoq.bond
   - DOMAIN,mann-schluckt-sperma-just-private.pages.dev
   - DOMAIN,mann-sperma-schlucken-was-macht-teresa-orlowski.pages.dev
   - DOMAIN,mann-und-frau-wichsen-gemeinsam-novum-bielefeld.pages.dev
@@ -213442,6 +213535,7 @@ payload:
   - DOMAIN,masterscam.com
   - DOMAIN,masterscash.com
   - DOMAIN,masterseek.com
+  - DOMAIN,mastersfeet.com
   - DOMAIN,mastersinsteel.com
   - DOMAIN,masterspace.biz
   - DOMAIN,mastersplatter.com
@@ -213887,6 +213981,7 @@ payload:
   - DOMAIN,mature.com
   - DOMAIN,mature.eu
   - DOMAIN,mature.fm
+  - DOMAIN,mature.gigaporn.org
   - DOMAIN,mature.icu
   - DOMAIN,mature.info
   - DOMAIN,mature.kim
@@ -214329,6 +214424,7 @@ payload:
   - DOMAIN,maturemilf.info
   - DOMAIN,maturemilf.name
   - DOMAIN,maturemilf.pro
+  - DOMAIN,maturemilfcam.com
   - DOMAIN,maturemilfcams.com
   - DOMAIN,maturemilfmom.com
   - DOMAIN,maturemilfmoms.com
@@ -214557,7 +214653,6 @@ payload:
   - DOMAIN,maturepornhard.cc
   - DOMAIN,maturepornhard.shop
   - DOMAIN,maturepornhat.pages.dev
-  - DOMAIN,maturepornhd.pro
   - DOMAIN,maturepornhd.sbs
   - DOMAIN,maturepornhd.top
   - DOMAIN,maturepornhere.com
@@ -216393,6 +216488,7 @@ payload:
   - DOMAIN,meanbitches.com
   - DOMAIN,meanbitches.org
   - DOMAIN,meanbitcheslive.com
+  - DOMAIN,meanclips.com
   - DOMAIN,meandmyasian.com
   - DOMAIN,meandmyhusband.com
   - DOMAIN,meandmylatina.com
@@ -216400,7 +216496,6 @@ payload:
   - DOMAIN,meanfeetfetish.com
   - DOMAIN,meanfeettheatre.com
   - DOMAIN,meanfemales.com
-  - DOMAIN,meanfhpwyw.bond
   - DOMAIN,meangirls.garden
   - DOMAIN,meangirlsclub.com
   - DOMAIN,meangoat.com
@@ -217256,7 +217351,6 @@ payload:
   - DOMAIN,megasitepass.com
   - DOMAIN,megasitepassmobile.com
   - DOMAIN,megaskorea.com
-  - DOMAIN,megaslim.ru
   - DOMAIN,megasmus.de
   - DOMAIN,megastrip.de
   - DOMAIN,megaszex.hu
@@ -221133,7 +221227,6 @@ payload:
   - DOMAIN,milfxxxporn.su
   - DOMAIN,milfxxxpornfree.com
   - DOMAIN,milfxxxtop.com
-  - DOMAIN,milfxxxtube.net
   - DOMAIN,milfxxxtubes.com
   - DOMAIN,milfxxxvideo.site
   - DOMAIN,milfxxxvideos.net
@@ -221487,7 +221580,6 @@ payload:
   - DOMAIN,mingqipack.com
   - DOMAIN,mingqiwl.cn
   - DOMAIN,mingratisporr.eu
-  - DOMAIN,mingrenstar.pro
   - DOMAIN,mingrentang.sbs
   - DOMAIN,mingrenxiang.com
   - DOMAIN,mingrongjiankang.top
@@ -221927,7 +222019,6 @@ payload:
   - DOMAIN,missav-amature.com
   - DOMAIN,missav-best.jp
   - DOMAIN,missav-bishojo.com
-  - DOMAIN,missav-bondage.net
   - DOMAIN,missav-fc2.com
   - DOMAIN,missav-la.com
   - DOMAIN,missav-nakadashi.com
@@ -222158,6 +222249,7 @@ payload:
   - DOMAIN,missinternet.com.au
   - DOMAIN,missinudist.eu
   - DOMAIN,missionaryboys.com
+  - DOMAIN,missionlfhkwu.bond
   - DOMAIN,missionofexhibition.net
   - DOMAIN,missionporn.net
   - DOMAIN,missis.top
@@ -223103,6 +223195,7 @@ payload:
   - DOMAIN,mlty.net.cn
   - DOMAIN,mlukisn.cn
   - DOMAIN,mlw529.sbs
+  - DOMAIN,mlykrfinally.bond
   - DOMAIN,mlyporn.com
   - DOMAIN,mlyuk.pro
   - DOMAIN,mlzmlz.com
@@ -224779,6 +224872,7 @@ payload:
   - DOMAIN,mompornvideos.cc
   - DOMAIN,mompornx.com
   - DOMAIN,mompornxxx.com
+  - DOMAIN,mompov.biz
   - DOMAIN,mompov.cam
   - DOMAIN,mompov.com
   - DOMAIN,mompov.porn
@@ -225550,6 +225644,7 @@ payload:
   - DOMAIN,morehitserver.com
   - DOMAIN,morehqporn.com
   - DOMAIN,moreindian.com
+  - DOMAIN,moreindianporn.cc
   - DOMAIN,morejapanporn.com
   - DOMAIN,morejapanxxxmovies.shop
   - DOMAIN,morejapanxxxvideos.shop
@@ -225620,7 +225715,6 @@ payload:
   - DOMAIN,mormorsexdating.dk
   - DOMAIN,morningbook.com
   - DOMAIN,morningg.cc
-  - DOMAIN,morningnpouf.bond
   - DOMAIN,morningporno.com
   - DOMAIN,morningpornstar.com
   - DOMAIN,morningsex-badbreath.xyz
@@ -226768,7 +226862,6 @@ payload:
   - DOMAIN,mrsdalloways.com
   - DOMAIN,mrsdarkcuckold.com
   - DOMAIN,mrseomen.ru
-  - DOMAIN,mrsex.me
   - DOMAIN,mrsexcam.com
   - DOMAIN,mrsexe.cam
   - DOMAIN,mrsexe.com
@@ -227890,6 +227983,7 @@ payload:
   - DOMAIN,muu735.com
   - DOMAIN,muvaphoenixxx.com
   - DOMAIN,muvgwhb.com.cn
+  - DOMAIN,muvibox.ru
   - DOMAIN,muw257.com
   - DOMAIN,muwmedia.com
   - DOMAIN,muxiatek.com.cn
@@ -228146,7 +228240,6 @@ payload:
   - DOMAIN,mxxxae.com
   - DOMAIN,mxxxaf.com
   - DOMAIN,mxxxag.com
-  - DOMAIN,mxxxinterview.bond
   - DOMAIN,mxxxl.wiki
   - DOMAIN,mxxxxvideos.com
   - DOMAIN,mxxxxvideos.live
@@ -228740,6 +228833,7 @@ payload:
   - DOMAIN,mydesi.it.com
   - DOMAIN,mydesi.lol
   - DOMAIN,mydesi.ltd
+  - DOMAIN,mydesi.net
   - DOMAIN,mydesi.online
   - DOMAIN,mydesi.org.im
   - DOMAIN,mydesi.rent
@@ -229470,6 +229564,7 @@ payload:
   - DOMAIN,myhomemadeporn.net
   - DOMAIN,myhomemadeporntube.com
   - DOMAIN,myhomemadesex.com
+  - DOMAIN,myhomeporn.fatvideosporn.com
   - DOMAIN,myhomeporn.tv
   - DOMAIN,myhomesex.com
   - DOMAIN,myhomesex21.pages.dev
@@ -232768,6 +232863,7 @@ payload:
   - DOMAIN,naturalhairywomen.net
   - DOMAIN,naturalhigh.co.jp
   - DOMAIN,naturaljuggies.com
+  - DOMAIN,naturallorh.bond
   - DOMAIN,naturallychloe.com
   - DOMAIN,naturallygaymen.com
   - DOMAIN,naturallynakednudes.com
@@ -232915,8 +233011,6 @@ payload:
   - DOMAIN,naughtyamericaforher.com
   - DOMAIN,naughtyamericafree.com
   - DOMAIN,naughtyamericagallery.com
-  - DOMAIN,naughtyamericagame.com
-  - DOMAIN,naughtyamericagames.com
   - DOMAIN,naughtyamericahdporn.com
   - DOMAIN,naughtyamericahistory.com
   - DOMAIN,naughtyamericahouse.com
@@ -234296,7 +234390,6 @@ payload:
   - DOMAIN,netporn.com
   - DOMAIN,netporn.net
   - DOMAIN,netporn.online
-  - DOMAIN,netporn.ru
   - DOMAIN,netporno.dk
   - DOMAIN,netporno.hu
   - DOMAIN,netporno.net
@@ -234968,7 +235061,6 @@ payload:
   - DOMAIN,newsexfilms.com
   - DOMAIN,newsexfree.com
   - DOMAIN,newsexgames.com
-  - DOMAIN,newsexmovie.com
   - DOMAIN,newsexnow.com
   - DOMAIN,newsexpics.net
   - DOMAIN,newsexposition.com
@@ -234995,7 +235087,6 @@ payload:
   - DOMAIN,newsfuck.com
   - DOMAIN,newshemalemodels.com
   - DOMAIN,newshemalepics.com
-  - DOMAIN,newshemaleporn.cc
   - DOMAIN,newshemalesex.cc
   - DOMAIN,newshemalesex.com
   - DOMAIN,newshemalesvideos.com
@@ -236692,6 +236783,7 @@ payload:
   - DOMAIN,nl-bdsm.org
   - DOMAIN,nl-porno-gratis-massage-happy-endding.pages.dev
   - DOMAIN,nl.amp.gtp.fyi
+  - DOMAIN,nl.assxpic.com
   - DOMAIN,nl.bellexpic.com
   - DOMAIN,nl.bootyxgirl.com
   - DOMAIN,nl.bunnyxgirl.com
@@ -237185,6 +237277,7 @@ payload:
   - DOMAIN,no.royalcams.com
   - DOMAIN,no068.com
   - DOMAIN,no1-adultchat.com
+  - DOMAIN,no1-chat.com
   - DOMAIN,no1babes.com
   - DOMAIN,no1gay.com
   - DOMAIN,no1millbrook.co.uk
@@ -237382,7 +237475,6 @@ payload:
   - DOMAIN,nonnudelivecams.com
   - DOMAIN,nonnudepictures.com
   - DOMAIN,nonnudepix.com
-  - DOMAIN,nonnuderoulette.com
   - DOMAIN,nonnudewebcammodels.com
   - DOMAIN,nonolo.ai
   - DOMAIN,nonosaa-ss.shop
@@ -238042,6 +238134,7 @@ payload:
   - DOMAIN,nsb617.sbs
   - DOMAIN,nsbond.cn
   - DOMAIN,nscash.com
+  - DOMAIN,nscbwfthank.bond
   - DOMAIN,nscchdj.cyou
   - DOMAIN,nscdelhi.org
   - DOMAIN,nsctu.cn
@@ -238123,7 +238216,6 @@ payload:
   - DOMAIN,nsfwgens.com
   - DOMAIN,nsfwgifs.ai
   - DOMAIN,nsfwgifs.net
-  - DOMAIN,nsfwgifss.com
   - DOMAIN,nsfwgify.com
   - DOMAIN,nsfwgirlfriend.com
   - DOMAIN,nsfwguide.top
@@ -239082,6 +239174,7 @@ payload:
   - DOMAIN,nudelive.cam
   - DOMAIN,nudelive.com
   - DOMAIN,nudelive.gay
+  - DOMAIN,nudelive.grannyporner.com
   - DOMAIN,nudelive.live
   - DOMAIN,nudelive.name
   - DOMAIN,nudelive.net
@@ -239759,6 +239852,7 @@ payload:
   - DOMAIN,nudist.at
   - DOMAIN,nudist.beauty
   - DOMAIN,nudist.com.au
+  - DOMAIN,nudist.gigaporn.org
   - DOMAIN,nudist.pics
   - DOMAIN,nudist.topamateurforum.com
   - DOMAIN,nudist4colony.eu
@@ -239774,7 +239868,6 @@ payload:
   - DOMAIN,nudistcollection.eu
   - DOMAIN,nudistcrop.com
   - DOMAIN,nudiste.nl
-  - DOMAIN,nudisteens.com
   - DOMAIN,nudisten-bilder-sex-treffen-neuss.pages.dev
   - DOMAIN,nudisten.at
   - DOMAIN,nudister.dk
@@ -239962,7 +240055,6 @@ payload:
   - DOMAIN,number1voyeurcamclub.com
   - DOMAIN,number44.net
   - DOMAIN,numberescort-sextreffen-in-aachen.pages.dev
-  - DOMAIN,numberkhyli.bond
   - DOMAIN,numberoneescorts.com
   - DOMAIN,numberonephonesex.com
   - DOMAIN,numcn.top
@@ -241395,6 +241487,7 @@ payload:
   - DOMAIN,ofkkovwy.xyz
   - DOMAIN,ofl194.sbs
   - DOMAIN,ofl987.com
+  - DOMAIN,oflburb.bond
   - DOMAIN,ofleaks.lol
   - DOMAIN,ofleaks.net
   - DOMAIN,ofleaks.site
@@ -241646,7 +241739,6 @@ payload:
   - DOMAIN,ohvips.com
   - DOMAIN,ohw277.sbs
   - DOMAIN,ohx611.com
-  - DOMAIN,ohxh.xyz
   - DOMAIN,ohxtube.com
   - DOMAIN,ohxxxvideos.com
   - DOMAIN,ohy606.sbs
@@ -242073,8 +242165,8 @@ payload:
   - DOMAIN,oldensex.com
   - DOMAIN,older-beauty.com
   - DOMAIN,older-granny.com
-  - DOMAIN,older-mature-housewives.com
   - DOMAIN,older-mature.net
+  - DOMAIN,older-mature.pornhotguysfuck.com
   - DOMAIN,older-mom.net
   - DOMAIN,older-movie.com
   - DOMAIN,older-porn.com
@@ -245074,6 +245166,7 @@ payload:
   - DOMAIN,organicsemen.com
   - DOMAIN,organicshemales.com
   - DOMAIN,organicvacationclub.com
+  - DOMAIN,organizationoxaox.bond
   - DOMAIN,organogold.com
   - DOMAIN,orgasacam.com
   - DOMAIN,orgasims.com
@@ -245564,6 +245657,7 @@ payload:
   - DOMAIN,other2.cyou
   - DOMAIN,other3.info
   - DOMAIN,otheranimesex.com
+  - DOMAIN,otherkvgkt.bond
   - DOMAIN,otherporntube.com
   - DOMAIN,otherprofit.com
   - DOMAIN,othershemaleporn.com
@@ -245777,12 +245871,14 @@ payload:
   - DOMAIN,ourdreamaiporn.com
   - DOMAIN,ourdreamaiporn.me
   - DOMAIN,ourdreamersai.com
+  - DOMAIN,ourduka.com
   - DOMAIN,oureroticlife.com
   - DOMAIN,ourfatty.com
   - DOMAIN,ourfreegalleries.com
   - DOMAIN,ourfruit520.com
   - DOMAIN,ourfuckfriends.com
   - DOMAIN,ourgay.com
+  - DOMAIN,ourgay.tube
   - DOMAIN,ourgirlsarehorny.com
   - DOMAIN,ourgrannypics.com
   - DOMAIN,ourgtn.org
@@ -248923,7 +249019,6 @@ payload:
   - DOMAIN,pattayaporntube.com
   - DOMAIN,pattayasextube.com
   - DOMAIN,pattayateens.org
-  - DOMAIN,patternqgqdh.bond
   - DOMAIN,pattyboobs.net
   - DOMAIN,pattyboobsporn.pages.dev
   - DOMAIN,pattycakeonline.com
@@ -249439,6 +249534,7 @@ payload:
   - DOMAIN,peekstube.com
   - DOMAIN,peektv.com
   - DOMAIN,peekvids.com
+  - DOMAIN,peekvids.pornhotguysfuck.com
   - DOMAIN,peekxxx.com
   - DOMAIN,peekyou.com
   - DOMAIN,peel-ply.com
@@ -251250,6 +251346,7 @@ payload:
   - DOMAIN,phimsecnhatban.com
   - DOMAIN,phimsecvietnam.vip
   - DOMAIN,phimseg.com
+  - DOMAIN,phimsehay.com
   - DOMAIN,phimsek.com
   - DOMAIN,phimses.club
   - DOMAIN,phimses.one
@@ -254694,6 +254791,7 @@ payload:
   - DOMAIN,pkzkj.cn
   - DOMAIN,pl-hentai.net
   - DOMAIN,pl-nudism.life
+  - DOMAIN,pl.assxpic.com
   - DOMAIN,pl.bellexpic.com
   - DOMAIN,pl.bootyxgirl.com
   - DOMAIN,pl.bunnyxgirl.com
@@ -255943,7 +256041,6 @@ payload:
   - DOMAIN,poonampandey.app
   - DOMAIN,poonampandey.cc
   - DOMAIN,poonanie.club
-  - DOMAIN,poonaniehub.com
   - DOMAIN,poonbabes.com
   - DOMAIN,poonies.net
   - DOMAIN,poonmonkey.com
@@ -256320,6 +256417,7 @@ payload:
   - DOMAIN,porn-chat.top
   - DOMAIN,porn-chat.uk
   - DOMAIN,porn-chats.net
+  - DOMAIN,porn-china.com
   - DOMAIN,porn-cintia-cossio.pages.dev
   - DOMAIN,porn-city.com
   - DOMAIN,porn-claire-bandit.pages.dev
@@ -256901,7 +256999,6 @@ payload:
   - DOMAIN,porn.org.es
   - DOMAIN,porn.org.pl
   - DOMAIN,porn.pics
-  - DOMAIN,porn.pm
   - DOMAIN,porn.promo
   - DOMAIN,porn.pt
   - DOMAIN,porn.ryukyu
@@ -258259,7 +258356,6 @@ payload:
   - DOMAIN,pornbase.site
   - DOMAIN,pornbase.video
   - DOMAIN,pornbaseph.com
-  - DOMAIN,pornbat.click
   - DOMAIN,pornbat.com
   - DOMAIN,pornbay.one
   - DOMAIN,pornbay.pro
@@ -258294,7 +258390,6 @@ payload:
   - DOMAIN,pornbean.com
   - DOMAIN,pornbears.com
   - DOMAIN,pornbeats.com
-  - DOMAIN,pornbeauties.net
   - DOMAIN,pornbeauty.pages.dev
   - DOMAIN,pornbeaver.com
   - DOMAIN,pornbebe.com
@@ -258482,6 +258577,7 @@ payload:
   - DOMAIN,pornbizyoungporn.pages.dev
   - DOMAIN,pornbj.com
   - DOMAIN,pornbl.com
+  - DOMAIN,pornbl.xblackporner.com
   - DOMAIN,pornbl2cn.com
   - DOMAIN,pornbla.com
   - DOMAIN,pornblack.com
@@ -259864,7 +259960,6 @@ payload:
   - DOMAIN,pornfantasiax.com
   - DOMAIN,pornfantasy.de
   - DOMAIN,pornfantasy24.com
-  - DOMAIN,pornfap-tv.goldenshower.info
   - DOMAIN,pornfap.me
   - DOMAIN,pornfap.net
   - DOMAIN,pornfap.org
@@ -259934,7 +260029,6 @@ payload:
   - DOMAIN,pornfhub.com
   - DOMAIN,pornfiddler.com
   - DOMAIN,pornfideity.com
-  - DOMAIN,pornfidel.com
   - DOMAIN,pornfidelit.com
   - DOMAIN,pornfidelity.biz
   - DOMAIN,pornfidelity.co
@@ -260737,7 +260831,6 @@ payload:
   - DOMAIN,porngy.net
   - DOMAIN,porngyb.com
   - DOMAIN,pornh.app
-  - DOMAIN,pornh.cc
   - DOMAIN,pornh.cfd
   - DOMAIN,pornh.com
   - DOMAIN,pornh.me
@@ -261137,6 +261230,7 @@ payload:
   - DOMAIN,pornheaven.info
   - DOMAIN,pornheb.com
   - DOMAIN,pornhee.com
+  - DOMAIN,pornheed-work.sexbondageporn.com
   - DOMAIN,pornheed.com
   - DOMAIN,pornheed.online
   - DOMAIN,pornheed.work
@@ -261189,7 +261283,6 @@ payload:
   - DOMAIN,pornhero.top
   - DOMAIN,pornhestia.top
   - DOMAIN,pornhex.com
-  - DOMAIN,pornhex.goldenshower.info
   - DOMAIN,pornhex.net
   - DOMAIN,pornhex18.com
   - DOMAIN,pornhey.com
@@ -261501,6 +261594,7 @@ payload:
   - DOMAIN,pornhub.pl
   - DOMAIN,pornhub.place
   - DOMAIN,pornhub.plus
+  - DOMAIN,pornhub.pornoldnyoung.net
   - DOMAIN,pornhub.press
   - DOMAIN,pornhub.pro
   - DOMAIN,pornhub.promo
@@ -261516,6 +261610,7 @@ payload:
   - DOMAIN,pornhub.ru
   - DOMAIN,pornhub.run
   - DOMAIN,pornhub.sexy
+  - DOMAIN,pornhub.sexymomporn.com
   - DOMAIN,pornhub.site
   - DOMAIN,pornhub.so
   - DOMAIN,pornhub.social
@@ -262721,6 +262816,7 @@ payload:
   - DOMAIN,pornlegalgirl.space
   - DOMAIN,pornlegendra.com
   - DOMAIN,pornlegendsclub.com
+  - DOMAIN,pornlegirl.online
   - DOMAIN,pornleigh18.com
   - DOMAIN,pornlemon.com
   - DOMAIN,pornlen.info
@@ -264852,7 +264948,6 @@ payload:
   - DOMAIN,porno64.cam
   - DOMAIN,porno64.com
   - DOMAIN,porno64.org
-  - DOMAIN,porno666-link.ru
   - DOMAIN,porno666-live.ru
   - DOMAIN,porno666-porno.com
   - DOMAIN,porno666.ch
@@ -265206,6 +265301,7 @@ payload:
   - DOMAIN,pornoakt.blog
   - DOMAIN,pornoakt.club
   - DOMAIN,pornoaktuelle.com
+  - DOMAIN,pornoalarm.com
   - DOMAIN,pornoalfa.com
   - DOMAIN,pornoall.cc
   - DOMAIN,pornoall.one
@@ -265291,6 +265387,7 @@ payload:
   - DOMAIN,pornoamateurhometubeporn.pages.dev
   - DOMAIN,pornoamateurjav.pages.dev
   - DOMAIN,pornoamateurlatino.com
+  - DOMAIN,pornoamateurlatino.hotdaddyporn.com
   - DOMAIN,pornoamateurlatino.net
   - DOMAIN,pornoamateurlive.pages.dev
   - DOMAIN,pornoamateurmasturbate.pages.dev
@@ -266130,6 +266227,7 @@ payload:
   - DOMAIN,pornodoido.blog
   - DOMAIN,pornodoido.com
   - DOMAIN,pornodoido.com.br
+  - DOMAIN,pornodoido.pornerlesbian.com
   - DOMAIN,pornodoido.xxx
   - DOMAIN,pornodojd.ru
   - DOMAIN,pornodojki.cc
@@ -266207,6 +266305,7 @@ payload:
   - DOMAIN,pornoefir.com
   - DOMAIN,pornoegg.com
   - DOMAIN,pornoeggs.com
+  - DOMAIN,pornoeggs.hotdaddyporn.com
   - DOMAIN,pornoegypt.top
   - DOMAIN,pornoeiffeld.com
   - DOMAIN,pornoeileen.com
@@ -266879,6 +266978,7 @@ payload:
   - DOMAIN,pornogratisbot.com
   - DOMAIN,pornogratisbrasil.com
   - DOMAIN,pornogratisdiario.com
+  - DOMAIN,pornogratisdiario.youngporner.com
   - DOMAIN,pornogratisro.com
   - DOMAIN,pornogratisx.com
   - DOMAIN,pornogratisx.net
@@ -267016,6 +267116,7 @@ payload:
   - DOMAIN,pornohimelfree.com
   - DOMAIN,pornohirsch.ch
   - DOMAIN,pornohirsch.com
+  - DOMAIN,pornohirsch.creampiemoviesporn.com
   - DOMAIN,pornohirsch.eu
   - DOMAIN,pornohirsch.live
   - DOMAIN,pornohirsch.net
@@ -268618,7 +268719,6 @@ payload:
   - DOMAIN,pornopusher.dk
   - DOMAIN,pornoputa.com
   - DOMAIN,pornoputariavip.com
-  - DOMAIN,pornopute.com
   - DOMAIN,pornopuz.top
   - DOMAIN,pornopyanie.click
   - DOMAIN,pornopyanie.online
@@ -269306,7 +269406,6 @@ payload:
   - DOMAIN,pornostarts.com
   - DOMAIN,pornostatic.com
   - DOMAIN,pornostaz.com
-  - DOMAIN,pornostaz.onl
   - DOMAIN,pornostaz.xyz
   - DOMAIN,pornosteen.pages.dev
   - DOMAIN,pornosteenage.pages.dev
@@ -270942,6 +271041,7 @@ payload:
   - DOMAIN,pornreap.com
   - DOMAIN,pornreap.online
   - DOMAIN,pornreap.org
+  - DOMAIN,pornreap.ru
   - DOMAIN,pornreap.space
   - DOMAIN,pornrebecca.com
   - DOMAIN,pornrebirth.cc
@@ -271221,7 +271321,6 @@ payload:
   - DOMAIN,pornsex.team
   - DOMAIN,pornsex.today
   - DOMAIN,pornsex.win
-  - DOMAIN,pornsex.work.gd
   - DOMAIN,pornsex.ws
   - DOMAIN,pornsex.xxx
   - DOMAIN,pornsex19.com
@@ -271446,6 +271545,7 @@ payload:
   - DOMAIN,pornshemales.com
   - DOMAIN,pornshemals.com
   - DOMAIN,pornsheriff.com
+  - DOMAIN,pornsheriff.sexdeeperporn.com
   - DOMAIN,pornsheriff.top
   - DOMAIN,pornsheros.com
   - DOMAIN,pornship.com
@@ -272196,7 +272296,6 @@ payload:
   - DOMAIN,pornstarvids.com
   - DOMAIN,pornstarvids.net
   - DOMAIN,pornstarvip.com
-  - DOMAIN,pornstarvision.com
   - DOMAIN,pornstarvixen.com
   - DOMAIN,pornstarvod.com
   - DOMAIN,pornstarvote.com
@@ -273021,6 +273120,7 @@ payload:
   - DOMAIN,porntube247.com
   - DOMAIN,porntube365.com
   - DOMAIN,porntube4k.net
+  - DOMAIN,porntube4u.com
   - DOMAIN,porntube66.xyz
   - DOMAIN,porntube69.net
   - DOMAIN,porntube69.xyz
@@ -273262,6 +273362,7 @@ payload:
   - DOMAIN,porntv.pages.dev
   - DOMAIN,porntv.pro
   - DOMAIN,porntv.sbs
+  - DOMAIN,porntv.top
   - DOMAIN,porntv.uk
   - DOMAIN,porntv.us
   - DOMAIN,porntv.vip
@@ -273699,7 +273800,6 @@ payload:
   - DOMAIN,pornvideo.se
   - DOMAIN,pornvideo.site
   - DOMAIN,pornvideo.su
-  - DOMAIN,pornvideo.uk
   - DOMAIN,pornvideo.video
   - DOMAIN,pornvideo.watch
   - DOMAIN,pornvideo.website
@@ -274115,6 +274215,7 @@ payload:
   - DOMAIN,pornvox18.com
   - DOMAIN,pornvp.com
   - DOMAIN,pornvporn1india.pro
+  - DOMAIN,pornvpornindia.pro
   - DOMAIN,pornvr.click
   - DOMAIN,pornvr.com
   - DOMAIN,pornvr.me
@@ -276522,6 +276623,7 @@ payload:
   - DOMAIN,primeporn.us.com
   - DOMAIN,primeporn4k.com
   - DOMAIN,primeporndirectory.com
+  - DOMAIN,primepornlist.analvideoporn.com
   - DOMAIN,primepornlist.com
   - DOMAIN,primepornlist.top
   - DOMAIN,primepornpass.com
@@ -277261,7 +277363,6 @@ payload:
   - DOMAIN,prodialer.com
   - DOMAIN,prodigimark.com
   - DOMAIN,prodiyiszbe.buzz
-  - DOMAIN,producepdzo.bond
   - DOMAIN,producersfun.com
   - DOMAIN,producetube.com
   - DOMAIN,productchemical.com
@@ -280356,7 +280457,6 @@ payload:
   - DOMAIN,prostoporno.bar
   - DOMAIN,prostoporno.beauty
   - DOMAIN,prostoporno.bond
-  - DOMAIN,prostoporno.buzz
   - DOMAIN,prostoporno.click
   - DOMAIN,prostoporno.com
   - DOMAIN,prostoporno.company
@@ -280522,7 +280622,6 @@ payload:
   - DOMAIN,prxxxfffilm.site
   - DOMAIN,prxxxffilm.site
   - DOMAIN,pryaboutsex.com
-  - DOMAIN,pryanik24.ru
   - DOMAIN,pryer-58267.cc
   - DOMAIN,pryintoporn.com
   - DOMAIN,prykarpatskavatra.com
@@ -280537,6 +280636,7 @@ payload:
   - DOMAIN,ps-videos.com
   - DOMAIN,ps-videos.net
   - DOMAIN,ps-videos.vip
+  - DOMAIN,ps0z.com
   - DOMAIN,ps100.sbs
   - DOMAIN,ps104.sbs
   - DOMAIN,ps110.sbs
@@ -280675,10 +280775,12 @@ payload:
   - DOMAIN,psydxw.com
   - DOMAIN,psyentry.com.cn
   - DOMAIN,psytir.org
+  - DOMAIN,pt-analespanol.sexbondageporn.com
   - DOMAIN,pt-chaturbate.com
   - DOMAIN,pt-chem.com
   - DOMAIN,pt-sex.camaraprivada.com
   - DOMAIN,pt-ural.ru
+  - DOMAIN,pt.assxpic.com
   - DOMAIN,pt.bellexpic.com
   - DOMAIN,pt.bootyxgirl.com
   - DOMAIN,pt.bunnyxgirl.com
@@ -280871,7 +280973,6 @@ payload:
   - DOMAIN,publicbanging.com
   - DOMAIN,publicbanging.net
   - DOMAIN,publicbanging.org
-  - DOMAIN,publicbanging.us
   - DOMAIN,publicbdsm.com
   - DOMAIN,publicbitches.com
   - DOMAIN,publicblowjob.com
@@ -281347,6 +281448,7 @@ payload:
   - DOMAIN,puremature.us
   - DOMAIN,purematurefan.com
   - DOMAIN,purematurelive.com
+  - DOMAIN,purematuremilfs.com
   - DOMAIN,puremilf.com
   - DOMAIN,puremilfporn.com
   - DOMAIN,puremolly.com
@@ -281384,7 +281486,6 @@ payload:
   - DOMAIN,puresexmovies.com
   - DOMAIN,puresexmovies.pro
   - DOMAIN,puresexparty.com
-  - DOMAIN,puresextube.com
   - DOMAIN,puresexyvideos.com
   - DOMAIN,puresky.top
   - DOMAIN,puresluts.com
@@ -282347,6 +282448,7 @@ payload:
   - DOMAIN,pwflvyr.com.cn
   - DOMAIN,pwg019.com
   - DOMAIN,pwgong.com
+  - DOMAIN,pwhqthese.bond
   - DOMAIN,pwieuskx.cn
   - DOMAIN,pwihosted.com
   - DOMAIN,pwj545.sbs
@@ -282451,6 +282553,7 @@ payload:
   - DOMAIN,pxtcw.com
   - DOMAIN,pxtea.com
   - DOMAIN,pxu701.sbs
+  - DOMAIN,pxuofnone.bond
   - DOMAIN,pxwdjoiw.cn
   - DOMAIN,pxwjy.com.cn
   - DOMAIN,pxwzle.cn
@@ -282464,7 +282567,6 @@ payload:
   - DOMAIN,pxxfby.pro
   - DOMAIN,pxxnx.click
   - DOMAIN,pxxx.eu
-  - DOMAIN,pxxx.net
   - DOMAIN,pxxx.pro
   - DOMAIN,pxxxn.com
   - DOMAIN,pxziqnq.cn
@@ -283661,7 +283763,6 @@ payload:
   - DOMAIN,qgenvjg.cn
   - DOMAIN,qgfff.com
   - DOMAIN,qgfhcl.com
-  - DOMAIN,qghxiinformation.bond
   - DOMAIN,qgi158.sbs
   - DOMAIN,qgiyxfwf.top
   - DOMAIN,qgjj5m95.cn
@@ -283683,6 +283784,7 @@ payload:
   - DOMAIN,qguys.com
   - DOMAIN,qgw588.com
   - DOMAIN,qgwwzh.com
+  - DOMAIN,qgxybleft.bond
   - DOMAIN,qgyzlw.com
   - DOMAIN,qgz939.sbs
   - DOMAIN,qgzhx.com
@@ -284539,9 +284641,7 @@ payload:
   - DOMAIN,qmh.guru
   - DOMAIN,qmh.nu
   - DOMAIN,qmh.pics
-  - DOMAIN,qmh.quest
   - DOMAIN,qmh.red
-  - DOMAIN,qmh.rest
   - DOMAIN,qmh.sex
   - DOMAIN,qmh.wtf
   - DOMAIN,qmh1.net
@@ -287699,6 +287799,7 @@ payload:
   - DOMAIN,realgirl.net
   - DOMAIN,realgirls.fun
   - DOMAIN,realgirls18.net
+  - DOMAIN,realgirls18.sexbigass.com
   - DOMAIN,realgirlscumming.com
   - DOMAIN,realgirlsex.com
   - DOMAIN,realgirlsfuck.com
@@ -288144,7 +288245,6 @@ payload:
   - DOMAIN,realsexworkout.com
   - DOMAIN,realsexworld.com
   - DOMAIN,realsexxdoll.com
-  - DOMAIN,realsexy.com.br
   - DOMAIN,realsexyamateurs.com
   - DOMAIN,realsexyasians.com
   - DOMAIN,realsexygirls.com
@@ -289639,6 +289739,7 @@ payload:
   - DOMAIN,rembrandtbeer.com
   - DOMAIN,remelaboratory.com
   - DOMAIN,remember-to-breathe.org
+  - DOMAIN,rememberbvxj.bond
   - DOMAIN,rememberdave.com
   - DOMAIN,remembergirl.com
   - DOMAIN,rememberme.cc
@@ -290837,7 +290938,6 @@ payload:
   - DOMAIN,rippedx.com
   - DOMAIN,ripperfling.com
   - DOMAIN,ripping4fun.com
-  - DOMAIN,ripplehub.xxx
   - DOMAIN,ripthatbitch.com
   - DOMAIN,riqumov.cc
   - DOMAIN,rirad.org
@@ -291010,6 +291110,7 @@ payload:
   - DOMAIN,rjuxqgz.cn
   - DOMAIN,rjv119.sbs
   - DOMAIN,rjvend.com
+  - DOMAIN,rjwbewfeeling.bond
   - DOMAIN,rjx266.sbs
   - DOMAIN,rjxgnoni.com
   - DOMAIN,rjxygs.com
@@ -291346,7 +291447,6 @@ payload:
   - DOMAIN,rockandrollsextoy.com
   - DOMAIN,rockawaywish.com
   - DOMAIN,rockbitch.com
-  - DOMAIN,rockcandy.se
   - DOMAIN,rockcharogne.com
   - DOMAIN,rockchat.net
   - DOMAIN,rockcoin.online
@@ -292156,7 +292256,6 @@ payload:
   - DOMAIN,rphang.cc
   - DOMAIN,rphang.com
   - DOMAIN,rphang.lat
-  - DOMAIN,rphang.luutrurp.com
   - DOMAIN,rphang.me
   - DOMAIN,rphang.now
   - DOMAIN,rphang.online
@@ -292439,7 +292538,6 @@ payload:
   - DOMAIN,rtalabel.org
   - DOMAIN,rtb393.sbs
   - DOMAIN,rtblpzp.com
-  - DOMAIN,rtbwg.com
   - DOMAIN,rtcdln.asia
   - DOMAIN,rtcode.com
   - DOMAIN,rtdate.net
@@ -292511,7 +292609,6 @@ payload:
   - DOMAIN,ru-sosalkino.com
   - DOMAIN,ru-studentki.online
   - DOMAIN,ru-studentki.top
-  - DOMAIN,ru-traffic.com
   - DOMAIN,ru-webcam.com
   - DOMAIN,ru-xcams.com
   - DOMAIN,ru-xhamster.com
@@ -292520,6 +292617,7 @@ payload:
   - DOMAIN,ru-xvideos.top
   - DOMAIN,ru.actor
   - DOMAIN,ru.alohaporno.com
+  - DOMAIN,ru.assxpic.com
   - DOMAIN,ru.av4.club
   - DOMAIN,ru.bellexpic.com
   - DOMAIN,ru.bootyxgirl.com
@@ -292953,6 +293051,7 @@ payload:
   - DOMAIN,ruletka-18.com
   - DOMAIN,ruletka-888.com
   - DOMAIN,ruletka-chat.com
+  - DOMAIN,ruletka-systemy.com
   - DOMAIN,ruletka.sex
   - DOMAIN,ruletka18.com
   - DOMAIN,ruletka18.ru
@@ -296476,7 +296575,6 @@ payload:
   - DOMAIN,schwule-videos.com
   - DOMAIN,schwulen-pornodarsteller-neopren-cockring.pages.dev
   - DOMAIN,schwulen-pornodarsteller-sex-relax-video.pages.dev
-  - DOMAIN,schwulen-pornos.de
   - DOMAIN,schwulenporno-dominas-in-sachsen.pages.dev
   - DOMAIN,schwulenporno-high-heel-ballbusting.pages.dev
   - DOMAIN,schwulenporno1.de
@@ -296613,6 +296711,7 @@ payload:
   - DOMAIN,scoretv.org
   - DOMAIN,scoretv.tv
   - DOMAIN,scoreuniverse.com
+  - DOMAIN,scoreunsjc.bond
   - DOMAIN,scorevideo.com
   - DOMAIN,scorevideos.biz
   - DOMAIN,scorevideos.com
@@ -296892,7 +296991,6 @@ payload:
   - DOMAIN,sddhe.com
   - DOMAIN,sddiz.cn
   - DOMAIN,sddjw.com
-  - DOMAIN,sddjzs.com
   - DOMAIN,sddkx.com
   - DOMAIN,sddldc.com.cn
   - DOMAIN,sddndq.com
@@ -300635,7 +300733,6 @@ payload:
   - DOMAIN,sex-ohne-tabus.ch
   - DOMAIN,sex-omas.ch
   - DOMAIN,sex-on-cam.net
-  - DOMAIN,sex-on-the-side-club.net
   - DOMAIN,sex-on-the-side-club.org
   - DOMAIN,sex-on-the-side.net
   - DOMAIN,sex-on-the-side.org
@@ -301314,6 +301411,7 @@ payload:
   - DOMAIN,sex.start.bg
   - DOMAIN,sex.su
   - DOMAIN,sex.suche-eine-frau.com
+  - DOMAIN,sex.transpornerx.com
   - DOMAIN,sex.tv
   - DOMAIN,sex.uk
   - DOMAIN,sex.videos.zone
@@ -301362,7 +301460,6 @@ payload:
   - DOMAIN,sex102.lol
   - DOMAIN,sex102.net
   - DOMAIN,sex1024up.com
-  - DOMAIN,sex106.com
   - DOMAIN,sex1080p.com
   - DOMAIN,sex1102.com
   - DOMAIN,sex113.com
@@ -302105,7 +302202,6 @@ payload:
   - DOMAIN,sexart.club
   - DOMAIN,sexart.co
   - DOMAIN,sexart.com
-  - DOMAIN,sexart.live
   - DOMAIN,sexart.top
   - DOMAIN,sexartbang.com
   - DOMAIN,sexartcam.com
@@ -303108,7 +303204,6 @@ payload:
   - DOMAIN,sexcenterfolds.com
   - DOMAIN,sexceous.sbs
   - DOMAIN,sexch.ch
-  - DOMAIN,sexcha.ru
   - DOMAIN,sexchains.com
   - DOMAIN,sexchallenge.de
   - DOMAIN,sexchamber.com
@@ -303328,6 +303423,7 @@ payload:
   - DOMAIN,sexchatzone.com
   - DOMAIN,sexchatzoom.com
   - DOMAIN,sexchatzy.com
+  - DOMAIN,sexchaua.net
   - DOMAIN,sexchaua.pro
   - DOMAIN,sexchauau.lol
   - DOMAIN,sexchauau.me
@@ -303419,6 +303515,7 @@ payload:
   - DOMAIN,sexclips.cyou
   - DOMAIN,sexclips.guru
   - DOMAIN,sexclips.ink
+  - DOMAIN,sexclips.mobi
   - DOMAIN,sexclips.org
   - DOMAIN,sexclips.sbs
   - DOMAIN,sexclips.skin
@@ -304079,7 +304176,6 @@ payload:
   - DOMAIN,sexe-annuaire.org
   - DOMAIN,sexe-antillaise.com
   - DOMAIN,sexe-au-tel.fr
-  - DOMAIN,sexe-au-telephone.com
   - DOMAIN,sexe-autour-de-moi.fr
   - DOMAIN,sexe-aventure.com
   - DOMAIN,sexe-beurettes.fr
@@ -304880,6 +304976,7 @@ payload:
   - DOMAIN,sexfreegalls.com
   - DOMAIN,sexfreehd.pro
   - DOMAIN,sexfreehd.xxx
+  - DOMAIN,sexfreehdxxxindia.pro
   - DOMAIN,sexfreehq.com
   - DOMAIN,sexfreelive.net
   - DOMAIN,sexfreelook.com
@@ -305383,6 +305480,7 @@ payload:
   - DOMAIN,sexhd.biz
   - DOMAIN,sexhd.co
   - DOMAIN,sexhd.co.uk
+  - DOMAIN,sexhd.fun
   - DOMAIN,sexhd.icu
   - DOMAIN,sexhd.ink
   - DOMAIN,sexhd.lat
@@ -307007,6 +307105,7 @@ payload:
   - DOMAIN,sexmo.net
   - DOMAIN,sexmo.org
   - DOMAIN,sexmo.pro
+  - DOMAIN,sexmo.site
   - DOMAIN,sexmob.com
   - DOMAIN,sexmob.top
   - DOMAIN,sexmobi.com
@@ -307028,6 +307127,7 @@ payload:
   - DOMAIN,sexmoi.click
   - DOMAIN,sexmoi.cyou
   - DOMAIN,sexmoi.ink
+  - DOMAIN,sexmoi.mobi
   - DOMAIN,sexmoi.net
   - DOMAIN,sexmoi.one
   - DOMAIN,sexmoi.site
@@ -307085,6 +307185,7 @@ payload:
   - DOMAIN,sexmotarjem.com
   - DOMAIN,sexmother.pages.dev
   - DOMAIN,sexmotors.com
+  - DOMAIN,sexmotors.milfporner.com
   - DOMAIN,sexmotors.net
   - DOMAIN,sexmov.pages.dev
   - DOMAIN,sexmovers.com
@@ -307224,7 +307325,9 @@ payload:
   - DOMAIN,sexmuseumamsterdam.nl
   - DOMAIN,sexmutant.adultism.org
   - DOMAIN,sexmutant.com
+  - DOMAIN,sexmutant.pornerteen.com
   - DOMAIN,sexmutant.rextube.net
+  - DOMAIN,sexmutant.sexdeeperporn.com
   - DOMAIN,sexmutant.xnxxadult.net
   - DOMAIN,sexmuts.nl
   - DOMAIN,sexmuvanje.com
@@ -307357,6 +307460,7 @@ payload:
   - DOMAIN,sexnk.cn
   - DOMAIN,sexnk.net
   - DOMAIN,sexnkz.club
+  - DOMAIN,sexnnov.ru
   - DOMAIN,sexno1.pro
   - DOMAIN,sexnomad.com
   - DOMAIN,sexnong.blog
@@ -307566,6 +307670,7 @@ payload:
   - DOMAIN,sexocombrasileiras.net
   - DOMAIN,sexocomcavalo.com
   - DOMAIN,sexocomgravidas.com
+  - DOMAIN,sexocomprofissionais.com
   - DOMAIN,sexoconcasadas.es
   - DOMAIN,sexoconescorts.club
   - DOMAIN,sexoconsentido.com
@@ -308624,7 +308729,6 @@ payload:
   - DOMAIN,sexpussy.top
   - DOMAIN,sexpussyfuck.com
   - DOMAIN,sexpussynude.com
-  - DOMAIN,sexputa.ru
   - DOMAIN,sexpx.cyou
   - DOMAIN,sexpx.shop
   - DOMAIN,sexpx.site
@@ -310011,7 +310115,6 @@ payload:
   - DOMAIN,sextop18.plus
   - DOMAIN,sextop1hay.one
   - DOMAIN,sextop1hay.top
-  - DOMAIN,sextop1net.top
   - DOMAIN,sextop1s.life
   - DOMAIN,sextop1s.org
   - DOMAIN,sextop1tvvn.com
@@ -312851,6 +312954,7 @@ payload:
   - DOMAIN,sexycamsgirls.com
   - DOMAIN,sexycamshows.com
   - DOMAIN,sexycamshub.com
+  - DOMAIN,sexycamshub.rivermonstersthailand.com
   - DOMAIN,sexycamstrip.net
   - DOMAIN,sexycamsxxx.com
   - DOMAIN,sexycamtv.com
@@ -313196,7 +313300,6 @@ payload:
   - DOMAIN,sexygayman.com
   - DOMAIN,sexygaymovies.com
   - DOMAIN,sexygaypics.com
-  - DOMAIN,sexygayporn.net
   - DOMAIN,sexygaysex.cc
   - DOMAIN,sexygaysex.click
   - DOMAIN,sexygayvideo.online
@@ -315170,6 +315273,7 @@ payload:
   - DOMAIN,shacktube.com
   - DOMAIN,shadamy-porn.pages.dev
   - DOMAIN,shadbase.com
+  - DOMAIN,shadbase.us
   - DOMAIN,shadbase.xxx
   - DOMAIN,shaddyshow.com
   - DOMAIN,shade8.com
@@ -315859,7 +315963,6 @@ payload:
   - DOMAIN,shemadeuslesbians.com
   - DOMAIN,shemal-sex-verhalten-im-swingerclub.pages.dev
   - DOMAIN,shemale-access.com
-  - DOMAIN,shemale-amateurs.com
   - DOMAIN,shemale-anal.com
   - DOMAIN,shemale-area.com
   - DOMAIN,shemale-asia.com
@@ -316823,6 +316926,7 @@ payload:
   - DOMAIN,shemalethirst.com
   - DOMAIN,shemalethrills.com
   - DOMAIN,shemaletieners.nl
+  - DOMAIN,shemaletitan.com
   - DOMAIN,shemaletits.com
   - DOMAIN,shemaletoday.com
   - DOMAIN,shemaletoon.com
@@ -319050,6 +319154,7 @@ payload:
   - DOMAIN,simontok.vu
   - DOMAIN,simontok.world
   - DOMAIN,simontokhot.com
+  - DOMAIN,simontokk.online
   - DOMAIN,simontokreal.com
   - DOMAIN,simontoks.com
   - DOMAIN,simontoks.us
@@ -321490,7 +321595,6 @@ payload:
   - DOMAIN,sluttymamma.com
   - DOMAIN,sluttymilf.com
   - DOMAIN,sluttymilf.net
-  - DOMAIN,sluttymilfs.com
   - DOMAIN,sluttymiss.com
   - DOMAIN,sluttymoney.com
   - DOMAIN,sluttynudes.com
@@ -322540,7 +322644,6 @@ payload:
   - DOMAIN,snipersex.com
   - DOMAIN,sniz.porn
   - DOMAIN,snizzshare.com
-  - DOMAIN,snjcha.com
   - DOMAIN,snjkyd.com
   - DOMAIN,snjulebu.com
   - DOMAIN,snkrside.com
@@ -322662,6 +322765,7 @@ payload:
   - DOMAIN,sobhaneh.org
   - DOMAIN,sobibi.com
   - DOMAIN,soblazn.top
+  - DOMAIN,sobolland.ru
   - DOMAIN,sobonn.com
   - DOMAIN,sobrasileiras.com
   - DOMAIN,sobrasileiras.net
@@ -322713,6 +322817,7 @@ payload:
   - DOMAIN,sochnoeporno.com
   - DOMAIN,social-chat.live
   - DOMAIN,social-fun.ru
+  - DOMAIN,social-vestnik.ru
   - DOMAIN,social-winner.ch
   - DOMAIN,socialadssystem.com
   - DOMAIN,socialadults.com
@@ -323013,6 +323118,7 @@ payload:
   - DOMAIN,sokmil.com
   - DOMAIN,soknuk.com
   - DOMAIN,sokoosoko.com
+  - DOMAIN,sokot.su
   - DOMAIN,sokpiski.ru
   - DOMAIN,sokrates.adtech.us
   - DOMAIN,sokratesolkusz.pl
@@ -323053,7 +323159,6 @@ payload:
   - DOMAIN,solid-asianporn.com
   - DOMAIN,solid-lite.cn
   - DOMAIN,solid-sexvideos.com
-  - DOMAIN,solidallianzemfb.com
   - DOMAIN,solidaritywithmajid.com
   - DOMAIN,solidcams.com
   - DOMAIN,solidgoldphonesex.com
@@ -325432,6 +325537,7 @@ payload:
   - DOMAIN,srvgs.org
   - DOMAIN,srviporno.com
   - DOMAIN,srvmath.com
+  - DOMAIN,srwwu.uno
   - DOMAIN,srwww.top
   - DOMAIN,srxcloud.com
   - DOMAIN,srxing.lol
@@ -326039,7 +326145,6 @@ payload:
   - DOMAIN,staticporn.cc
   - DOMAIN,statics.erothots.co
   - DOMAIN,staticxz.com
-  - DOMAIN,stationyowixg.bond
   - DOMAIN,stats.boyfriendnetwork.com
   - DOMAIN,stats.xxxkey.com
   - DOMAIN,stats24.ru
@@ -326402,7 +326507,6 @@ payload:
   - DOMAIN,stickamvids.net
   - DOMAIN,sticker-pornograficos.pages.dev
   - DOMAIN,sticker18.com
-  - DOMAIN,stickers-market.ru
   - DOMAIN,stickofjoy.com
   - DOMAIN,stickpornmovies.com
   - DOMAIN,sticktosex.com
@@ -326737,6 +326841,7 @@ payload:
   - DOMAIN,str8upgaychat.com
   - DOMAIN,str8upgayporn.com
   - DOMAIN,str8upgaypornstore.com
+  - DOMAIN,stracys.store
   - DOMAIN,stracystone.com
   - DOMAIN,straemmate.com
   - DOMAIN,straf-buch.org
@@ -326785,7 +326890,6 @@ payload:
   - DOMAIN,straightmaster.com
   - DOMAIN,straightmen.com
   - DOMAIN,straightmenintrouble.com
-  - DOMAIN,straightmenseduced.com
   - DOMAIN,straightnakedthug.com
   - DOMAIN,straightnakedthugs.com
   - DOMAIN,straightnest.com
@@ -327410,7 +327514,6 @@ payload:
   - DOMAIN,stripchat.vision
   - DOMAIN,stripchat.webcam
   - DOMAIN,stripchat1.com
-  - DOMAIN,stripchat2.com
   - DOMAIN,stripchat24.com
   - DOMAIN,stripchat247.com
   - DOMAIN,stripchat3.com
@@ -329615,7 +329718,6 @@ payload:
   - DOMAIN,sv58.top
   - DOMAIN,sv80.top
   - DOMAIN,sv81.sbs
-  - DOMAIN,svaeprs.com.cn
   - DOMAIN,svanaturals.com
   - DOMAIN,svarkagid.com
   - DOMAIN,svartnakenfitta.com
@@ -329663,7 +329765,6 @@ payload:
   - DOMAIN,svg232.com
   - DOMAIN,svgstop.com
   - DOMAIN,svhdeioa.top
-  - DOMAIN,svhffdrive.bond
   - DOMAIN,svhunters.com
   - DOMAIN,svideo.cyou
   - DOMAIN,svideos.xxx
@@ -331924,6 +332025,7 @@ payload:
   - DOMAIN,szwl8888.com
   - DOMAIN,szwmm.com
   - DOMAIN,szwujie.com
+  - DOMAIN,szwxrjcontain.bond
   - DOMAIN,szwxwad.com
   - DOMAIN,szwzpoly.com
   - DOMAIN,szx.nl
@@ -334324,7 +334426,6 @@ payload:
   - DOMAIN,teen-sexx.pics
   - DOMAIN,teen-sexx.quest
   - DOMAIN,teen-sexy.com
-  - DOMAIN,teen-shemale.com
   - DOMAIN,teen-shemales.com
   - DOMAIN,teen-shots.com
   - DOMAIN,teen-slut-collection.com
@@ -334374,6 +334475,7 @@ payload:
   - DOMAIN,teen-xxxx.quest
   - DOMAIN,teen-xxxx.xyz
   - DOMAIN,teen.blogpost.com
+  - DOMAIN,teen.gigaporn.org
   - DOMAIN,teen.streamate.com
   - DOMAIN,teen.tv
   - DOMAIN,teen.wtf
@@ -334385,12 +334487,14 @@ payload:
   - DOMAIN,teen18.vip
   - DOMAIN,teen18cams.com
   - DOMAIN,teen18hd.com
+  - DOMAIN,teen18porn.cc
   - DOMAIN,teen18porn.org
   - DOMAIN,teen18pussy.com
   - DOMAIN,teen18vids.com
   - DOMAIN,teen2023.com
   - DOMAIN,teen21.com
   - DOMAIN,teen21adult.com
+  - DOMAIN,teen3x.mobi
   - DOMAIN,teen4free.com
   - DOMAIN,teen4love.com
   - DOMAIN,teen4tube.eu
@@ -334507,6 +334611,7 @@ payload:
   - DOMAIN,teenautumn.com
   - DOMAIN,teenax.com
   - DOMAIN,teenbabes.com
+  - DOMAIN,teenbabes.pro
   - DOMAIN,teenbabesnude.com
   - DOMAIN,teenbabesphonesex.com
   - DOMAIN,teenbabesphonesex.net
@@ -334730,6 +334835,7 @@ payload:
   - DOMAIN,teenfucking.org
   - DOMAIN,teenfuckphotos.com
   - DOMAIN,teenfuckpictures.pro
+  - DOMAIN,teenfuckporn.cc
   - DOMAIN,teenfuckporn.com
   - DOMAIN,teenfuckpornpics.com
   - DOMAIN,teenfuckr.com
@@ -334764,7 +334870,6 @@ payload:
   - DOMAIN,teengayhardcore.com
   - DOMAIN,teengaymovie.com
   - DOMAIN,teengayporntube.com
-  - DOMAIN,teengays.mobi
   - DOMAIN,teengays.monster
   - DOMAIN,teengaysex.com
   - DOMAIN,teengaysex.pro
@@ -334775,6 +334880,7 @@ payload:
   - DOMAIN,teengayx.com
   - DOMAIN,teengfs.com
   - DOMAIN,teengfsex.com
+  - DOMAIN,teengfxxx.com
   - DOMAIN,teengirl.de
   - DOMAIN,teengirl.name
   - DOMAIN,teengirl.tv
@@ -336708,7 +336814,6 @@ payload:
   - DOMAIN,temanmesra.shop
   - DOMAIN,temanporno.pages.dev
   - DOMAIN,temansex.my.id
-  - DOMAIN,temasex.com
   - DOMAIN,temelio.com
   - DOMAIN,temetube.xyz
   - DOMAIN,temod1.biz
@@ -337177,7 +337282,6 @@ payload:
   - DOMAIN,tfcash.com
   - DOMAIN,tfcc.net.cn
   - DOMAIN,tfctxx.com
-  - DOMAIN,tfcyathird.bond
   - DOMAIN,tfeng.top
   - DOMAIN,tferwq.com
   - DOMAIN,tfexp.com
@@ -337214,7 +337318,6 @@ payload:
   - DOMAIN,tfy311.sbs
   - DOMAIN,tfyh5225.xyz
   - DOMAIN,tfylion.top
-  - DOMAIN,tg-porn.lol
   - DOMAIN,tg-sex.com
   - DOMAIN,tg023.com
   - DOMAIN,tg176.sbs
@@ -337511,6 +337614,7 @@ payload:
   - DOMAIN,th-crafts.cn
   - DOMAIN,th-sldt.shop
   - DOMAIN,th-slxo.cyou
+  - DOMAIN,th.assxpic.com
   - DOMAIN,th.av4.club
   - DOMAIN,th.bellexpic.com
   - DOMAIN,th.bootyxgirl.com
@@ -340874,6 +340978,7 @@ payload:
   - DOMAIN,tiktoksex.eu
   - DOMAIN,tiktoksex.net
   - DOMAIN,tiktoksex.top
+  - DOMAIN,tiktoksex21.pages.dev
   - DOMAIN,tiktoksexassbig.pages.dev
   - DOMAIN,tiktoksexclub.cc
   - DOMAIN,tiktoksexdating.pages.dev
@@ -342836,6 +342941,7 @@ payload:
   - DOMAIN,top5or8.com
   - DOMAIN,top5sportsbetting.co.uk
   - DOMAIN,top6.cloud
+  - DOMAIN,top69.mobi
   - DOMAIN,top90.ro
   - DOMAIN,topabg2025.shop
   - DOMAIN,topabgbo.store
@@ -343350,6 +343456,7 @@ payload:
   - DOMAIN,toppornguide.top
   - DOMAIN,topporni.com
   - DOMAIN,toppornindex.top
+  - DOMAIN,toppornlinks.top
   - DOMAIN,toppornlist.org
   - DOMAIN,toppornlist.top
   - DOMAIN,toppornmovie.com
@@ -343959,6 +344066,7 @@ payload:
   - DOMAIN,tow383.sbs
   - DOMAIN,towardsindiastore.com
   - DOMAIN,towarzyskieanonse.pl
+  - DOMAIN,towcdaiq.bond
   - DOMAIN,towelpornvideo.site
   - DOMAIN,towheaddeepthroat.com
   - DOMAIN,towncountry.store
@@ -344095,7 +344203,6 @@ payload:
   - DOMAIN,tporn.org
   - DOMAIN,tporn.tube
   - DOMAIN,tporn.xxx
-  - DOMAIN,tpornos.site
   - DOMAIN,tpornstars.com
   - DOMAIN,tpornx.com
   - DOMAIN,tpornxxx.tube
@@ -344414,6 +344521,7 @@ payload:
   - DOMAIN,trafficundercontrol.com
   - DOMAIN,traffixxx.net
   - DOMAIN,traffprofit.com
+  - DOMAIN,traffsubbs.site
   - DOMAIN,traficmax.fr
   - DOMAIN,trafikmarket.com
   - DOMAIN,trafit.com
@@ -347150,7 +347258,6 @@ payload:
   - DOMAIN,tssdn.com
   - DOMAIN,tsseduction.com
   - DOMAIN,tsseeker.com
-  - DOMAIN,tsselenalopezxxx.com
   - DOMAIN,tssex.cn
   - DOMAIN,tssex.co.uk
   - DOMAIN,tssex.net
@@ -347346,6 +347453,7 @@ payload:
   - DOMAIN,ttkargo.ru
   - DOMAIN,ttkkxx.com
   - DOMAIN,ttkkxx.xyz
+  - DOMAIN,ttkoherself.bond
   - DOMAIN,ttksjjdbb56.cn
   - DOMAIN,ttleg.com
   - DOMAIN,ttlifestyles.com
@@ -347625,6 +347733,7 @@ payload:
   - DOMAIN,tube8.it
   - DOMAIN,tube8.link
   - DOMAIN,tube8.lol
+  - DOMAIN,tube8.milfporner.com
   - DOMAIN,tube8.mobi
   - DOMAIN,tube8.net
   - DOMAIN,tube8.ninja
@@ -347782,6 +347891,7 @@ payload:
   - DOMAIN,tubedin.com
   - DOMAIN,tubedirty.com
   - DOMAIN,tubedna.com
+  - DOMAIN,tubedna.sexpornoldyoung.com
   - DOMAIN,tubedporno.com
   - DOMAIN,tubedudes.net
   - DOMAIN,tubedupe.com
@@ -348447,6 +348557,7 @@ payload:
   - DOMAIN,tubster.info
   - DOMAIN,tubster.mobi
   - DOMAIN,tubster.net
+  - DOMAIN,tubsxxx.com
   - DOMAIN,tubtictic.com
   - DOMAIN,tubuz.com
   - DOMAIN,tubuz.info
@@ -349360,7 +349471,6 @@ payload:
   - DOMAIN,tvugxnzn.cc
   - DOMAIN,tvunderground.org.ru
   - DOMAIN,tvviral.store
-  - DOMAIN,tvvuqxmeeting.bond
   - DOMAIN,tvvuv.com
   - DOMAIN,tvwikwik.store
   - DOMAIN,tvx.com
@@ -349374,6 +349484,7 @@ payload:
   - DOMAIN,tw-adult.com
   - DOMAIN,tw-av.com
   - DOMAIN,tw-jy.com
+  - DOMAIN,tw.assxpic.com
   - DOMAIN,tw.bellexpic.com
   - DOMAIN,tw.bootyxgirl.com
   - DOMAIN,tw.bunnyxgirl.com
@@ -349463,7 +349574,6 @@ payload:
   - DOMAIN,twiclub.in
   - DOMAIN,twicopy.com
   - DOMAIN,twidouga.net
-  - DOMAIN,twidouga.tv
   - DOMAIN,twidtter.com
   - DOMAIN,twifuli.com
   - DOMAIN,twigcodes.com
@@ -349608,6 +349718,7 @@ payload:
   - DOMAIN,twinklounge.pro
   - DOMAIN,twinkmen.top
   - DOMAIN,twinkmix.com
+  - DOMAIN,twinkmovies-xxx.interracialporner.com
   - DOMAIN,twinkmovies.pro
   - DOMAIN,twinkmovies.xxx
   - DOMAIN,twinkmpegs.com
@@ -349905,6 +350016,7 @@ payload:
   - DOMAIN,twotgirls.com
   - DOMAIN,twotoneblues.com
   - DOMAIN,twovids.com
+  - DOMAIN,twoyydufl.bond
   - DOMAIN,twpin.com
   - DOMAIN,twporn.net
   - DOMAIN,twporno.top
@@ -350236,7 +350348,6 @@ payload:
   - DOMAIN,txxxvid.online
   - DOMAIN,txxxvid.quest
   - DOMAIN,txxxvid.xyz
-  - DOMAIN,txxxvideo.beauty
   - DOMAIN,txxxvideo.help
   - DOMAIN,txxxvideo.mom
   - DOMAIN,txxxvideo.online
@@ -351366,6 +351477,7 @@ payload:
   - DOMAIN,ujizz1.com
   - DOMAIN,ujizz3cn.com
   - DOMAIN,ujizz4cn.com
+  - DOMAIN,ujizzxxxindia.pro
   - DOMAIN,ujk30.top
   - DOMAIN,ujltkwc.cn
   - DOMAIN,ujoac.cn
@@ -352237,6 +352349,7 @@ payload:
   - DOMAIN,undress.xxx
   - DOMAIN,undress.zone
   - DOMAIN,undressai.com
+  - DOMAIN,undressai.site
   - DOMAIN,undressaitool.ai
   - DOMAIN,undressaitool.app
   - DOMAIN,undressaitool.io
@@ -353643,6 +353756,7 @@ payload:
   - DOMAIN,uuavxx8.top
   - DOMAIN,uuaya.com
   - DOMAIN,uubbx.top
+  - DOMAIN,uubqp.com
   - DOMAIN,uubqp1.com
   - DOMAIN,uubxr.com
   - DOMAIN,uucaidk.cc
@@ -354396,7 +354510,6 @@ payload:
   - DOMAIN,vagosex.xxx
   - DOMAIN,vagporn.club
   - DOMAIN,vagporn.space
-  - DOMAIN,vagporn.vip
   - DOMAIN,vagporn.xyz
   - DOMAIN,vagqyhs.com.cn
   - DOMAIN,vagsoup.com
@@ -354466,6 +354579,7 @@ payload:
   - DOMAIN,valorant-hile.com
   - DOMAIN,valorantgo-tr.com
   - DOMAIN,valorantpornhentai.com
+  - DOMAIN,valorantpornhentai.transpornerx.com
   - DOMAIN,valorasaint.com
   - DOMAIN,valoryirene.com
   - DOMAIN,valoryirene.net
@@ -354716,6 +354830,7 @@ payload:
   - DOMAIN,vcdn.teensonporn.com
   - DOMAIN,vcdn.theyarehuge.com
   - DOMAIN,vcdn.uiporn.com
+  - DOMAIN,vcdn02.bigfuck-tv.sexbigass.com
   - DOMAIN,vcdn1.porndr.com
   - DOMAIN,vcdn2.gayck.com
   - DOMAIN,vcdn2.porngem.com
@@ -355067,7 +355182,6 @@ payload:
   - DOMAIN,veoporno.xxx
   - DOMAIN,veopornogratis.xxx
   - DOMAIN,veow.cn
-  - DOMAIN,vepfseek.bond
   - DOMAIN,veporn-com.zproxy.org
   - DOMAIN,veporn.com
   - DOMAIN,veporn.hu
@@ -355347,7 +355461,6 @@ payload:
   - DOMAIN,veygo.com
   - DOMAIN,veyheilskjw.buzz
   - DOMAIN,veykardepornosu.pages.dev
-  - DOMAIN,veykfuyoung.bond
   - DOMAIN,vez915.sbs
   - DOMAIN,vezap.com
   - DOMAIN,veziporno.com
@@ -355518,6 +355631,7 @@ payload:
   - DOMAIN,vhy081.sbs
   - DOMAIN,vi-heovl.blog
   - DOMAIN,vi-scans.com
+  - DOMAIN,vi.assxpic.com
   - DOMAIN,vi.bellexpic.com
   - DOMAIN,vi.bootyxgirl.com
   - DOMAIN,vi.bunnyxgirl.com
@@ -356138,7 +356252,6 @@ payload:
   - DOMAIN,videofiral.store
   - DOMAIN,videofuck.com
   - DOMAIN,videofuckfest.com
-  - DOMAIN,videogai.xyz
   - DOMAIN,videogakuen.com
   - DOMAIN,videogaleria.com
   - DOMAIN,videogay.com.br
@@ -356901,6 +357014,7 @@ payload:
   - DOMAIN,videy.net
   - DOMAIN,videyindo.space
   - DOMAIN,videyu.top
+  - DOMAIN,videyyz.biz.id
   - DOMAIN,videz1-browser.lol
   - DOMAIN,vidflix.com
   - DOMAIN,vidgals.com
@@ -357128,7 +357242,6 @@ payload:
   - DOMAIN,viet69.io
   - DOMAIN,viet69.ke
   - DOMAIN,viet69.li
-  - DOMAIN,viet69.life
   - DOMAIN,viet69.live
   - DOMAIN,viet69.love
   - DOMAIN,viet69.makeup
@@ -357375,6 +357488,7 @@ payload:
   - DOMAIN,viexx.cc
   - DOMAIN,viexx.com
   - DOMAIN,viexx.live
+  - DOMAIN,vif-tex.ru
   - DOMAIN,vig592.sbs
   - DOMAIN,vigdickgayporn.shop
   - DOMAIN,viglink.com
@@ -357418,6 +357532,7 @@ payload:
   - DOMAIN,vil.gay
   - DOMAIN,vil474.sbs
   - DOMAIN,vila-brk.com
+  - DOMAIN,vila-brk.swingporn.net
   - DOMAIN,vilagfigyelo.com
   - DOMAIN,vilagunk.hu
   - DOMAIN,vilde.tv
@@ -357526,6 +357641,7 @@ payload:
   - DOMAIN,vintageclipsw.com
   - DOMAIN,vintagecuties.com
   - DOMAIN,vintagecuties.net
+  - DOMAIN,vintagecuties.videofetishporn.com
   - DOMAIN,vintagedesireonline.com
   - DOMAIN,vintagedrawing.com
   - DOMAIN,vintageerotic.net
@@ -358839,9 +358955,7 @@ payload:
   - DOMAIN,viviporn.tv
   - DOMAIN,vivo.cam
   - DOMAIN,vivo.webcam
-  - DOMAIN,vivocam.eu
   - DOMAIN,vivocam.it
-  - DOMAIN,vivocams.eu
   - DOMAIN,vivolatinas.com
   - DOMAIN,vivonude.it
   - DOMAIN,vivoporno.com
@@ -360150,6 +360264,7 @@ payload:
   - DOMAIN,voyeurxxx.cc
   - DOMAIN,voyeurxxxfree.com
   - DOMAIN,voyeurxxxsex.com
+  - DOMAIN,voyeurxxxsex.youngporner.com
   - DOMAIN,voyeurxxxtubes.com
   - DOMAIN,voyeurxxxvideos.com
   - DOMAIN,voyeurzona.com
@@ -360333,9 +360448,11 @@ payload:
   - DOMAIN,vravero.com
   - DOMAIN,vravplay.com
   - DOMAIN,vrbanger.com
+  - DOMAIN,vrbangera.com
   - DOMAIN,vrbangers.com
   - DOMAIN,vrbangers.net
   - DOMAIN,vrbangersstore.com
+  - DOMAIN,vrbgay.co
   - DOMAIN,vrbgay.com
   - DOMAIN,vrblowjob.com
   - DOMAIN,vrbone.com
@@ -360360,6 +360477,7 @@ payload:
   - DOMAIN,vrcasting.com
   - DOMAIN,vrchatporn.net
   - DOMAIN,vrcjz.cn
+  - DOMAIN,vrcok.com
   - DOMAIN,vrconk.com
   - DOMAIN,vrcosplayx.com
   - DOMAIN,vrcr1.cc
@@ -360584,6 +360702,7 @@ payload:
   - DOMAIN,vrporzo.com
   - DOMAIN,vrqunq.asia
   - DOMAIN,vrren.tv
+  - DOMAIN,vrrporn.com
   - DOMAIN,vrs.cz
   - DOMAIN,vrs229.sbs
   - DOMAIN,vrselector.com
@@ -360767,6 +360886,7 @@ payload:
   - DOMAIN,vto933.sbs
   - DOMAIN,vtoqlv.asia
   - DOMAIN,vtoyx.com
+  - DOMAIN,vtporn.com
   - DOMAIN,vtrahe.bar
   - DOMAIN,vtrahe.bike
   - DOMAIN,vtrahe.cam
@@ -361964,6 +362084,7 @@ payload:
   - DOMAIN,waorgany.com
   - DOMAIN,wap-movies.com
   - DOMAIN,wap-sex.ru
+  - DOMAIN,wap-xxx-tube.com
   - DOMAIN,wap-z.org
   - DOMAIN,wap.sh
   - DOMAIN,wapapi.in
@@ -362236,7 +362357,6 @@ payload:
   - DOMAIN,watch-my-gf.me
   - DOMAIN,watch-mygf.org
   - DOMAIN,watch-now.club
-  - DOMAIN,watch-porn.mom
   - DOMAIN,watch-porn.net
   - DOMAIN,watch-porn.video
   - DOMAIN,watch-prn.bond
@@ -362517,7 +362637,6 @@ payload:
   - DOMAIN,watchxx.xyz
   - DOMAIN,watchxxx.beauty
   - DOMAIN,watchxxx.help
-  - DOMAIN,watchxxx.homes
   - DOMAIN,watchxxx.lol
   - DOMAIN,watchxxx.mom
   - DOMAIN,watchxxx.online
@@ -363642,7 +363761,6 @@ payload:
   - DOMAIN,webcamsex.net
   - DOMAIN,webcamsex.nl
   - DOMAIN,webcamsex.no
-  - DOMAIN,webcamsex.nu
   - DOMAIN,webcamsex.one
   - DOMAIN,webcamsex.org
   - DOMAIN,webcamsex.ph
@@ -363700,7 +363818,6 @@ payload:
   - DOMAIN,webcamsexdames.nl
   - DOMAIN,webcamsexdikkevrouwen.nl
   - DOMAIN,webcamsexe.com
-  - DOMAIN,webcamsexe.eu
   - DOMAIN,webcamsexe.fr
   - DOMAIN,webcamsexe.nl
   - DOMAIN,webcamsexedirect.com
@@ -364687,7 +364804,6 @@ payload:
   - DOMAIN,westcoastvod.com
   - DOMAIN,westcoastx.org
   - DOMAIN,westcoastxxx.com
-  - DOMAIN,westdjogxk.bond
   - DOMAIN,westermarkanjou.se
   - DOMAIN,western-chikan.com
   - DOMAIN,westernbreach.co.uk
@@ -365207,7 +365323,6 @@ payload:
   - DOMAIN,whatsapfreesex.pages.dev
   - DOMAIN,whatsapp-booking-sexx.pages.dev
   - DOMAIN,whatsappfors3xxx.pages.dev
-  - DOMAIN,whatsappforsex33.pages.dev
   - DOMAIN,whatsappforsex88.pages.dev
   - DOMAIN,whatsappgrouplink.org
   - DOMAIN,whatsappgroupsexs.pages.dev
@@ -366397,6 +366512,7 @@ payload:
   - DOMAIN,wildsecrets.com
   - DOMAIN,wildselfshots.com
   - DOMAIN,wildsex.media
+  - DOMAIN,wildsex.pl
   - DOMAIN,wildsexblogs.net
   - DOMAIN,wildsexchat.com
   - DOMAIN,wildsexclips.click
@@ -367566,7 +367682,6 @@ payload:
   - DOMAIN,worldindianp.com
   - DOMAIN,worldinternetauthority.com
   - DOMAIN,worldlesbianp.com
-  - DOMAIN,worldmkv.com
   - DOMAIN,worldmodern.com
   - DOMAIN,worldmuaythaifederation.cn
   - DOMAIN,worldmysteries.tv
@@ -368972,6 +369087,7 @@ payload:
   - DOMAIN,www3secure.com
   - DOMAIN,www5-javmost-com.zproxy.org
   - DOMAIN,wwwallegro.pl
+  - DOMAIN,wwwarporn.com
   - DOMAIN,wwwaztecaporno.com
   - DOMAIN,wwwbaid.com
   - DOMAIN,wwwbeeq.com
@@ -369878,6 +369994,7 @@ payload:
   - DOMAIN,x-novel.com
   - DOMAIN,x-nubile.com
   - DOMAIN,x-nudism.com
+  - DOMAIN,x-nudism.net
   - DOMAIN,x-nudists.com
   - DOMAIN,x-nxx.com
   - DOMAIN,x-officer.com
@@ -370779,7 +370896,6 @@ payload:
   - DOMAIN,xaems.com
   - DOMAIN,xaflam.com
   - DOMAIN,xaflny.com
-  - DOMAIN,xafmbhn.com.cn
   - DOMAIN,xafoo.com
   - DOMAIN,xafuxing.com
   - DOMAIN,xagboc.cn
@@ -371176,6 +371292,7 @@ payload:
   - DOMAIN,xbeegtube.mobi
   - DOMAIN,xbeldibi.com
   - DOMAIN,xbellablu.com
+  - DOMAIN,xbestcollections.blackporner.com
   - DOMAIN,xbestcollections.com
   - DOMAIN,xbestporn.com
   - DOMAIN,xbet96.com
@@ -371439,6 +371556,7 @@ payload:
   - DOMAIN,xcams-sexe.fr
   - DOMAIN,xcams-voyeur.fr
   - DOMAIN,xcams-webcamsex.be
+  - DOMAIN,xcams-webcamsex.com
   - DOMAIN,xcams-webcamsex.nl
   - DOMAIN,xcams.adult
   - DOMAIN,xcams.app
@@ -372030,6 +372148,7 @@ payload:
   - DOMAIN,xemsexvideo.com
   - DOMAIN,xemsexvietnam.com
   - DOMAIN,xemsexvietnam.pro
+  - DOMAIN,xemsexvl.net
   - DOMAIN,xemsexvl.pro
   - DOMAIN,xemsexvn.com
   - DOMAIN,xemsexvn.pro
@@ -372640,6 +372759,7 @@ payload:
   - DOMAIN,xhamster.xxx
   - DOMAIN,xhamster.yachts
   - DOMAIN,xhamster07.com
+  - DOMAIN,xhamster1-desi.videosamateurporn.com
   - DOMAIN,xhamster1.desi
   - DOMAIN,xhamster1.online
   - DOMAIN,xhamster10.desi
@@ -372786,6 +372906,7 @@ payload:
   - DOMAIN,xhamsterhq.com
   - DOMAIN,xhamsteri.com
   - DOMAIN,xhamsterindia.com
+  - DOMAIN,xhamsterlesbian.com
   - DOMAIN,xhamsterli.com
   - DOMAIN,xhamsterlieve.com
   - DOMAIN,xhamsterlife.com
@@ -372951,7 +373072,6 @@ payload:
   - DOMAIN,xhdporno.ru
   - DOMAIN,xhdporno.sexy
   - DOMAIN,xhdsg.cn
-  - DOMAIN,xhdvd.world
   - DOMAIN,xhdvids.com
   - DOMAIN,xhdxxx.com
   - DOMAIN,xheat.ai
@@ -373223,7 +373343,6 @@ payload:
   - DOMAIN,xhvid.com
   - DOMAIN,xhvid1.com
   - DOMAIN,xhvid3.com
-  - DOMAIN,xhvirtual.xyz
   - DOMAIN,xhw7.com
   - DOMAIN,xhweb.blog
   - DOMAIN,xhweb.life
@@ -373864,6 +373983,7 @@ payload:
   - DOMAIN,ximumov.cc
   - DOMAIN,xin-miao.com
   - DOMAIN,xin0557.com
+  - DOMAIN,xin21.xyz
   - DOMAIN,xinai333.com
   - DOMAIN,xinai434.com
   - DOMAIN,xinan.vu
@@ -374066,7 +374186,6 @@ payload:
   - DOMAIN,xingyuyu.com
   - DOMAIN,xingzheit.com
   - DOMAIN,xingzhi.buzz
-  - DOMAIN,xingzhi.shop
   - DOMAIN,xingzhiwangluo.com
   - DOMAIN,xingzhiyin.tv
   - DOMAIN,xingzhiyin16.com
@@ -374608,6 +374727,7 @@ payload:
   - DOMAIN,xkg16.com
   - DOMAIN,xkg837.sbs
   - DOMAIN,xkgmu.com
+  - DOMAIN,xkgpjfgoal.bond
   - DOMAIN,xkhamster.com
   - DOMAIN,xkhd.cc
   - DOMAIN,xkhnqqj.com
@@ -375267,7 +375387,6 @@ payload:
   - DOMAIN,xm01.tv
   - DOMAIN,xm03.tv
   - DOMAIN,xm031.com
-  - DOMAIN,xm041.com
   - DOMAIN,xm07.tv
   - DOMAIN,xm08.tv
   - DOMAIN,xm161.com
@@ -375708,7 +375827,6 @@ payload:
   - DOMAIN,xnfsxxsj.com
   - DOMAIN,xng6.com
   - DOMAIN,xngay.com
-  - DOMAIN,xngaytube.gay
   - DOMAIN,xngdizhi.xyz
   - DOMAIN,xngel.com
   - DOMAIN,xnghm.com
@@ -375902,6 +376020,7 @@ payload:
   - DOMAIN,xnxx-arabe.cam
   - DOMAIN,xnxx-arabe.live
   - DOMAIN,xnxx-arabic.com
+  - DOMAIN,xnxx-best.com
   - DOMAIN,xnxx-bg.com
   - DOMAIN,xnxx-cams.com
   - DOMAIN,xnxx-cdn.com
@@ -378211,6 +378330,7 @@ payload:
   - DOMAIN,xteensx.lol
   - DOMAIN,xteensx.quest
   - DOMAIN,xteentube.xyz
+  - DOMAIN,xteenvids-pro.bigtitsporner.com
   - DOMAIN,xteenvids.pro
   - DOMAIN,xteenx.pro
   - DOMAIN,xtemptation.com
@@ -379239,7 +379359,6 @@ payload:
   - DOMAIN,xvideosanal.org
   - DOMAIN,xvideosasiangaysex.sbs
   - DOMAIN,xvideosbay.com
-  - DOMAIN,xvideosbd.com
   - DOMAIN,xvideosbr.blog
   - DOMAIN,xvideosbr.lat
   - DOMAIN,xvideosbr.to
@@ -379507,7 +379626,6 @@ payload:
   - DOMAIN,xvidieo.vip
   - DOMAIN,xvidio.blog
   - DOMAIN,xvidio.blog.br
-  - DOMAIN,xvidio.xxx
   - DOMAIN,xvidioo.com
   - DOMAIN,xvidioporno.com
   - DOMAIN,xvidios.blog
@@ -379595,6 +379713,7 @@ payload:
   - DOMAIN,xvporno.blog
   - DOMAIN,xvporno.com.br
   - DOMAIN,xvporno.net
+  - DOMAIN,xvporno.sexpornoldyoung.com
   - DOMAIN,xvpornvidz.net
   - DOMAIN,xvqzf.cn
   - DOMAIN,xvr.chat
@@ -379636,9 +379755,15 @@ payload:
   - DOMAIN,xw959.sbs
   - DOMAIN,xwallpapershd.com
   - DOMAIN,xwamster.com
+  - DOMAIN,xwang.vip
+  - DOMAIN,xwang.xyz
   - DOMAIN,xwang01.com
   - DOMAIN,xwang03.com
   - DOMAIN,xwang04.com
+  - DOMAIN,xwang05.com
+  - DOMAIN,xwang06.com
+  - DOMAIN,xwang07.com
+  - DOMAIN,xwang1.com
   - DOMAIN,xwarez.net
   - DOMAIN,xwatchx.com
   - DOMAIN,xwatt.ru
@@ -379925,6 +380050,7 @@ payload:
   - DOMAIN,xxav2332.sbs
   - DOMAIN,xxavs.com
   - DOMAIN,xxaxx.top
+  - DOMAIN,xxb-mobi.bigtitsporner.com
   - DOMAIN,xxb.mobi
   - DOMAIN,xxb468.com
   - DOMAIN,xxb488.com
@@ -379979,6 +380105,7 @@ payload:
   - DOMAIN,xxdesire.com
   - DOMAIN,xxdfsl.com
   - DOMAIN,xxdjdh03.icu
+  - DOMAIN,xxdjjc.com
   - DOMAIN,xxdm.tv
   - DOMAIN,xxdrhk.com
   - DOMAIN,xxdsapp.com
@@ -380044,6 +380171,7 @@ payload:
   - DOMAIN,xxjsp.com
   - DOMAIN,xxjsp.link
   - DOMAIN,xxjxshebei.com
+  - DOMAIN,xxk-mobi.swingporn.net
   - DOMAIN,xxk.mobi
   - DOMAIN,xxk555.com
   - DOMAIN,xxkb365.com
@@ -380248,7 +380376,9 @@ payload:
   - DOMAIN,xxnxx.click
   - DOMAIN,xxnxx.com
   - DOMAIN,xxnxx.fun
+  - DOMAIN,xxnxx.hair
   - DOMAIN,xxnxx.icu
+  - DOMAIN,xxnxx.ink
   - DOMAIN,xxnxx.lat
   - DOMAIN,xxnxx.live
   - DOMAIN,xxnxx.makeup
@@ -380494,7 +380624,6 @@ payload:
   - DOMAIN,xxvideos.asia
   - DOMAIN,xxvideos.blog
   - DOMAIN,xxvideos.blog.br
-  - DOMAIN,xxvideos.cam
   - DOMAIN,xxvideos.cc
   - DOMAIN,xxvideos.club
   - DOMAIN,xxvideos.com.es
@@ -381857,7 +381986,6 @@ payload:
   - DOMAIN,xxxcliphunter.com
   - DOMAIN,xxxclippies.com
   - DOMAIN,xxxclips-dot.com
-  - DOMAIN,xxxclips.buzz
   - DOMAIN,xxxclips.click
   - DOMAIN,xxxclips.fun
   - DOMAIN,xxxclips.icu
@@ -382289,7 +382417,6 @@ payload:
   - DOMAIN,xxxfreepornvideos.net
   - DOMAIN,xxxfreepornvideos.website
   - DOMAIN,xxxfreesex.top
-  - DOMAIN,xxxfreesex.xyz
   - DOMAIN,xxxfreesexcams.com
   - DOMAIN,xxxfreesexclips.com
   - DOMAIN,xxxfreeshemale.com
@@ -384906,6 +385033,8 @@ payload:
   - DOMAIN,xxxvideoporn24.com
   - DOMAIN,xxxvideoporno.net
   - DOMAIN,xxxvideor.com
+  - DOMAIN,xxxvideor.sexbondageporn.com
+  - DOMAIN,xxxvideorindia.pro
   - DOMAIN,xxxvideos-app.com
   - DOMAIN,xxxvideos-asian.com
   - DOMAIN,xxxvideos-band.com
@@ -385014,7 +385143,6 @@ payload:
   - DOMAIN,xxxvideosgo.cc
   - DOMAIN,xxxvideoshall.click
   - DOMAIN,xxxvideoshd.cc
-  - DOMAIN,xxxvideoshd.club
   - DOMAIN,xxxvideoshd.com
   - DOMAIN,xxxvideoshdporn.xyz
   - DOMAIN,xxxvideoshindi.com
@@ -385153,7 +385281,6 @@ payload:
   - DOMAIN,xxxwaffle.com
   - DOMAIN,xxxwallet.com
   - DOMAIN,xxxwanted.com
-  - DOMAIN,xxxwap.biz
   - DOMAIN,xxxwap.cam
   - DOMAIN,xxxwap.mobi
   - DOMAIN,xxxwap.online
@@ -385832,6 +385959,7 @@ payload:
   - DOMAIN,xzoohamster.com
   - DOMAIN,xzooz.su
   - DOMAIN,xzorra.com
+  - DOMAIN,xzorra.milfporner.com
   - DOMAIN,xzorra.net
   - DOMAIN,xzq888.com
   - DOMAIN,xzq999.com
@@ -387150,6 +387278,7 @@ payload:
   - DOMAIN,yesnude.com
   - DOMAIN,yesoo.top
   - DOMAIN,yesoou.com
+  - DOMAIN,yespicporn.com
   - DOMAIN,yesporn.beauty
   - DOMAIN,yesporn.blog
   - DOMAIN,yesporn.buzz
@@ -387185,6 +387314,7 @@ payload:
   - DOMAIN,yespornplease.com
   - DOMAIN,yespornplease.com.es
   - DOMAIN,yespornplease.es
+  - DOMAIN,yespornplease.fun
   - DOMAIN,yespornplease.io
   - DOMAIN,yespornplease.it
   - DOMAIN,yespornplease.mobi
@@ -387652,6 +387782,7 @@ payload:
   - DOMAIN,yiff-hub.com
   - DOMAIN,yiff-party.com
   - DOMAIN,yiffalicious.com
+  - DOMAIN,yiffcorp.com
   - DOMAIN,yiffer.xyz
   - DOMAIN,yiffhaven.com
   - DOMAIN,yiffing.in
@@ -389064,6 +389195,7 @@ payload:
   - DOMAIN,youjizz-china.com
   - DOMAIN,youjizz-japanese.com
   - DOMAIN,youjizz-pornos.biz
+  - DOMAIN,youjizz-sex.pornoldnyoung.net
   - DOMAIN,youjizz-vidz.com
   - DOMAIN,youjizz.beauty
   - DOMAIN,youjizz.best
@@ -389112,7 +389244,6 @@ payload:
   - DOMAIN,youjizzxxxvideo.com
   - DOMAIN,youjizzz.beauty
   - DOMAIN,youjizzz.buzz
-  - DOMAIN,youjizzz.club
   - DOMAIN,youjizzz.help
   - DOMAIN,youjizzz.online
   - DOMAIN,youjizzz.pics
@@ -389691,6 +389822,7 @@ payload:
   - DOMAIN,youporn.dating
   - DOMAIN,youporn.day
   - DOMAIN,youporn.eu
+  - DOMAIN,youporn.expert
   - DOMAIN,youporn.guru
   - DOMAIN,youporn.hu
   - DOMAIN,youporn.icu
@@ -389959,7 +390091,6 @@ payload:
   - DOMAIN,youpornxxx.top
   - DOMAIN,youpornxxxx.com
   - DOMAIN,youpornz.click
-  - DOMAIN,youpornz.xyz
   - DOMAIN,youpornzoo.com
   - DOMAIN,youporr.com
   - DOMAIN,youppie.net
@@ -390259,6 +390390,7 @@ payload:
   - DOMAIN,yourxbang.com
   - DOMAIN,yourxcams.com
   - DOMAIN,yourxflare.com
+  - DOMAIN,yourxlist.com
   - DOMAIN,yourxpass.com
   - DOMAIN,yourxtube.nl
   - DOMAIN,yourxxxcams.com
@@ -390313,7 +390445,6 @@ payload:
   - DOMAIN,youtube-porno.net
   - DOMAIN,youtube1.cc
   - DOMAIN,youtube2025.com
-  - DOMAIN,youtubecliphot.org
   - DOMAIN,youtubefilmizle.com
   - DOMAIN,youtubeforporn.com
   - DOMAIN,youtubegay.net
@@ -390459,7 +390590,6 @@ payload:
   - DOMAIN,yoxxx.cc
   - DOMAIN,yoxyok.cn
   - DOMAIN,yoxzu.cn
-  - DOMAIN,yoy22v.asia
   - DOMAIN,yoy807.sbs
   - DOMAIN,yoycartoon.com
   - DOMAIN,yoyoav.net
@@ -391402,7 +391532,6 @@ payload:
   - DOMAIN,yunotes.cn
   - DOMAIN,yunpanziyuan.top
   - DOMAIN,yunpas.com
-  - DOMAIN,yunqi.qq.com
   - DOMAIN,yunqimedia.com
   - DOMAIN,yunque361.com
   - DOMAIN,yunqultd.com
@@ -394881,6 +395010,7 @@ payload:
   - DOMAIN,zlut.com
   - DOMAIN,zlwzq.com
   - DOMAIN,zlx.com.br
+  - DOMAIN,zlxatvper.bond
   - DOMAIN,zlxbest.com
   - DOMAIN,zlxczx.com
   - DOMAIN,zly483.sbs
@@ -395248,7 +395378,6 @@ payload:
   - DOMAIN,zoompegs.com
   - DOMAIN,zoomporn.pro
   - DOMAIN,zoomporno.top
-  - DOMAIN,zoomporntube.com
   - DOMAIN,zoompussy.com
   - DOMAIN,zoomsextube.com
   - DOMAIN,zoomsextube.net
@@ -395307,6 +395436,7 @@ payload:
   - DOMAIN,zoosex.me
   - DOMAIN,zoosex.name
   - DOMAIN,zoosex.online
+  - DOMAIN,zoosex.pro
   - DOMAIN,zoosex.run
   - DOMAIN,zoosex.site
   - DOMAIN,zoosex.tube
