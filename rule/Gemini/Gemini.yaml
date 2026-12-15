@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:24
-# 条数：blackmatrix7 13 条 + MetaCubeX 57 条 (geosite 57 / geoip 0) → 去重合并 62 条，去冗 1 条，实存 61 条
-# Hash：bd1f94b3f8bc09e7159b0665a8865fdba9811c00585b8118d8fc409a470fc0b6
+# 上次更新时间：2026-12-16 00:37:22
+# 条数：blackmatrix7 13 条 + MetaCubeX 58 条 (geosite 58 / geoip 0) → 去重合并 63 条，去冗 1 条，实存 62 条
+# Hash：3e358211d8e24a09cd776cf0cab06acc3399a190d5f194ce75c0fc50571de32d
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
@@ -42,6 +42,7 @@ payload:
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,g.ai
   - DOMAIN-SUFFIX,geller-pa.googleapis.com
   - DOMAIN-SUFFIX,gemini.google
   - DOMAIN-SUFFIX,gemini.google.com

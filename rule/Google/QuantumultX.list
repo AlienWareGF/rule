@@ -202,6 +202,7 @@ HOST-SUFFIX,docs.new,Google
 HOST-SUFFIX,doubleclick-cn.net,Google
 HOST-SUFFIX,doubleclick.cn,Google
 HOST-SUFFIX,doubleclick.com,Google
+HOST-SUFFIX,doubleclick.ne.jp,Google
 HOST-SUFFIX,doubleclick.net,Google
 HOST-SUFFIX,episodic.com,Google
 HOST-SUFFIX,fastlane.ci,Google
@@ -221,6 +222,7 @@ HOST-SUFFIX,foofle.com,Google
 HOST-SUFFIX,froogle.com,Google
 HOST-SUFFIX,fuchsia.dev,Google
 HOST-SUFFIX,g-tun.com,Google
+HOST-SUFFIX,g.ai,Google
 HOST-SUFFIX,g.cn,Google
 HOST-SUFFIX,g.co,Google
 HOST-SUFFIX,g.dev,Google
@@ -716,6 +718,7 @@ HOST-SUFFIX,xn--qcka1pmc,Google
 HOST-SUFFIX,xplr.co,Google
 HOST-SUFFIX,youtu.be,Google
 HOST-SUFFIX,youtube,Google
+HOST-SUFFIX,youtube-3rd-party.com,Google
 HOST-SUFFIX,youtube-nocookie.com,Google
 HOST-SUFFIX,youtube.ae,Google
 HOST-SUFFIX,youtube.al,Google

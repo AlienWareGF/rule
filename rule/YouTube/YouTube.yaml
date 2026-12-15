@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:38
-# 条数：blackmatrix7 183 条 + MetaCubeX 178 条 (geosite 178 / geoip 0) → 去重合并 185 条，去冗 1 条，实存 184 条
-# Hash：48a76cf3ff4cd2b74aa9f32582a66a78c318d15e0addb0428d8954007891d3ae
+# 上次更新时间：2026-12-16 00:37:46
+# 条数：blackmatrix7 183 条 + MetaCubeX 179 条 (geosite 179 / geoip 0) → 去重合并 186 条，去冗 1 条，实存 185 条
+# Hash：ec73d7d6745fb312766ba9eb6d480d4541f1c28a5dd10f6b45507d7496759f1e
 payload:
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN-KEYWORD,youtube
@@ -15,6 +15,7 @@ payload:
   - DOMAIN-SUFFIX,withyoutube.com
   - DOMAIN-SUFFIX,youtu.be
   - DOMAIN-SUFFIX,youtube
+  - DOMAIN-SUFFIX,youtube-3rd-party.com
   - DOMAIN-SUFFIX,youtube-nocookie.com
   - DOMAIN-SUFFIX,youtube-ui.l.google.com
   - DOMAIN-SUFFIX,youtube.ae
