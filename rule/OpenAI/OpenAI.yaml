@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:32
-# 条数：blackmatrix7 35 条 + MetaCubeX 28 条 (geosite 28 / geoip 0) → 去重合并 52 条，去冗 7 条，实存 45 条
-# Hash：31c3edc78bab95fbde622f1f42b71df7f2c34d6c813b63c16a93656f972a410b
+# 上次更新时间：2026-12-17 02:50:59
+# 条数：blackmatrix7 35 条 + MetaCubeX 29 条 (geosite 29 / geoip 0) → 去重合并 53 条，去冗 7 条，实存 46 条
+# Hash：984476ffafe5fb97d5dffd899d3c1cb13f4f2fbc8f82edbc83ecc90a9aa67d09
 payload:
   - DOMAIN,browser-intake-datadoghq.com
   - DOMAIN,openai-api.arkoselabs.com
@@ -38,6 +38,7 @@ payload:
   - DOMAIN-SUFFIX,openai.org
   - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
   - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,searchgpt.com
   - DOMAIN-SUFFIX,segment.io

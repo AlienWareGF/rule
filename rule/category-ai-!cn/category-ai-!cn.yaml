@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-16 00:37:47
-# 条数：blackmatrix7 0 条 + MetaCubeX 239 条 (geosite 239 / geoip 0) → 去重合并 239 条
-# Hash：de134c70b6626cfcf4cfbafd1a794e0d7120ebd71bc52ef693143cb8902ff0e1
+# 上次更新时间：2026-12-17 02:51:12
+# 条数：blackmatrix7 0 条 + MetaCubeX 241 条 (geosite 241 / geoip 0) → 去重合并 241 条
+# Hash：830ef6701978b3e27cbb0ec57360f346d08641c4259a86667473798b5ce74268
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
@@ -202,6 +202,7 @@ payload:
   - DOMAIN-SUFFIX,openai.com
   - DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
   - DOMAIN-SUFFIX,openai.org
+  - DOMAIN-SUFFIX,openaifoundation.org
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
   - DOMAIN-SUFFIX,openclaw.ai
@@ -227,6 +228,7 @@ payload:
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
   - DOMAIN-SUFFIX,syntx.ai
+  - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
   - DOMAIN-SUFFIX,tapnow.ai
   - DOMAIN-SUFFIX,themeforest.net

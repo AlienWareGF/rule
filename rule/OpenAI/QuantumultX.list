@@ -33,6 +33,7 @@ HOST-SUFFIX,openai.com.cdn.cloudflare.net,OpenAI
 HOST-SUFFIX,openai.org,OpenAI
 HOST-SUFFIX,openaiapi-site.azureedge.net,OpenAI
 HOST-SUFFIX,openaicom.imgix.net,OpenAI
+HOST-SUFFIX,openaifoundation.org,OpenAI
 HOST-SUFFIX,openaimerge.com,OpenAI
 HOST-SUFFIX,searchgpt.com,OpenAI
 HOST-SUFFIX,segment.io,OpenAI
