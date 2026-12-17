@@ -1,0 +1,37 @@
+name: Sync AC+ CN lists to Gitee
+
+on:
+  schedule:
+    - cron: '0 4,16 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pull upstream lists and push to Gitee
+        env:
+          GITEE_TOKEN: ${{ secrets.GITEE_TOKEN }}
+        run: |
+          set -e
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/Gathin23/cleanyourtv.git cytv
+          git -C cytv sparse-checkout set examples
+          git clone --depth 1 --filter=blob:none --sparse https://github.com/pengchujin/aerial-tv.git aerial
+          git -C aerial sparse-checkout set app/src/main/assets
+          git clone --depth 1 "https://oauth2:${GITEE_TOKEN}@gitee.com/alienwaregf/AC_Plus_CN.git" repo
+          mkdir -p repo/examples
+          rsync -a --delete cytv/examples/ repo/examples/
+          cp aerial/app/src/main/assets/aerials.json repo/aerials.json
+          cd repo
+          git config user.name "AC+ CN Bot"
+          git config user.email "acplus-cn-bot@gitee.com"
+          git add -A examples aerials.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "同步瘦身清单与航拍片单"
+            git push origin HEAD:master
+          fi
