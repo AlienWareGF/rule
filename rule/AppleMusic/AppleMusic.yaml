@@ -1,8 +1,9 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:55:50
-# 条数：blackmatrix7 10 条 + MetaCubeX 18 条 (geosite 18 / geoip 0) → 去重合并 26 条，去冗 7 条，实存 19 条
-# Hash：4c685a9998ef8f0864648abc47b52c693fe187990914f83e013cfd8b1fd72989
+# 上次更新时间：2026-12-18 12:48:47
+# 条数：blackmatrix7 10 条 + MetaCubeX 19 条 (geosite 19 / geoip 0) → 去重合并 27 条，去冗 7 条，实存 20 条
+# Hash：96ee7e11ec67f07fe44266757591c716ad44225f311514ef8df81906864eb2d0
 payload:
+  - DOMAIN,amp-api-edge.media.apple.com
   - DOMAIN,aod-ssl.itunes.apple.com
   - DOMAIN,aod.itunes.apple.com
   - DOMAIN,audio-ssl.itunes.apple.com
