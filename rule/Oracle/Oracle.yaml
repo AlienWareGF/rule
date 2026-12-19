@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:32
+# 上次更新时间：2026-12-19 15:40:07
 # 条数：blackmatrix7 25 条 + MetaCubeX 19 条 (geosite 19 / geoip 0) → 去重合并 27 条
-# Hash：b99ea218364270e38388d443ca35ad2280c03f12863cd85731c7d30430b85a7b
+# Hash：a80729816723e93a81ba6af60e1f1f23980e6cb2c9f9508dc3166c67973eabf6
 payload:
   - DOMAIN-SUFFIX,a1cbafa5ea9a6480cb8e9ffba46cbad9-466059813.us-west-2.elb.amazonaws.com
   - DOMAIN-SUFFIX,addthis.com

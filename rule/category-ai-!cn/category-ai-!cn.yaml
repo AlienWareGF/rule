@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-18 12:49:34
+# 上次更新时间：2026-12-19 15:40:19
 # 条数：blackmatrix7 0 条 + MetaCubeX 241 条 (geosite 241 / geoip 0) → 去重合并 241 条
-# Hash：ea2c43aa167f5f3c0b502ca887c6161e5f6e6460c3c742010c28ee99f7082117
+# Hash：c5c0ba548920f46c00cbeed5d6b98adacac0cf000054f599534b20519a2c7411
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
