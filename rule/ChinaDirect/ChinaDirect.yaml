@@ -1,6 +1,6 @@
-# 计数：Domain 13条 + IP 0条
-# 上次更新时间：2026-12-13 07:56:39
-# Hash：a465a7d825d54554c037ee8a8d8017a82076d59ce8037848e1ceff2fcb1df820
+# 计数：Domain 14条 + IP 0条
+# 上次更新时间：2026-12-19 22:19:31
+# Hash：20554f4ade9eaeb2a716b1671b70747167c4707e070301f9c1d4f5b4e79ef4dd
 payload:
   # > Bob
   - DOMAIN,seed-sequoia.siri.apple.com

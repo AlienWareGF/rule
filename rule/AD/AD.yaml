@@ -1,9 +1,9 @@
 # AD 聚合广告域名规则
 # 数据来源：EasyList + EasyPrivacy + EasyListChina + Dns-BlockLists Normal + StevenBlack + anti-AD
-# EasyList 49182条 + EasyPrivacy 40767条 + EasyListChina 5834条 + Dns-BlockLists Normal 178063条 + StevenBlack 91971条 + anti-AD 110302条
-# 合并去重后：域名 284695 个，IP 规则 118 条
-# 上次更新时间：2026-12-19 21:58:00
-# Hash：dc42879e20531ce5a5e6b71f14fb377c6b5d29c6ed95ac05aa218b0df56c89a1
+# EasyList 49187条 + EasyPrivacy 40767条 + EasyListChina 5834条 + Dns-BlockLists Normal 178063条 + StevenBlack 91971条 + anti-AD 110302条
+# 合并去重后：域名 284700 个，IP 规则 118 条
+# 上次更新时间：2026-12-19 22:18:16
+# Hash：935f8a236ad5c646c2b73b557025f3ee0bee26c12d564fa76f0e410fbab6dc96
 payload:
   - DOMAIN,000.gaysexe.free.fr
   - DOMAIN,00000.uno
@@ -84066,6 +84066,7 @@ payload:
   - DOMAIN-SUFFIX,ake-whatsapp.com
   - DOMAIN-SUFFIX,akedo.gg
   - DOMAIN-SUFFIX,akenor.com
+  - DOMAIN-SUFFIX,akercyprid.click
   - DOMAIN-SUFFIX,akf-whatsapp.com
   - DOMAIN-SUFFIX,akfajzkar.com
   - DOMAIN-SUFFIX,akftqsaedhfqt.space
@@ -101615,6 +101616,7 @@ payload:
   - DOMAIN-SUFFIX,babator.com
   - DOMAIN-SUFFIX,babbitafd.com
   - DOMAIN-SUFFIX,babblelessenairline.com
+  - DOMAIN-SUFFIX,babboolalmond.cyou
   - DOMAIN-SUFFIX,babeannex.work
   - DOMAIN-SUFFIX,babefocus.com
   - DOMAIN-SUFFIX,babelautomobile.de
@@ -138084,6 +138086,7 @@ payload:
   - DOMAIN-SUFFIX,ezdjat.shoesme.nl
   - DOMAIN-SUFFIX,ezdownloadpro.info
   - DOMAIN-SUFFIX,ezdriveme.com
+  - DOMAIN-SUFFIX,ezdwvjgkviyuj.online
   - DOMAIN-SUFFIX,eze99.me
   - DOMAIN-SUFFIX,ezec.co.uk
   - DOMAIN-SUFFIX,ezeedl.com
@@ -163468,6 +163471,7 @@ payload:
   - DOMAIN-SUFFIX,jioads.akamaized.net
   - DOMAIN-SUFFIX,jioads.jio.com
   - DOMAIN-SUFFIX,jioadsweb.akamaized.net
+  - DOMAIN-SUFFIX,jiornrpgdfslo.site
   - DOMAIN-SUFFIX,jiosi.net
   - DOMAIN-SUFFIX,jipinapi.panqis.cn
   - DOMAIN-SUFFIX,jipinyouwu.com
@@ -254043,6 +254047,7 @@ payload:
   - DOMAIN-SUFFIX,te37w.cn
   - DOMAIN-SUFFIX,te4k34oqgm.com
   - DOMAIN-SUFFIX,te5vvi8fylu8gzj2m48to8.cyou
+  - DOMAIN-SUFFIX,teaboyrunneljoy.cfd
   - DOMAIN-SUFFIX,teach.graduateprogram.org
   - DOMAIN-SUFFIX,teachac.com
   - DOMAIN-SUFFIX,teachercorkingcrambo.cfd
