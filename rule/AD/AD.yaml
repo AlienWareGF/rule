@@ -1,9 +1,9 @@
 # AD 聚合广告域名规则
 # 数据来源：EasyList + EasyPrivacy + EasyListChina + Dns-BlockLists Normal + StevenBlack + anti-AD
-# EasyList 49187条 + EasyPrivacy 40767条 + EasyListChina 5834条 + Dns-BlockLists Normal 178063条 + StevenBlack 91971条 + anti-AD 110302条
-# 合并去重后：域名 284700 个，IP 规则 118 条
-# 上次更新时间：2026-12-19 22:18:16
-# Hash：935f8a236ad5c646c2b73b557025f3ee0bee26c12d564fa76f0e410fbab6dc96
+# EasyList 49194条 + EasyPrivacy 40767条 + EasyListChina 5834条 + Dns-BlockLists Normal 178063条 + StevenBlack 91971条 + anti-AD 110302条
+# 合并去重后：域名 284707 个，IP 规则 118 条
+# 上次更新时间：2026-12-19 22:56:50
+# Hash：8fd3fe2d451a7ba4700f32aaa082c40bc53fc0ed8c38c27822d36d2598a9dc1c
 payload:
   - DOMAIN,000.gaysexe.free.fr
   - DOMAIN,00000.uno
@@ -116425,6 +116425,7 @@ payload:
   - DOMAIN-SUFFIX,comaypal.com
   - DOMAIN-SUFFIX,combatbaskstationery.com
   - DOMAIN-SUFFIX,combativedetail.com
+  - DOMAIN-SUFFIX,combatschunked.com
   - DOMAIN-SUFFIX,combbit.com
   - DOMAIN-SUFFIX,combcattle.com
   - DOMAIN-SUFFIX,combclover.com
@@ -120441,6 +120442,7 @@ payload:
   - DOMAIN-SUFFIX,cxcsrgntzjolw.online
   - DOMAIN-SUFFIX,cxcvqnqzrnkpv.website
   - DOMAIN-SUFFIX,cxense.com
+  - DOMAIN-SUFFIX,cxetkdherlgqu.online
   - DOMAIN-SUFFIX,cxfbsvctxijjk.space
   - DOMAIN-SUFFIX,cxgfq.pinlue.com
   - DOMAIN-SUFFIX,cxgznmgoawvwj.site
@@ -134902,6 +134904,7 @@ payload:
   - DOMAIN-SUFFIX,emxdigital.com
   - DOMAIN-SUFFIX,emxipsmjhingj.website
   - DOMAIN-SUFFIX,emydodelet.cfd
+  - DOMAIN-SUFFIX,emzeljivarsmi.site
   - DOMAIN-SUFFIX,emzlofzshugmc.website
   - DOMAIN-SUFFIX,emzofinpvyqiz.online
   - DOMAIN-SUFFIX,emzorhesco.com
@@ -139605,6 +139608,7 @@ payload:
   - DOMAIN-SUFFIX,ferramentautensili.com
   - DOMAIN-SUFFIX,ferreira-container.com
   - DOMAIN-SUFFIX,ferrelstremble.cfd
+  - DOMAIN-SUFFIX,ferriestaxon.com
   - DOMAIN-SUFFIX,ferring.com.ar
   - DOMAIN-SUFFIX,ferrisoisin.com
   - DOMAIN-SUFFIX,ferrocarrilesfederalessuizos.web.app
@@ -195120,6 +195124,7 @@ payload:
   - DOMAIN-SUFFIX,mutinesswitchycerrero.cyou
   - DOMAIN-SUFFIX,mutinousburyquestionable.com
   - DOMAIN-SUFFIX,mutinycdn.com
+  - DOMAIN-SUFFIX,mutinycross.com
   - DOMAIN-SUFFIX,mutinyhq.com
   - DOMAIN-SUFFIX,mutinyhq.io
   - DOMAIN-SUFFIX,mutka.co.ke
@@ -213898,6 +213903,7 @@ payload:
   - DOMAIN-SUFFIX,pumpkin.abine.com
   - DOMAIN-SUFFIX,pumproll.online
   - DOMAIN-SUFFIX,pumpsblanked.com
+  - DOMAIN-SUFFIX,pumslbbuatqig.online
   - DOMAIN-SUFFIX,pun168-online.com
   - DOMAIN-SUFFIX,punabuse.com
   - DOMAIN-SUFFIX,punch.p2p.qq.com
@@ -221630,6 +221636,7 @@ payload:
   - DOMAIN-SUFFIX,rts.gdn
   - DOMAIN-SUFFIX,rtsesvdoiddxi.site
   - DOMAIN-SUFFIX,rtslxo3a.xyz
+  - DOMAIN-SUFFIX,rtsqkfjvdpmsx.site
   - DOMAIN-SUFFIX,rtstat.api.rt.com
   - DOMAIN-SUFFIX,rttkpr.bidolubaski.com
   - DOMAIN-SUFFIX,rttr2.zaycev.net
