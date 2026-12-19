@@ -9,6 +9,7 @@ payload:
   # > Emby
   - DOMAIN-SUFFIX,drivemby.com
   - DOMAIN-SUFFIX,yuchu.tv
+  - DOMAIN-SUFFIX,cuvee.io
   - DOMAIN-SUFFIX,bangumi.ca
   - DOMAIN-SUFFIX,nijigem.by
   - DOMAIN-SUFFIX,cdn.bgp.yt
