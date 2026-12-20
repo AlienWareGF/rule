@@ -6,11 +6,15 @@ HOST-SUFFIX,now.sh,Vercel
 HOST-SUFFIX,skills.sh,Vercel
 HOST-SUFFIX,static.fun,Vercel
 HOST-SUFFIX,title.sh,Vercel
+HOST-SUFFIX,turborepo.dev,Vercel
 HOST-SUFFIX,turborepo.org,Vercel
+HOST-SUFFIX,v0.app,Vercel
+HOST-SUFFIX,v0.com,Vercel
 HOST-SUFFIX,vercel-analytics.com,Vercel
 HOST-SUFFIX,vercel-dns.com,Vercel
 HOST-SUFFIX,vercel-insights.com,Vercel
 HOST-SUFFIX,vercel-status.com,Vercel
+HOST-SUFFIX,vercel-storage.com,Vercel
 HOST-SUFFIX,vercel.app,Vercel
 HOST-SUFFIX,vercel.blog,Vercel
 HOST-SUFFIX,vercel.com,Vercel

@@ -62,6 +62,7 @@ HOST-SUFFIX,anythingllm.com,category-ai-!cn
 HOST-SUFFIX,arena.ai,category-ai-!cn
 HOST-SUFFIX,artificialanalysis.ai,category-ai-!cn
 HOST-SUFFIX,bard.google.com,category-ai-!cn
+HOST-SUFFIX,bolt.new,category-ai-!cn
 HOST-SUFFIX,cerebras.ai,category-ai-!cn
 HOST-SUFFIX,chat.com,category-ai-!cn
 HOST-SUFFIX,chatbotclaude.com,category-ai-!cn
@@ -165,6 +166,9 @@ HOST-SUFFIX,langchain.com,category-ai-!cn
 HOST-SUFFIX,liveperson.net,category-ai-!cn
 HOST-SUFFIX,llama.com,category-ai-!cn
 HOST-SUFFIX,lmstudio.ai,category-ai-!cn
+HOST-SUFFIX,lovable.app,category-ai-!cn
+HOST-SUFFIX,lovable.dev,category-ai-!cn
+HOST-SUFFIX,lovableproject.com,category-ai-!cn
 HOST-SUFFIX,lovart.ai,category-ai-!cn
 HOST-SUFFIX,lpsnmedia.net,category-ai-!cn
 HOST-SUFFIX,magnific.com,category-ai-!cn
@@ -222,6 +226,8 @@ HOST-SUFFIX,sider.ai,category-ai-!cn
 HOST-SUFFIX,sora.com,category-ai-!cn
 HOST-SUFFIX,spicywriter.com,category-ai-!cn
 HOST-SUFFIX,stitch.withgoogle.com,category-ai-!cn
+HOST-SUFFIX,suno.ai,category-ai-!cn
+HOST-SUFFIX,suno.com,category-ai-!cn
 HOST-SUFFIX,syntx.ai,category-ai-!cn
 HOST-SUFFIX,tabbit.ai,category-ai-!cn
 HOST-SUFFIX,talkai.info,category-ai-!cn
@@ -232,6 +238,8 @@ HOST-SUFFIX,tripo3d.ai,category-ai-!cn
 HOST-SUFFIX,turn.livekit.cloud,category-ai-!cn
 HOST-SUFFIX,typesafe.ai,category-ai-!cn
 HOST-SUFFIX,undetectable.ai,category-ai-!cn
+HOST-SUFFIX,v0.app,category-ai-!cn
+HOST-SUFFIX,v0.dev,category-ai-!cn
 HOST-SUFFIX,vibes.ai,category-ai-!cn
 HOST-SUFFIX,windsurf.build,category-ai-!cn
 HOST-SUFFIX,windsurf.com,category-ai-!cn

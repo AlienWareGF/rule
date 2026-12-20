@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:37
-# 条数：blackmatrix7 27 条 + MetaCubeX 27 条 (geosite 27 / geoip 0) → 去重合并 30 条
-# Hash：61bb41a1479aba75794cb05098f96dc15f844c5107ace9ef9a711ae5681799a6
+# 上次更新时间：2026-12-20 14:01:15
+# 条数：blackmatrix7 27 条 + MetaCubeX 32 条 (geosite 32 / geoip 0) → 去重合并 34 条
+# Hash：787f31b1e57c3e53bc53fceaf58f908b18b2e42b2b022de904ecef9c14ab5e0b
 payload:
   - DOMAIN-SUFFIX,ai-sdk.dev
   - DOMAIN-SUFFIX,err.sh
@@ -11,11 +11,15 @@ payload:
   - DOMAIN-SUFFIX,skills.sh
   - DOMAIN-SUFFIX,static.fun
   - DOMAIN-SUFFIX,title.sh
+  - DOMAIN-SUFFIX,turborepo.dev
   - DOMAIN-SUFFIX,turborepo.org
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.com
   - DOMAIN-SUFFIX,vercel-analytics.com
   - DOMAIN-SUFFIX,vercel-dns.com
   - DOMAIN-SUFFIX,vercel-insights.com
   - DOMAIN-SUFFIX,vercel-status.com
+  - DOMAIN-SUFFIX,vercel-storage.com
   - DOMAIN-SUFFIX,vercel.app
   - DOMAIN-SUFFIX,vercel.blog
   - DOMAIN-SUFFIX,vercel.com

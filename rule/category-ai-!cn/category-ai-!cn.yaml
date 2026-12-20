@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-19 15:40:19
-# 条数：blackmatrix7 0 条 + MetaCubeX 241 条 (geosite 241 / geoip 0) → 去重合并 241 条
-# Hash：c5c0ba548920f46c00cbeed5d6b98adacac0cf000054f599534b20519a2c7411
+# 上次更新时间：2026-12-20 14:01:17
+# 条数：blackmatrix7 0 条 + MetaCubeX 249 条 (geosite 249 / geoip 0) → 去重合并 249 条
+# Hash：6649c8ea39b0543384bfc683030b0a606137155ebb54fa72fb022d8ef485e575
 payload:
   - DOMAIN,ai.google.dev
   - DOMAIN,aicode.clients.google.com
@@ -67,6 +67,7 @@ payload:
   - DOMAIN-SUFFIX,arena.ai
   - DOMAIN-SUFFIX,artificialanalysis.ai
   - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,bolt.new
   - DOMAIN-SUFFIX,cerebras.ai
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chatbotclaude.com
@@ -170,6 +171,9 @@ payload:
   - DOMAIN-SUFFIX,liveperson.net
   - DOMAIN-SUFFIX,llama.com
   - DOMAIN-SUFFIX,lmstudio.ai
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
   - DOMAIN-SUFFIX,lovart.ai
   - DOMAIN-SUFFIX,lpsnmedia.net
   - DOMAIN-SUFFIX,magnific.com
@@ -227,6 +231,8 @@ payload:
   - DOMAIN-SUFFIX,sora.com
   - DOMAIN-SUFFIX,spicywriter.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,suno.com
   - DOMAIN-SUFFIX,syntx.ai
   - DOMAIN-SUFFIX,tabbit.ai
   - DOMAIN-SUFFIX,talkai.info
@@ -237,6 +243,8 @@ payload:
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,typesafe.ai
   - DOMAIN-SUFFIX,undetectable.ai
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,vibes.ai
   - DOMAIN-SUFFIX,windsurf.build
   - DOMAIN-SUFFIX,windsurf.com
