@@ -1,10 +1,16 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:33
-# 条数：blackmatrix7 55 条 + MetaCubeX 54 条 (geosite 54 / geoip 0) → 去重合并 56 条，去冗 1 条，实存 55 条
-# Hash：a57e4af8cbefea8cd176f7e326d14f7ba65bee078eb971ba52586d13a3c045e6
+# 上次更新时间：2026-12-21 16:41:26
+# 条数：blackmatrix7 55 条 + MetaCubeX 76 条 (geosite 76 / geoip 0) → 去重合并 78 条，去冗 1 条，实存 77 条
+# Hash：3be43e678535a6d0f402414acc1869efc3795df781685b4c71c925c82ceaea63
 payload:
+  - DOMAIN,riotgamespatcher-a.akamaihd.net
+  - DOMAIN-SUFFIX,arcane.com
+  - DOMAIN-SUFFIX,bandletale.com
   - DOMAIN-SUFFIX,championshipseriesleague.com
+  - DOMAIN-SUFFIX,competetft.com
   - DOMAIN-SUFFIX,convrgencegame.com
+  - DOMAIN-SUFFIX,emea-competitiveops.com
+  - DOMAIN-SUFFIX,hextechmayhem.com
   - DOMAIN-SUFFIX,historyofdota.com
   - DOMAIN-SUFFIX,historyofdota.net
   - DOMAIN-SUFFIX,historyofdota.org
@@ -35,26 +41,42 @@ payload:
   - DOMAIN-SUFFIX,lolusercontent.com
   - DOMAIN-SUFFIX,lpl.com.cn
   - DOMAIN-SUFFIX,molesports.com
+  - DOMAIN-SUFFIX,playriftbound.com
+  - DOMAIN-SUFFIX,playruneterra.com
   - DOMAIN-SUFFIX,playvalorant.com
   - DOMAIN-SUFFIX,pvp.net
   - DOMAIN-SUFFIX,pvp.tv
+  - DOMAIN-SUFFIX,rdatasrv.net
+  - DOMAIN-SUFFIX,rgmerch.io
   - DOMAIN-SUFFIX,rgpub.io
   - DOMAIN-SUFFIX,riot-games.com
+  - DOMAIN-SUFFIX,riot-store.co.kr
   - DOMAIN-SUFFIX,riot.com
   - DOMAIN-SUFFIX,riot.net
+  - DOMAIN-SUFFIX,riotcdn.com
   - DOMAIN-SUFFIX,riotcdn.net
+  - DOMAIN-SUFFIX,riotesports.com
+  - DOMAIN-SUFFIX,riotesportsdata.com
   - DOMAIN-SUFFIX,riotforgegames.com
   - DOMAIN-SUFFIX,riotgames.co.kr
   - DOMAIN-SUFFIX,riotgames.com
   - DOMAIN-SUFFIX,riotgames.info
+  - DOMAIN-SUFFIX,riotgames.io
   - DOMAIN-SUFFIX,riotgames.jp
   - DOMAIN-SUFFIX,riotgames.net
   - DOMAIN-SUFFIX,riotgames.tv
   - DOMAIN-SUFFIX,riotgames.zendesk.com
   - DOMAIN-SUFFIX,riotpin.com
   - DOMAIN-SUFFIX,riotpoints.com
+  - DOMAIN-SUFFIX,riotsports.com
   - DOMAIN-SUFFIX,rstatic.net
   - DOMAIN-SUFFIX,ruinedking.com
+  - DOMAIN-SUFFIX,songofnunu.com
   - DOMAIN-SUFFIX,supremacy.com
   - DOMAIN-SUFFIX,supremacy.net
+  - DOMAIN-SUFFIX,teamfighttactics.com
+  - DOMAIN-SUFFIX,tellstones.com
+  - DOMAIN-SUFFIX,themageseeker.com
   - DOMAIN-SUFFIX,ulol.com
+  - DOMAIN-SUFFIX,valorantesports.com
+  - DOMAIN-SUFFIX,wildriftesports.com
