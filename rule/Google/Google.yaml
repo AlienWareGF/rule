@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-22 16:41:04
+# 上次更新时间：2026-12-23 17:46:44
 # 条数：blackmatrix7 701 条 + MetaCubeX 7751 条 (geosite 1088 / geoip 6663) → 去重合并 7835 条，去冗 278 条，实存 7557 条
-# Hash：bd2d7519a3c4f03458ef9969ca6d952ab09cb73e6519ad133a22ad90312cd1f6
+# Hash：0633e9613e9474eec87f376a49ce10fa69b398b1a73f5341111ab021b00f2334
 payload:
   - DOMAIN,google-ohttp-relay-safebrowsing.fastly-edge.com
   - DOMAIN-KEYWORD,appspot
