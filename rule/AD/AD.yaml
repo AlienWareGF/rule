@@ -1,9 +1,9 @@
 # AD 聚合广告域名规则
 # 数据来源：EasyList + EasyPrivacy + EasyListChina + Dns-BlockLists Normal + StevenBlack + anti-AD
-# EasyList 50628条 + EasyPrivacy 40771条 + EasyListChina 5501条 + Dns-BlockLists Normal 197157条 + StevenBlack 91971条 + anti-AD 112186条
-# 合并去重后：域名 300086 个，IP 规则 118 条
-# 上次更新时间：2026-12-23 23:45:02
-# Hash：0f934eb52a64ef0307e3a467c04ca34dd3c45787ce3bcd49f100066671edbd6a
+# EasyList 50644条 + EasyPrivacy 40771条 + EasyListChina 5501条 + Dns-BlockLists Normal 197157条 + StevenBlack 91971条 + anti-AD 112186条
+# 合并去重后：域名 300102 个，IP 规则 118 条
+# 上次更新时间：2026-12-24 01:08:06
+# Hash：3e80686c9f4ed6f207d1817736d52f6b54952b397804b45d1e456dcf54bd3439
 payload:
   - DOMAIN,00000.uno
   - DOMAIN,00045040492.surf
@@ -83425,6 +83425,7 @@ payload:
   - DOMAIN-SUFFIX,aibantian.cn
   - DOMAIN-SUFFIX,aibeautia1.jp
   - DOMAIN-SUFFIX,aibeltaidoogli.com
+  - DOMAIN-SUFFIX,aibguprauvfgu.online
   - DOMAIN-SUFFIX,aibici.com
   - DOMAIN-SUFFIX,aibsgc.com
   - DOMAIN-SUFFIX,aica.co.jp
@@ -161309,6 +161310,7 @@ payload:
   - DOMAIN-SUFFIX,hfolmr.office-com.jp
   - DOMAIN-SUFFIX,hfomzuujinjel.online
   - DOMAIN-SUFFIX,hfparjrmndbvta.com
+  - DOMAIN-SUFFIX,hfpgmhukdcvqy.website
   - DOMAIN-SUFFIX,hfpkksnkeglld.site
   - DOMAIN-SUFFIX,hfpwcx.supermercadosmas.com
   - DOMAIN-SUFFIX,hfqarnolmm.com
@@ -162453,6 +162455,7 @@ payload:
   - DOMAIN-SUFFIX,hobohutradio.com
   - DOMAIN-SUFFIX,hobowhema.com
   - DOMAIN-SUFFIX,hobres.xyz
+  - DOMAIN-SUFFIX,hobsebkhamantal.cyou
   - DOMAIN-SUFFIX,hobxlluzuvifk.website
   - DOMAIN-SUFFIX,hobypcdcsidnc.online
   - DOMAIN-SUFFIX,hobyshoping.my.id
@@ -164105,6 +164108,7 @@ payload:
   - DOMAIN-SUFFIX,huxere.xyz
   - DOMAIN-SUFFIX,huxqkait.firebaseapp.com
   - DOMAIN-SUFFIX,huxzgdfmeqlgv.online
+  - DOMAIN-SUFFIX,huyrntbldyjqq.online
   - DOMAIN-SUFFIX,huzhanbin.cn
   - DOMAIN-SUFFIX,huzz-client.com
   - DOMAIN-SUFFIX,huzzahfor.com
@@ -175876,6 +175880,7 @@ payload:
   - DOMAIN-SUFFIX,kgrgzw7wmpjukrk4rgwg.rest
   - DOMAIN-SUFFIX,kgricuptghssu.website
   - DOMAIN-SUFFIX,kgslcxtpctxru.online
+  - DOMAIN-SUFFIX,kgtazvlstsqcr.site
   - DOMAIN-SUFFIX,kgtwbxiuepiyv.website
   - DOMAIN-SUFFIX,kguvnnjbznanx.online
   - DOMAIN-SUFFIX,kgvhlxcevwbsb.space
@@ -176635,6 +176640,7 @@ payload:
   - DOMAIN-SUFFIX,klotqahfahmwf.com
   - DOMAIN-SUFFIX,klounhdskla.web.app
   - DOMAIN-SUFFIX,klpgmansuchcesu.com
+  - DOMAIN-SUFFIX,klppvunomshpw.online
   - DOMAIN-SUFFIX,klqfhfhpcbers.online
   - DOMAIN-SUFFIX,klqlmg.mitchellandness.com
   - DOMAIN-SUFFIX,klrfyid.cc
@@ -186101,6 +186107,7 @@ payload:
   - DOMAIN-SUFFIX,lzulehztkwopr.website
   - DOMAIN-SUFFIX,lzupkz.com
   - DOMAIN-SUFFIX,lzvlcxflzbdde.site
+  - DOMAIN-SUFFIX,lzvqqhcotyllq.online
   - DOMAIN-SUFFIX,lzvvj93zr2u1if9y4ynwy.cyou
   - DOMAIN-SUFFIX,lzvwaiixrblpy.site
   - DOMAIN-SUFFIX,lzvwxy.hometogo.pl
@@ -203957,6 +203964,7 @@ payload:
   - DOMAIN-SUFFIX,mmdau.vu
   - DOMAIN-SUFFIX,mmdcokadaklfg.website
   - DOMAIN-SUFFIX,mmdda.com
+  - DOMAIN-SUFFIX,mmddervkdtpae.website
   - DOMAIN-SUFFIX,mmdetection.com
   - DOMAIN-SUFFIX,mmdetection.org
   - DOMAIN-SUFFIX,mmdok.vu
@@ -211210,6 +211218,7 @@ payload:
   - DOMAIN-SUFFIX,nvrl8.com
   - DOMAIN-SUFFIX,nvrmd.novaramedia.com
   - DOMAIN-SUFFIX,nvrrnuyz87k9xcwc2o4c3x.cyou
+  - DOMAIN-SUFFIX,nvrzozthyrkhz.website
   - DOMAIN-SUFFIX,nvshqjhkqjdhg.website
   - DOMAIN-SUFFIX,nvskydaro.run
   - DOMAIN-SUFFIX,nvsvlphrynhoq.website
@@ -233231,6 +233240,7 @@ payload:
   - DOMAIN-SUFFIX,rjajotovkkkir.site
   - DOMAIN-SUFFIX,rjawuengkzqki.space
   - DOMAIN-SUFFIX,rjbwsbwupldoj.space
+  - DOMAIN-SUFFIX,rjdwxgiafvuxq.website
   - DOMAIN-SUFFIX,rjemafqzprwxc.space
   - DOMAIN-SUFFIX,rjfhtwwdkebho.online
   - DOMAIN-SUFFIX,rjfnnnoc.win
@@ -264040,6 +264050,7 @@ payload:
   - DOMAIN-SUFFIX,supavero.com
   - DOMAIN-SUFFIX,supechcopa.com
   - DOMAIN-SUFFIX,supedistaria.com
+  - DOMAIN-SUFFIX,supenyzodadexy.com
   - DOMAIN-SUFFIX,super-download.com
   - DOMAIN-SUFFIX,super-drogeria.pl
   - DOMAIN-SUFFIX,super-potencja.to
@@ -278646,6 +278657,7 @@ payload:
   - DOMAIN-SUFFIX,tvur1yaa.xyz
   - DOMAIN-SUFFIX,tvuser-ch.cedock.com
   - DOMAIN-SUFFIX,tvvbtwcvbcygh.online
+  - DOMAIN-SUFFIX,tvviphfcsqirl.online
   - DOMAIN-SUFFIX,tvwkgywoyjvwo.online
   - DOMAIN-SUFFIX,tvwofyvaksbuy.online
   - DOMAIN-SUFFIX,tvxkozzbybdcw.online
@@ -294398,6 +294410,7 @@ payload:
   - DOMAIN-SUFFIX,xkrihxceguhfe.site
   - DOMAIN-SUFFIX,xksinmebhlqgb.online
   - DOMAIN-SUFFIX,xksrgsejk.com
+  - DOMAIN-SUFFIX,xkteermgrrwln.space
   - DOMAIN-SUFFIX,xktioeceokipr.site
   - DOMAIN-SUFFIX,xktoy8fub.com
   - DOMAIN-SUFFIX,xkum.cn
@@ -295908,6 +295921,7 @@ payload:
   - DOMAIN-SUFFIX,ybycgilqhqyib.website
   - DOMAIN-SUFFIX,ybywz.f3q7o6mveyb6ye59b8ehr3.cyou
   - DOMAIN-SUFFIX,ybz1jsblbv.com
+  - DOMAIN-SUFFIX,ybzazyjbqgvsu.site
   - DOMAIN-SUFFIX,ybzcmz.momoshop.com.tw
   - DOMAIN-SUFFIX,ybzdctapkjfaj.website
   - DOMAIN-SUFFIX,ybzeafuujc.com
@@ -296637,6 +296651,7 @@ payload:
   - DOMAIN-SUFFIX,yldr.io
   - DOMAIN-SUFFIX,yldxtcgvchrck.site
   - DOMAIN-SUFFIX,ylfnmfzbplwpg.online
+  - DOMAIN-SUFFIX,ylfvirzuqtive.site
   - DOMAIN-SUFFIX,ylgdgagginpkp.website
   - DOMAIN-SUFFIX,ylhqyebrgifgc.space
   - DOMAIN-SUFFIX,ylih6ftygq7.com
@@ -299369,6 +299384,7 @@ payload:
   - DOMAIN-SUFFIX,zova.at
   - DOMAIN-SUFFIX,zovidree.com
   - DOMAIN-SUFFIX,zovt2uiwqxm8rnj4b691.cyou
+  - DOMAIN-SUFFIX,zovzdbdekmouu.space
   - DOMAIN-SUFFIX,zowcdcnlpcxla.online
   - DOMAIN-SUFFIX,zowieamid.com
   - DOMAIN-SUFFIX,zowiedead.com
