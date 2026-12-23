@@ -15,7 +15,6 @@ payload:
   - DOMAIN-SUFFIX,cdn.bgp.yt
   
   # > Aerial
-  - DOMAIN-SUFFIX,acplus-tv.pages.dev
   - DOMAIN-SUFFIX,icanhazip.com
   
   # 红果短剧
