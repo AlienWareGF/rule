@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-23 17:45:39
+# 上次更新时间：2026-12-24 11:05:43
 # 条数：blackmatrix7 291159 条 + MetaCubeX 916 条 (geosite 916 / geoip 0) → 去重合并 291675 条，去冗 161 条，实存 291514 条
-# Hash：a232146fb8740de12e5636c3b3bf10a00a547d2c8e043f4169f4bf2ef63beb75
+# Hash：1c117deeca2fc3e9e5b06dbfdfe25050218b3c24b93df500bc3e0f287dde8a85
 payload:
   - DOMAIN,0.code.cotsta.ru
   - DOMAIN,00-gov.cn
