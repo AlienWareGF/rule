@@ -1,7 +1,7 @@
 # 数据来源：RocM301/Apple-Rule
-# 上次更新时间：2026-12-12 19:41:37
+# 上次更新时间：2026-12-25 00:04:55
 # 条数：RocM301/Apple-Rule 19 条 → 去重合并 19 条，去冗 1 条，实存 18 条
-# Hash：7c178342662a69f339a1275ae64b57810165ed7575946c40813ff656cf233c4e
+# Hash：43a2892f62e378a2e2a84472e5ff1b7eacf1fdaed510f049cfc83792d9961c53
 payload:
   - DOMAIN,guzzoni.apple.com
   - DOMAIN,mask-api.fe.apple-dns.net
