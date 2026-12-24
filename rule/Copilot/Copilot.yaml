@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:21
+# 上次更新时间：2026-12-25 07:26:13
 # 条数：blackmatrix7 51 条 + MetaCubeX 7 条 (geosite 7 / geoip 0) → 去重合并 58 条
-# Hash：91e7e010f0b7558e1cce305b6076bcc3388becc93fd8240dec215a936bc22f4b
+# Hash：e175840c38c231a1edb6dddda2a8d835cfb99b81f1f6e2bc337fc91fef74db47
 payload:
   - DOMAIN,api.msn.com
   - DOMAIN,api.statsig.com

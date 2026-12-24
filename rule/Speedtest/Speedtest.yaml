@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:34
+# 上次更新时间：2026-12-25 07:26:26
 # 条数：blackmatrix7 8 条 + MetaCubeX 20 条 (geosite 20 / geoip 0) → 去重合并 24 条
-# Hash：25087ca49eecbefa24da95f6834b5b923e05f1dbd9150a3baa6818cfe1071d6a
+# Hash：6e2855ee4db544d5ef52492764b4508c38cb3b00ad595655c6879428315b5d51
 payload:
   - DOMAIN,www.speedtest.net.cdn.cloudflare.net
   - DOMAIN-KEYWORD,speedtest

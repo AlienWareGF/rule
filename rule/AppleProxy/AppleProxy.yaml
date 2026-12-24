@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:55:50
+# 上次更新时间：2026-12-25 07:25:43
 # 条数：blackmatrix7 40 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 40 条
-# Hash：02ed878e1db8726c32103d543e3e8c4f31771f0bb83b51097c6c90803eff257a
+# Hash：a22b66b35471c269ffc9495dc71676bad7ef78e74adcbe6713fd45524e60e974
 payload:
   - DOMAIN,api-glb-sea.smoot.apple.com
   - DOMAIN,apple.comscoreresearch.com

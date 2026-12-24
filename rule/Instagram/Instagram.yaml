@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:29
+# 上次更新时间：2026-12-25 07:26:21
 # 条数：blackmatrix7 4 条 + MetaCubeX 74 条 (geosite 74 / geoip 0) → 去重合并 76 条，去冗 2 条，实存 74 条
-# Hash：a8d5befb83968bc2629c2a44d411bbc1a11db627b6cfb80f9d85701884f7b4e5
+# Hash：d153e590bd11b2e34d0ce24f078236303d1cd07498c5b67af909f09638ce1e21
 payload:
   - DOMAIN-KEYWORD,instagram
   - DOMAIN-SUFFIX,achat-followers-instagram.com

@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:36
+# 上次更新时间：2026-12-25 07:26:28
 # 条数：blackmatrix7 35 条 + MetaCubeX 40 条 (geosite 40 / geoip 0) → 去重合并 63 条，去冗 2 条，实存 61 条
-# Hash：97df38630b564f5de18f9ff07e054ae0ef40ff56b9a32998cc42d62cb3fd98d5
+# Hash：61461cb7252637817d97c9118bf3f348633d266826fc653fe764dd9a764392af
 payload:
   - DOMAIN,lf16-effectcdn.byteeffecttos-g.com
   - DOMAIN,lf16-pkgcdn.pitaya-clientai.com

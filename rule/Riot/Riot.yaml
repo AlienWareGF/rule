@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-21 16:41:26
+# 上次更新时间：2026-12-25 07:26:26
 # 条数：blackmatrix7 55 条 + MetaCubeX 76 条 (geosite 76 / geoip 0) → 去重合并 78 条，去冗 1 条，实存 77 条
-# Hash：3be43e678535a6d0f402414acc1869efc3795df781685b4c71c925c82ceaea63
+# Hash：7279ac3768ba4571f2eecfbaa428bed41f785c9e41836cc8c62e8e5ac0587d1a
 payload:
   - DOMAIN,riotgamespatcher-a.akamaihd.net
   - DOMAIN-SUFFIX,arcane.com

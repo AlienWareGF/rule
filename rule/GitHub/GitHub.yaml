@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-23 17:46:43
-# 条数：blackmatrix7 31 条 + MetaCubeX 66 条 (geosite 66 / geoip 0) → 去重合并 72 条，去冗 7 条，实存 65 条
-# Hash：0cc6e2bfb831ed5abd73d1ff38e6533d53e2ca91db1ab97b67d8369fb77b02ee
+# 上次更新时间：2026-12-25 07:26:17
+# 条数：blackmatrix7 31 条 + MetaCubeX 64 条 (geosite 64 / geoip 0) → 去重合并 70 条，去冗 5 条，实存 65 条
+# Hash：2a162547f4b5dee5af7eab3a49db87cd5ad6a179594003cd06f37998bc197f98
 payload:
   - DOMAIN,copilotprodattachments.blob.core.windows.net
   - DOMAIN,github-api.arkoselabs.com

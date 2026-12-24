@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:55:47
+# 上次更新时间：2026-12-25 07:25:39
 # 条数：blackmatrix7 2 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 2 条
-# Hash：c06b5d2172f9149352639738815447d2d2f5eb72513c28cac03f82efea0b75ba
+# Hash：71da3613cc49dab9a906df86de3f185d05103c4bb866675650e16dbbed9b4b37
 payload:
   - DOMAIN,apps.apple.com
   - DOMAIN,itunes.apple.com

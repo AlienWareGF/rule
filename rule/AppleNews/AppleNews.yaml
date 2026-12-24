@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:55:50
+# 上次更新时间：2026-12-25 07:25:42
 # 条数：blackmatrix7 2 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 2 条
-# Hash：2be838dfa9ec5d11d7f05fe93f39b4445d9a657b1a0f5901eff83c1187c9462f
+# Hash：f0fb1981f1603e9fca6952a84d0ec5382d8bdd7fc03689e5e4a6842457be5571
 payload:
   - DOMAIN,gspe1-ssl.ls.apple.com
   - DOMAIN,news-client-search.apple.com

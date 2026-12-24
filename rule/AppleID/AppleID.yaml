@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:55:49
+# 上次更新时间：2026-12-25 07:25:41
 # 条数：blackmatrix7 4 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 4 条
-# Hash：c9e1adbc61b636434c0df791a229435442360f0cbfc8e218971c20accb12904d
+# Hash：15d5b1bccff18faa6dc07f41568fa4e39505cfd3faa9c1dd0a480557e441f15d
 payload:
   - DOMAIN,appleid.apple.com
   - DOMAIN,appleid.cdn-apple.com

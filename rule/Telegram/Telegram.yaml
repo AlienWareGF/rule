@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:36
+# 上次更新时间：2026-12-25 07:26:27
 # 条数：blackmatrix7 46 条 + MetaCubeX 33 条 (geosite 21 / geoip 12) → 去重合并 57 条
-# Hash：d5af98d9016ffb3a9038519e316ec9c52691d5babf0efc81813ad9861e1cc75c
+# Hash：4ff2baa1d0b2a055f21abe0ede1c9cd45f947f017588d8d0c0fae378cafd8f02
 payload:
   - DOMAIN,api.imem.app
   - DOMAIN,api.swiftgram.app

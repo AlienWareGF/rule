@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:22
+# 上次更新时间：2026-12-25 07:26:15
 # 条数：blackmatrix7 34 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 34 条
-# Hash：38d832781913a35110a2a3fbb09fe892720839a7e46890399336bc39ce2bda24
+# Hash：3d384779b9ebef67845d12a8bf2d02b49d9981c9fc468bccfe98a0f4d33b07ca
 payload:
   - DOMAIN-KEYWORD,aria2
   - DOMAIN-KEYWORD,thunder

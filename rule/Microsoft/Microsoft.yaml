@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-24 11:06:41
-# 条数：blackmatrix7 670 条 + MetaCubeX 760 条 (geosite 760 / geoip 0) → 去重合并 899 条，去冗 130 条，实存 769 条
-# Hash：8b9671efbefc0843132940d5c5e796bea492a54d49c5d74f801d37263819912e
+# 上次更新时间：2026-12-25 07:26:22
+# 条数：blackmatrix7 670 条 + MetaCubeX 713 条 (geosite 713 / geoip 0) → 去重合并 849 条，去冗 82 条，实存 767 条
+# Hash：a4a2a61dfec3544781a872bd577721cfcc4b35bb779f86a37338e9f0b47216ac
 payload:
   - DOMAIN,aurora-customization-usw2.lithium.com
   - DOMAIN,github-api.arkoselabs.com
@@ -587,14 +587,12 @@ payload:
   - DOMAIN-SUFFIX,officewebapps.cn
   - DOMAIN-SUFFIX,omniroot.com
   - DOMAIN-SUFFIX,onecollector.cloudapp.aria
-  - DOMAIN-SUFFIX,onedrive
   - DOMAIN-SUFFIX,onedrive.co
   - DOMAIN-SUFFIX,onedrive.co.uk
   - DOMAIN-SUFFIX,onedrive.com
   - DOMAIN-SUFFIX,onedrive.eu
   - DOMAIN-SUFFIX,onedrive.net
   - DOMAIN-SUFFIX,onedrive.org
-  - DOMAIN-SUFFIX,onedriveupdater
   - DOMAIN-SUFFIX,onenote.com
   - DOMAIN-SUFFIX,onenote.net
   - DOMAIN-SUFFIX,onestore.ms

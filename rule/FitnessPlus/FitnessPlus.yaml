@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:24
+# 上次更新时间：2026-12-25 07:26:16
 # 条数：blackmatrix7 2 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 2 条
-# Hash：8883bbafdd028b7bbd6ff71431e29bd68d2ca7327aa3261454ba17dd812429fb
+# Hash：5d5196f9eebda87c2a60556d61532018818540132254b1caf90805f634166362
 payload:
   - DOMAIN,amp-api.fitness.apple.com
   - DOMAIN,hls-svod.itunes.apple.com

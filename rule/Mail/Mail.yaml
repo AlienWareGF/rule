@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:30
+# 上次更新时间：2026-12-25 07:26:22
 # 条数：blackmatrix7 12 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 12 条
-# Hash：4e894e1b29b0c2cf5366684d3285901f5bd2aebd93c77b3e8af9ef73dbfcfef4
+# Hash：c4d229f27da97f3957c23f8f1790a1fe0ca5844f592c7f8f91ff2c0abab5167c
 payload:
   - DOMAIN,apple.imap.mail.yahoo.com
   - DOMAIN,apple.smtp.mail.yahoo.com

@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:38
+# 上次更新时间：2026-12-25 07:26:30
 # 条数：blackmatrix7 12 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 12 条
-# Hash：800ebc6b387e37ac976f53d78b2c6d829aa857489978a3ba5672d5002c19ccf4
+# Hash：ff065e5149e4350c3628c86abdeb625e8f3db7ef3f6343bf51e31b616854491b
 payload:
   - DOMAIN-SUFFIX,mediawiki.org
   - DOMAIN-SUFFIX,wikibooks.org

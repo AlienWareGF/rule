@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:31
+# 上次更新时间：2026-12-25 07:26:23
 # 条数：blackmatrix7 82 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 82 条
-# Hash：5ae322c8aae854fe2c6c0a683973aa40946e1e4c53f9100dec8d65440043b069
+# Hash：70d9e4a9617c163ad4c9f9a47ce4748fad99ea923380e990604711e3526531f2
 payload:
   - DOMAIN-SUFFIX,cn.ntp.org.cn
   - DOMAIN-SUFFIX,de.ntp.org.cn

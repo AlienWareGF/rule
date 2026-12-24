@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:24
+# 上次更新时间：2026-12-25 07:26:16
 # 条数：blackmatrix7 3 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 3 条
-# Hash：a815492ff0d99079b2b941b558dc83bed69207d5c997f6be2b52b3c4538d7b92
+# Hash：bdfd8e63779d6e8106a9fdbca5578d4b2fb6ae741e2c1465a55e53100c040238
 payload:
   - DOMAIN,fmfmobile.icloud.com
   - DOMAIN,fmipmobile.icloud.com

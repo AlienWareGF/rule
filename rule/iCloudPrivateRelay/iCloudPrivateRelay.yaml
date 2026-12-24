@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:39
+# 上次更新时间：2026-12-25 07:26:31
 # 条数：blackmatrix7 6 条 + MetaCubeX 3 条 (geosite 3 / geoip 0) → 去重合并 7 条，去冗 1 条，实存 6 条
-# Hash：61b7d21872f669545c309a52236b83f780e54a9dc530a0740e10278e3599d99f
+# Hash：70e385d9244ba88b6a8f72dd719285d053b23088c19cd5f9c64b60e1592d8421
 payload:
   - DOMAIN,mask-api.fe.apple-dns.net
   - DOMAIN,mask-t.apple-dns.net

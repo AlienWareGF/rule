@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:23
-# 条数：blackmatrix7 165 条 + MetaCubeX 165 条 (geosite 165 / geoip 0) → 去重合并 171 条，去冗 6 条，实存 165 条
-# Hash：3ef8ebff707db0032b63452dca23c52c964703767aa194c83ffadd8a7cbd731b
+# 上次更新时间：2026-12-25 07:26:15
+# 条数：blackmatrix7 165 条 + MetaCubeX 163 条 (geosite 163 / geoip 0) → 去重合并 169 条，去冗 4 条，实存 165 条
+# Hash：ad1deafbf789d1c3090602bc5a505148fbfd6fb09640240c0b4c46438cef1700
 payload:
   - DOMAIN,eaasserts-a.akamaihd.net
   - DOMAIN,originasserts.akamaized.net

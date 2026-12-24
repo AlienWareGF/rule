@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:35
+# 上次更新时间：2026-12-25 07:26:27
 # 条数：blackmatrix7 2 条 + MetaCubeX 7 条 (geosite 7 / geoip 0) → 去重合并 9 条
-# Hash：afa41576c8949eb9711af874621c81ce2dafdaeef66902751d66a7a69a49e904
+# Hash：b0d9a5cf7800b5b819a3a17dcb3a9c06731ceb89bb5dc63a213340f578b37749
 payload:
   - DOMAIN-SUFFIX,tap.io
   - DOMAIN-SUFFIX,tapapks.com

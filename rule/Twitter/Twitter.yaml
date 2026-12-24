@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:37
+# 上次更新时间：2026-12-25 07:26:29
 # 条数：blackmatrix7 33 条 + MetaCubeX 44 条 (geosite 24 / geoip 20) → 去重合并 51 条
-# Hash：65051489ed1ac5cd5bc30c54eef4a218c2af93e9c9476f4bfde91ade4cf5bd3a
+# Hash：bd6b7da077bb3df468c23681d7e4cd67fe3a50fc2227bae0b247111b84c1dbb7
 payload:
   - DOMAIN-KEYWORD,twitter
   - DOMAIN-SUFFIX,ads-twitter.com

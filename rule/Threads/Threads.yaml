@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:36
+# 上次更新时间：2026-12-25 07:26:28
 # 条数：blackmatrix7 1 条 + MetaCubeX 2 条 (geosite 2 / geoip 0) → 去重合并 2 条
-# Hash：0927aac40c28677203ea39076820502f1a49e4bafef732c4d643ace6b754fc54
+# Hash：0202ab9ced08ebded3f1fce040bc42f83eed846e1372e24213d205e7ee0bee13
 payload:
   - DOMAIN-SUFFIX,threads.com
   - DOMAIN-SUFFIX,threads.net

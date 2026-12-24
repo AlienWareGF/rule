@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:35
+# 上次更新时间：2026-12-25 07:26:27
 # 条数：blackmatrix7 69 条 + MetaCubeX 61 条 (geosite 61 / geoip 0) → 去重合并 97 条，去冗 16 条，实存 81 条
-# Hash：c3f6696c00736a10cc0f9b4a05f6e9f0e758e802af8a8018f30032f07d11cf9b
+# Hash：4941b75fee94f1039d5be84265896be8d7a151b85d073374dae44fb2b360b8d5
 payload:
   - DOMAIN,a4e8s8k3.map2.ssl.hwcdn.net
   - DOMAIN,lv.queniujq.cn

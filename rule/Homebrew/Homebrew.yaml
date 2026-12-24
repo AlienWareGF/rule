@@ -1,7 +1,7 @@
 # 数据来源：MetaCubeX
-# 上次更新时间：2026-12-13 07:56:28
+# 上次更新时间：2026-12-25 07:26:20
 # 条数：blackmatrix7 0 条 + MetaCubeX 2 条 (geosite 2 / geoip 0) → 去重合并 2 条
-# Hash：98fa510764c671caa04aa7186c11cf2687173c026b7d50744ac22357ca18d497
+# Hash：a430d035bdab0118c20b1d61d859f1b1bf9b054f33dcdd6658cdb4c7c0ecde35
 payload:
   - DOMAIN,homebrew.bintray.com
   - DOMAIN-SUFFIX,brew.sh

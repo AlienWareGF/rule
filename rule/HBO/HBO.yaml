@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:27
+# 上次更新时间：2026-12-25 07:26:19
 # 条数：blackmatrix7 48 条 + MetaCubeX 65 条 (geosite 65 / geoip 0) → 去重合并 91 条，去冗 1 条，实存 90 条
-# Hash：4ea3df7159800f3056ee6759650d2b894d0ec954c31ca737c53ebaf264437504
+# Hash：5a8cb88fb479025f3abced6adea27a1207d4ae3c2384185b473595df59db262a
 payload:
   - DOMAIN-SUFFIX,bcbolthboa-a.akamaihd.net
   - DOMAIN-SUFFIX,beforeigners.com

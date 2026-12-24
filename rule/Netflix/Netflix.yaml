@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:31
+# 上次更新时间：2026-12-25 07:26:23
 # 条数：blackmatrix7 1157 条 + MetaCubeX 146 条 (geosite 24 / geoip 122) → 去重合并 1266 条，去冗 1 条，实存 1265 条
-# Hash：b25114bedb1c71408a865c9a38d8645708893b84debce9379fd04707cae160d5
+# Hash：82d7f1340429ce7e6a677779714e11b5f50db9c53375062b870359a64c0fef59
 payload:
   - DOMAIN,e13252.dscg.akamaiedge.net
   - DOMAIN,h-netflix.online-metrix.net

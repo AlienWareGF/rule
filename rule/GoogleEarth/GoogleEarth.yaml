@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7
-# 上次更新时间：2026-12-13 07:56:27
+# 上次更新时间：2026-12-25 07:26:19
 # 条数：blackmatrix7 16 条 + MetaCubeX 0 条 (geosite 0 / geoip 0) → 去重合并 16 条
-# Hash：ac39c88c45826a502843db7aaa78f458dd08e0f8d85a2411762ec52ad1b4f345
+# Hash：52bb4f7e4cb1fcad899368928d397ec11f139cf2c44d3d0a0c39f66915118064
 payload:
   - DOMAIN-SUFFIX,earth-pa.clients6.google.com
   - DOMAIN-SUFFIX,earth.google.com

@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-16 00:37:46
+# 上次更新时间：2026-12-25 07:26:30
 # 条数：blackmatrix7 183 条 + MetaCubeX 179 条 (geosite 179 / geoip 0) → 去重合并 186 条，去冗 1 条，实存 185 条
-# Hash：ec73d7d6745fb312766ba9eb6d480d4541f1c28a5dd10f6b45507d7496759f1e
+# Hash：49e594f58875e22233b6196c6bc68999d8c3b36ea7f8ee8b1e1a1fc7be431f1b
 payload:
   - DOMAIN,yt3.googleusercontent.com
   - DOMAIN-KEYWORD,youtube

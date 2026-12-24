@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-13 07:56:32
+# 上次更新时间：2026-12-25 07:26:24
 # 条数：blackmatrix7 247 条 + MetaCubeX 245 条 (geosite 245 / geoip 0) → 去重合并 248 条，去冗 1 条，实存 247 条
-# Hash：34033c7fe30fd6d56ea842f0804389c3ff3bb33fad801d76a62da385c33c3280
+# Hash：8dae3f963dd8c50337935ef91e09f854d7a940bc4de474044b0f4e2cb0bbdb52
 payload:
   - DOMAIN-KEYWORD,paypal
   - DOMAIN-SUFFIX,account-paypal.info
