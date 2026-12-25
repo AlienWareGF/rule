@@ -1,7 +1,7 @@
 # 数据来源：blackmatrix7 + MetaCubeX
-# 上次更新时间：2026-12-25 07:26:29
-# 条数：blackmatrix7 27 条 + MetaCubeX 32 条 (geosite 32 / geoip 0) → 去重合并 34 条
-# Hash：0b58d90c327a7dd210c95829a7628d0a3f0ebc5053a60a1a6e1d4843adcb299c
+# 上次更新时间：2026-12-25 13:26:18
+# 条数：blackmatrix7 27 条 + MetaCubeX 34 条 (geosite 34 / geoip 0) → 去重合并 34 条
+# Hash：24625eb54f1f26945f396088e07986dcb00078f18e585998609a33404df8f5be
 payload:
   - DOMAIN-SUFFIX,ai-sdk.dev
   - DOMAIN-SUFFIX,err.sh
